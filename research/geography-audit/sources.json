@@ -1,6 +1,6 @@
 {
   "audit_period": {
-    "report_label": "tra il 20 e il 29 agosto 2026",
+    "report_label": "tra agosto e novembre 2026",
     "fallback_checked": "2026-08-20"
   },
   "manual_sources": [
@@ -241,6 +241,41 @@
       "title": "Jōruriji Temple profile and location",
       "url": "https://japanheritage.jp/ja/kyoto/heritage/joruriji-temple",
       "checked": "2026-11-25"
+    },
+    {
+      "id": "kawachinagano-kongoji",
+      "authority": "Kawachinagano City",
+      "title": "Amanosan Kongōji and Amano locality",
+      "url": "https://www.city.kawachinagano.lg.jp/soshiki/56/3718.html",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "hachidai-kyoto",
+      "authority": "Hachidai Shrine",
+      "title": "Hachidai Shrine and Ichijōji Sagarimatsu access",
+      "url": "https://www.hatidai-jinja.com/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "kusatsu-city",
+      "authority": "Kusatsu City",
+      "title": "Kusatsu-juku historic post town",
+      "url": "https://www.city.kusatsu.shiga.jp/kusatsujuku/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "hikone-city",
+      "authority": "Hikone City",
+      "title": "Hikone and Toriimoto-juku Nakasendō heritage",
+      "url": "https://www.city.hikone.lg.jp/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "keage-kyoto",
+      "authority": "Kyoto City Official Travel Guide",
+      "title": "Keage eastern Kyoto approach",
+      "url": "https://ja.kyoto.travel/",
+      "checked": "2026-11-28"
     }
   ]
 }

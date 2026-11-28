@@ -55,8 +55,7 @@
         "mikazuki_shrine",
         "mikazuki_cave",
         "mikazuki_inn",
-        "sayo_river",
-        "amano_village"
+        "sayo_river"
       ],
       "source_ids": [
         "sayo-mikazuki"
@@ -369,6 +368,52 @@
         "joruriji-japan-heritage"
       ],
       "scope": "modern_temple_site_not_narrative_route"
+    },
+    {
+      "location_ids": [
+        "amano_village"
+      ],
+      "source_ids": [
+        "kawachinagano-kongoji"
+      ],
+      "scope": "modern_locality_near_temple"
+    },
+    {
+      "location_ids": [
+        "hachidai_shrine"
+      ],
+      "source_ids": [
+        "hachidai-kyoto"
+      ],
+      "scope": "direct_shrine"
+    },
+    {
+      "location_ids": [
+        "kusatsu_nakasendo"
+      ],
+      "source_ids": [
+        "kusatsu-city"
+      ],
+      "scope": "modern_post_town_anchor"
+    },
+    {
+      "location_ids": [
+        "hikone_nakasendo",
+        "toriimoto"
+      ],
+      "source_ids": [
+        "hikone-city"
+      ],
+      "scope": "modern_locality_anchor"
+    },
+    {
+      "location_ids": [
+        "keage"
+      ],
+      "source_ids": [
+        "keage-kyoto"
+      ],
+      "scope": "modern_locality_anchor"
     }
   ]
 }

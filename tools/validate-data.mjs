@@ -490,15 +490,27 @@ export function validateRepository(root = process.cwd()) {
     if (!stateSections.has(section.number)) errors.push(`Published chapter ${section.chapter_id} has no character states.`);
   }
   for (const event of events) {
-    const location = event.location && locationById.get(event.location);
-    if (publishedSections.some(section => section.number === event.section) && location && location.introduced_section > event.section) {
-      errors.push(`Event ${event.id} uses ${location.id} before its introduction.`);
+    if (!publishedSections.some(section => section.number === event.section)) continue;
+    for (const locId of [event.location, event.origin, event.destination, ...(event.via ?? [])]) {
+      const location = locId && locationById.get(locId);
+      if (location && location.introduced_section > event.section) {
+        errors.push(`Event ${event.id} uses ${location.id} before its introduction.`);
+      }
+    }
+    for (const grpId of [...(event.groups ?? []), ...(event.referenced_groups ?? [])]) {
+      const group = grpId && groupById.get(grpId);
+      if (group && group.introduced_section > event.section) {
+        errors.push(`Event ${event.id} uses group ${group.id} before its introduction.`);
+      }
     }
   }
   for (const state of states) {
-    const location = state.location && locationById.get(state.location);
-    if (publishedSections.some(section => section.number === state.section) && location && location.introduced_section > state.section) {
-      errors.push(`State ${state.character}@${state.section} uses ${location.id} before its introduction.`);
+    if (!publishedSections.some(section => section.number === state.section)) continue;
+    for (const locId of [state.location, state.last_known_location, state.departure_from]) {
+      const location = locId && locationById.get(locId);
+      if (location && location.introduced_section > state.section) {
+        errors.push(`State ${state.character}@${state.section} uses ${location.id} before its introduction.`);
+      }
     }
   }
 

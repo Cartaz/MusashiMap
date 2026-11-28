@@ -294,14 +294,14 @@
         "kozukeshimonida"
       ],
       "event_ids": [
+        "b4c3-fc-01",
         "b4c3-e01",
         "b4c3-e02",
         "b4c3-e03",
         "b4c3-e04",
         "b4c3-e05",
         "b4c3-e06",
-        "b4c3-e07",
-        "b4c3-fc-01"
+        "b4c3-e07"
       ],
       "character_state_ids": [
         "b4c3-state-matahachi",
@@ -390,14 +390,14 @@
       ],
       "event_ids": [
         "b4c5-e01",
+        "b4c5-fc-01",
         "b4c5-e02",
         "b4c5-e03",
         "b4c5-e04",
         "b4c5-e05",
-        "b4c5-e06",
         "b4c5-e07",
-        "b4c5-audit-references",
-        "b4c5-fc-01"
+        "b4c5-e06",
+        "b4c5-audit-references"
       ],
       "character_state_ids": [
         "b4c5-state-otsu",
@@ -814,11 +814,11 @@
         "b4c15-e01",
         "b4c15-e02",
         "b4c15-e03",
+        "b4c15-fc-01",
         "b4c15-e04",
         "b4c15-e05",
         "b4c15-e06",
-        "b4c15-audit-references",
-        "b4c15-fc-01"
+        "b4c15-audit-references"
       ],
       "character_state_ids": [
         "b4c15-state-musashi",
@@ -1782,7 +1782,9 @@
     {
       "id": "munisai",
       "name": "Munisai",
-      "aliases": ["Musashi's father"],
+      "aliases": [
+        "Musashi's father"
+      ],
       "kind": "narrative_unverified",
       "physical_presence": [],
       "mentioned_in": [
@@ -2535,6 +2537,29 @@
       "movement_status": null
     },
     {
+      "id": "b4c3-fc-01",
+      "chapter": "b4c3",
+      "type": "movement",
+      "description": "Hearing of the duel at the Rendaiji, Matahachi comes from Osaka to Kyoto at once to see the situation for himself.",
+      "characters": [
+        "matahachi"
+      ],
+      "referenced_characters": [
+        "musashi"
+      ],
+      "groups": [],
+      "referenced_groups": [],
+      "location": null,
+      "origin": "osaka",
+      "destination": null,
+      "destination_label": "Kyoto",
+      "source_ref": "data/source/book4/chapter3-too-many-kojiros.txt:L73-L76",
+      "source_file": "data/source/book4/chapter3-too-many-kojiros.txt",
+      "certainty": "explicit",
+      "movement_status": "confirmed_route",
+      "section": 35
+    },
+    {
       "id": "b4c3-e01",
       "chapter": "b4c3",
       "type": "impersonation",
@@ -2703,29 +2728,6 @@
       "extensions": {
         "legacy_movement_status": "departure_confirmed"
       },
-      "section": 35
-    },
-    {
-      "id": "b4c3-fc-01",
-      "chapter": "b4c3",
-      "type": "movement",
-      "description": "Hearing of the duel at the Rendaiji, Matahachi comes from Osaka to Kyoto at once to see the situation for himself.",
-      "characters": [
-        "matahachi"
-      ],
-      "referenced_characters": [
-        "musashi"
-      ],
-      "groups": [],
-      "referenced_groups": [],
-      "location": null,
-      "origin": "osaka",
-      "destination": null,
-      "destination_label": "Kyoto",
-      "source_ref": "data/source/book4/chapter3-too-many-kojiros.txt:L73-L76",
-      "source_file": "data/source/book4/chapter3-too-many-kojiros.txt",
-      "certainty": "explicit",
-      "movement_status": "confirmed_route",
       "section": 35
     },
     {
@@ -2926,6 +2928,28 @@
       "section": 37
     },
     {
+      "id": "b4c5-fc-01",
+      "chapter": "b4c5",
+      "type": "coerced_promise",
+      "description": "Meeting Matahachi on the hillside, Osugi points her short sword at her own throat until he gives up Otsū and promises to kill her; she sends him to Chirimazuka.",
+      "characters": [
+        "osugi",
+        "matahachi"
+      ],
+      "referenced_characters": [
+        "otsu",
+        "musashi"
+      ],
+      "groups": [],
+      "referenced_groups": [],
+      "location": "mountain_god_hall",
+      "source_ref": "data/source/book4/chapter5-a-mothers-love.txt:L265-L433",
+      "source_file": "data/source/book4/chapter5-a-mothers-love.txt",
+      "certainty": "explicit",
+      "movement_status": null,
+      "section": 37
+    },
+    {
       "id": "b4c5-e02",
       "chapter": "b4c5",
       "type": "lure",
@@ -3021,25 +3045,6 @@
       "section": 37
     },
     {
-      "id": "b4c5-e06",
-      "chapter": "b4c5",
-      "type": "rescue",
-      "description": "Takuan and temple watchmen find Otsū unconscious but alive near the marsh.",
-      "characters": [
-        "takuan",
-        "otsu"
-      ],
-      "referenced_characters": [],
-      "groups": [],
-      "referenced_groups": [],
-      "location": "mountain_god_hall",
-      "source_ref": "data/source/book4/chapter5-a-mothers-love.txt:L810-L821",
-      "source_file": "data/source/book4/chapter5-a-mothers-love.txt",
-      "certainty": "explicit",
-      "movement_status": "arrival_confirmed",
-      "section": 37
-    },
-    {
       "id": "b4c5-e07",
       "chapter": "b4c5",
       "type": "flight",
@@ -3063,6 +3068,25 @@
       "section": 37
     },
     {
+      "id": "b4c5-e06",
+      "chapter": "b4c5",
+      "type": "rescue",
+      "description": "Takuan and temple watchmen find Otsū unconscious but alive near the marsh.",
+      "characters": [
+        "takuan",
+        "otsu"
+      ],
+      "referenced_characters": [],
+      "groups": [],
+      "referenced_groups": [],
+      "location": "mountain_god_hall",
+      "source_ref": "data/source/book4/chapter5-a-mothers-love.txt:L810-L821",
+      "source_file": "data/source/book4/chapter5-a-mothers-love.txt",
+      "certainty": "explicit",
+      "movement_status": "arrival_confirmed",
+      "section": 37
+    },
+    {
       "id": "b4c5-audit-references",
       "chapter": "b4c5",
       "section": 37,
@@ -3082,28 +3106,6 @@
       "source_ref": "data/source/book4/chapter5-a-mothers-love.txt",
       "source_file": "data/source/book4/chapter5-a-mothers-love.txt",
       "movement_status": null
-    },
-    {
-      "id": "b4c5-fc-01",
-      "chapter": "b4c5",
-      "type": "coerced_promise",
-      "description": "Meeting Matahachi on the hillside, Osugi points her short sword at her own throat until he gives up Otsū and promises to kill her; she sends him to Chirimazuka.",
-      "characters": [
-        "osugi",
-        "matahachi"
-      ],
-      "referenced_characters": [
-        "otsu",
-        "musashi"
-      ],
-      "groups": [],
-      "referenced_groups": [],
-      "location": "mountain_god_hall",
-      "source_ref": "data/source/book4/chapter5-a-mothers-love.txt:L265-L433",
-      "source_file": "data/source/book4/chapter5-a-mothers-love.txt",
-      "certainty": "explicit",
-      "movement_status": null,
-      "section": 37
     },
     {
       "id": "b4c6-e00",
@@ -3406,7 +3408,8 @@
         "karasumaru_mitsuhiro",
         "konoe_nobutada",
         "takuan",
-        "yoshino_tayu"
+        "yoshino_tayu",
+        "sumigiku"
       ],
       "referenced_characters": [],
       "groups": [],
@@ -4360,6 +4363,30 @@
       "section": 47
     },
     {
+      "id": "b4c15-fc-01",
+      "chapter": "b4c15",
+      "type": "journey",
+      "description": "Learning of Musashi's duel, the sick Otsū leaves Lord Karasumaru's house with Jōtarō and limps toward the Ginkakuji, while Karasumaru's men search the approaches to Ichijōji.",
+      "characters": [
+        "otsu",
+        "jotaro"
+      ],
+      "referenced_characters": [
+        "karasumaru_mitsuhiro",
+        "musashi"
+      ],
+      "groups": [],
+      "referenced_groups": [],
+      "location": "karasumaru_house",
+      "origin": "karasumaru_house",
+      "destination": "ichijoji_mountain_approach",
+      "source_ref": "data/source/book4/chapter15-a-meeting-in-the-moonlight.txt:L301-L330",
+      "source_file": "data/source/book4/chapter15-a-meeting-in-the-moonlight.txt",
+      "certainty": "explicit",
+      "movement_status": "arrival_confirmed",
+      "section": 47
+    },
+    {
       "id": "b4c15-e04",
       "chapter": "b4c15",
       "type": "reunion",
@@ -4449,30 +4476,6 @@
       "source_ref": "data/source/book4/chapter15-a-meeting-in-the-moonlight.txt",
       "source_file": "data/source/book4/chapter15-a-meeting-in-the-moonlight.txt",
       "movement_status": null
-    },
-    {
-      "id": "b4c15-fc-01",
-      "chapter": "b4c15",
-      "type": "journey",
-      "description": "Learning of Musashi's duel, the sick Otsū leaves Lord Karasumaru's house with Jōtarō and limps toward the Ginkakuji, while Karasumaru's men search the approaches to Ichijōji.",
-      "characters": [
-        "otsu",
-        "jotaro"
-      ],
-      "referenced_characters": [
-        "karasumaru_mitsuhiro",
-        "musashi"
-      ],
-      "groups": [],
-      "referenced_groups": [],
-      "location": "karasumaru_house",
-      "origin": "karasumaru_house",
-      "destination": "ichijoji_mountain_approach",
-      "source_ref": "data/source/book4/chapter15-a-meeting-in-the-moonlight.txt:L301-L330",
-      "source_file": "data/source/book4/chapter15-a-meeting-in-the-moonlight.txt",
-      "certainty": "explicit",
-      "movement_status": "arrival_confirmed",
-      "section": 47
     },
     {
       "id": "b4c16-e01",

@@ -297,10 +297,10 @@
       "event_ids": [
         "b3c4_e01",
         "b3c4_e02",
+        "b3c4-fc-01",
         "b3c4_e03",
         "b3c4_e04",
-        "b3c4-audit-references",
-        "b3c4-fc-01"
+        "b3c4-audit-references"
       ],
       "character_state_ids": [
         "b3c4-state-akemi",
@@ -558,8 +558,8 @@
       "event_ids": [
         "b3c10_e01",
         "b3c10_e02",
-        "b3c10-audit-captive-route",
         "b3c10_e03",
+        "b3c10-audit-captive-route",
         "b3c10_e04",
         "b3c10-audit-s08",
         "b3c10_e05",
@@ -693,13 +693,13 @@
       ],
       "event_ids": [
         "b3c13_e01",
+        "b3c13-fc-01",
         "b3c13_e02",
         "b3c13_e03",
         "b3c13_e04",
         "b3c13_e05",
         "b3c13_e06",
-        "b3c13-audit-references",
-        "b3c13-fc-01"
+        "b3c13-audit-references"
       ],
       "character_state_ids": [
         "b3c13-state-musashi",
@@ -2318,6 +2318,32 @@
       "section": 23
     },
     {
+      "id": "b3c4-fc-01",
+      "chapter": "b3c4",
+      "section": 23,
+      "type": "departure",
+      "description": "After a word with Seijūrō, Tōji leaves the Sumiyoshi inn for Kyoto with Okō right after breakfast, before the disciples can question him about his topknot.",
+      "characters": [
+        "gion_toji",
+        "oko"
+      ],
+      "referenced_characters": [
+        "yoshioka_seijuro"
+      ],
+      "groups": [],
+      "referenced_groups": [
+        "yoshioka_disciples"
+      ],
+      "location": "sumiyoshi_inn",
+      "origin": "sumiyoshi_inn",
+      "destination": null,
+      "destination_label": "Kyoto",
+      "movement_status": "direction_only",
+      "certainty": "explicit",
+      "source_ref": "data/source/book3/chapter4-the-seashell-of-forgetfulness.txt:L195-L200",
+      "source_file": "data/source/book3/chapter4-the-seashell-of-forgetfulness.txt"
+    },
+    {
       "id": "b3c4_e03",
       "chapter": "b3c4",
       "type": "search",
@@ -2378,32 +2404,6 @@
       "source_ref": "data/source/book3/chapter4-the-seashell-of-forgetfulness.txt",
       "source_file": "data/source/book3/chapter4-the-seashell-of-forgetfulness.txt",
       "movement_status": null
-    },
-    {
-      "id": "b3c4-fc-01",
-      "chapter": "b3c4",
-      "section": 23,
-      "type": "departure",
-      "description": "After a word with Seijūrō, Tōji leaves the Sumiyoshi inn for Kyoto with Okō right after breakfast, before the disciples can question him about his topknot.",
-      "characters": [
-        "gion_toji",
-        "oko"
-      ],
-      "referenced_characters": [
-        "yoshioka_seijuro"
-      ],
-      "groups": [],
-      "referenced_groups": [
-        "yoshioka_disciples"
-      ],
-      "location": "sumiyoshi_inn",
-      "origin": "sumiyoshi_inn",
-      "destination": null,
-      "destination_label": "Kyoto",
-      "movement_status": "direction_only",
-      "certainty": "explicit",
-      "source_ref": "data/source/book3/chapter4-the-seashell-of-forgetfulness.txt:L195-L200",
-      "source_file": "data/source/book3/chapter4-the-seashell-of-forgetfulness.txt"
     },
     {
       "id": "b3c5_e01",
@@ -3082,27 +3082,6 @@
       "section": 29
     },
     {
-      "id": "b3c10-audit-captive-route",
-      "chapter": "b3c10",
-      "section": 29,
-      "type": "coerced_journey",
-      "characters": [
-        "otsu"
-      ],
-      "referenced_characters": [
-        "kohei"
-      ],
-      "groups": [],
-      "referenced_groups": [],
-      "location": null,
-      "destination": "yasugawa",
-      "movement_status": "intended_destination",
-      "description": "Baiken’s associates take Otsū toward Yasugawa; Jōtarō has escaped on the bolting horse and does not share this route. Arrival at Yasugawa is not established.",
-      "source_ref": "data/source/book3/chapter10-the-flying-horse.txt:L403-L414",
-      "source_file": "data/source/book3/chapter10-the-flying-horse.txt",
-      "certainty": "explicit"
-    },
-    {
       "id": "b3c10_e03",
       "chapter": "b3c10",
       "type": "separation",
@@ -3122,6 +3101,27 @@
         "legacy_movement_status": "departure_confirmed"
       },
       "section": 29
+    },
+    {
+      "id": "b3c10-audit-captive-route",
+      "chapter": "b3c10",
+      "section": 29,
+      "type": "coerced_journey",
+      "characters": [
+        "otsu"
+      ],
+      "referenced_characters": [
+        "kohei"
+      ],
+      "groups": [],
+      "referenced_groups": [],
+      "location": null,
+      "destination": "yasugawa",
+      "movement_status": "intended_destination",
+      "description": "Baiken’s associates take Otsū toward Yasugawa; Jōtarō has escaped on the bolting horse and does not share this route. Arrival at Yasugawa is not established.",
+      "source_ref": "data/source/book3/chapter10-the-flying-horse.txt:L403-L414",
+      "source_file": "data/source/book3/chapter10-the-flying-horse.txt",
+      "certainty": "explicit"
     },
     {
       "id": "b3c10_e04",
@@ -3487,6 +3487,31 @@
       "section": 32
     },
     {
+      "id": "b3c13-fc-01",
+      "chapter": "b3c13",
+      "section": 32,
+      "type": "movement",
+      "description": "Before dawn Otsū leaves the Karasumaru residence, where she and Jōtarō have been staying, in a kimono given her by the family, and goes by way of Gion Shrine and Kiyomizudera to the Gojō Avenue bridge.",
+      "characters": [
+        "otsu"
+      ],
+      "referenced_characters": [
+        "jotaro"
+      ],
+      "groups": [],
+      "referenced_groups": [],
+      "location": "karasumaru_house",
+      "origin": "karasumaru_house",
+      "via": [
+        "kiyomizudera"
+      ],
+      "destination": "kamo_river_gojo",
+      "movement_status": "arrival_confirmed",
+      "certainty": "strong_inference",
+      "source_ref": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt:L109-L119",
+      "source_file": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt"
+    },
+    {
       "id": "b3c13_e02",
       "chapter": "b3c13",
       "type": "reunion_and_disclosure",
@@ -3617,31 +3642,6 @@
       "source_ref": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt",
       "source_file": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt",
       "movement_status": null
-    },
-    {
-      "id": "b3c13-fc-01",
-      "chapter": "b3c13",
-      "section": 32,
-      "type": "movement",
-      "description": "Before dawn Otsū leaves the Karasumaru residence, where she and Jōtarō have been staying, in a kimono given her by the family, and goes by way of Gion Shrine and Kiyomizudera to the Gojō Avenue bridge.",
-      "characters": [
-        "otsu"
-      ],
-      "referenced_characters": [
-        "jotaro"
-      ],
-      "groups": [],
-      "referenced_groups": [],
-      "location": "karasumaru_house",
-      "origin": "karasumaru_house",
-      "via": [
-        "kiyomizudera"
-      ],
-      "destination": "kamo_river_gojo",
-      "movement_status": "arrival_confirmed",
-      "certainty": "strong_inference",
-      "source_ref": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt:L109-L119",
-      "source_file": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt"
     }
   ],
   "character_states": [

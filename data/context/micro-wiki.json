@@ -1,8 +1,8 @@
 {
-  "version": 12,
-  "description": "Reader-facing micro-wiki for lightly mentioned historical people, families, clans, factions, institutions, events, places and named historical works through Book VI. The novel provides the trigger and an authoritative external source provides concise historical context.",
+  "version": 13,
+  "description": "Reader-facing micro-wiki for lightly mentioned historical people, families, clans, factions, institutions, events, places and named historical works through Book VII. The novel provides the trigger and an authoritative external source provides concise historical context.",
   "source_policy": {
-    "novel_trigger_source": "Canonical local chapter corpus under data/source/book1 through data/source/book6",
+    "novel_trigger_source": "Canonical local chapter corpus under data/source/book1 through data/source/book7",
     "historical_context_source": "authoritative external historical source",
     "rule": "Never merge external historical facts into novel evidence."
   },
@@ -270,46 +270,130 @@
       }
     },
     {
-      "id":"oda_nobunaga","type":"historical_person","display_name":"Oda Nobunaga",
-      "novel_trigger":{"first_section":9,"name_in_text":"Oda Nobunaga","context":"The opening of Book II uses Nobunaga's career and death to frame Kyoto's recent political past."},
-      "wiki":{"summary":"Japanese military leader (1534–1582) whose campaigns transformed the late Sengoku political order. The authority source fixes identity and dates; the novel's interpretation remains literary context."},
-      "source":{"title":"Oda Nobunaga, 1534–1582 — authority record","publisher":"National Diet Library","url":"https://id.ndl.go.jp/auth/ndlna/00624313"}
+      "id": "oda_nobunaga",
+      "type": "historical_person",
+      "display_name": "Oda Nobunaga",
+      "novel_trigger": {
+        "first_section": 9,
+        "name_in_text": "Oda Nobunaga",
+        "context": "The opening of Book II uses Nobunaga's career and death to frame Kyoto's recent political past."
+      },
+      "wiki": {
+        "summary": "Japanese military leader (1534–1582) whose campaigns transformed the late Sengoku political order. The authority source fixes identity and dates; the novel's interpretation remains literary context."
+      },
+      "source": {
+        "title": "Oda Nobunaga, 1534–1582 — authority record",
+        "publisher": "National Diet Library",
+        "url": "https://id.ndl.go.jp/auth/ndlna/00624313"
+      }
     },
     {
-      "id":"toyotomi_hideyoshi","type":"historical_person","display_name":"Toyotomi Hideyoshi",
-      "novel_trigger":{"first_section":9,"name_in_text":"Toyotomi Hideyoshi","context":"Book II's opening chronology names Hideyoshi as Nobunaga's successor and as the predecessor to Tokugawa supremacy."},
-      "wiki":{"summary":"Japanese ruler (1536–1598) who held the office of kanpaku. The institutional authority record also preserves Hashiba Hideyoshi among his variant names."},
-      "source":{"title":"Toyotomi Hideyoshi, 1536–1598 — authority record","publisher":"National Diet Library","url":"https://id.ndl.go.jp/auth/ndlna/00272338"}
+      "id": "toyotomi_hideyoshi",
+      "type": "historical_person",
+      "display_name": "Toyotomi Hideyoshi",
+      "novel_trigger": {
+        "first_section": 9,
+        "name_in_text": "Toyotomi Hideyoshi",
+        "context": "Book II's opening chronology names Hideyoshi as Nobunaga's successor and as the predecessor to Tokugawa supremacy."
+      },
+      "wiki": {
+        "summary": "Japanese ruler (1536–1598) who held the office of kanpaku. The institutional authority record also preserves Hashiba Hideyoshi among his variant names."
+      },
+      "source": {
+        "title": "Toyotomi Hideyoshi, 1536–1598 — authority record",
+        "publisher": "National Diet Library",
+        "url": "https://id.ndl.go.jp/auth/ndlna/00272338"
+      }
     },
     {
-      "id":"tokugawa_hidetada","type":"historical_person","display_name":"Tokugawa Hidetada",
-      "novel_trigger":{"first_section":9,"name_in_text":"Hidetada","context":"The political introduction states that Ieyasu transferred the shogunal title to his third son Hidetada."},
-      "wiki":{"summary":"Second Tokugawa shogun (1579–1632), son of Tokugawa Ieyasu. This historical identification does not validate the novel's broader political narration."},
-      "source":{"title":"Tokugawa Hidetada, 1579–1632 — authority record","publisher":"National Diet Library","url":"https://id.ndl.go.jp/auth/ndlna/00625967"}
+      "id": "tokugawa_hidetada",
+      "type": "historical_person",
+      "display_name": "Tokugawa Hidetada",
+      "novel_trigger": {
+        "first_section": 9,
+        "name_in_text": "Hidetada",
+        "context": "The political introduction states that Ieyasu transferred the shogunal title to his third son Hidetada."
+      },
+      "wiki": {
+        "summary": "Second Tokugawa shogun (1579–1632), son of Tokugawa Ieyasu. This historical identification does not validate the novel's broader political narration."
+      },
+      "source": {
+        "title": "Tokugawa Hidetada, 1579–1632 — authority record",
+        "publisher": "National Diet Library",
+        "url": "https://id.ndl.go.jp/auth/ndlna/00625967"
+      }
     },
     {
-      "id":"toyotomi_hideyori","type":"historical_person","display_name":"Toyotomi Hideyori",
-      "novel_trigger":{"first_section":9,"name_in_text":"Toyotomi Hideyori","context":"Book II names Hideyori at Osaka Castle while explaining the unsettled Tokugawa–Toyotomi balance."},
-      "wiki":{"summary":"Son and heir of Toyotomi Hideyoshi (1593–1615), associated with Osaka Castle and the final Toyotomi resistance. Only this general identity is supplied as context."},
-      "source":{"title":"Toyotomi Hideyori, 1593–1615 — authority record","publisher":"National Diet Library","url":"https://id.ndl.go.jp/auth/ndlna/00626440"}
+      "id": "toyotomi_hideyori",
+      "type": "historical_person",
+      "display_name": "Toyotomi Hideyori",
+      "novel_trigger": {
+        "first_section": 9,
+        "name_in_text": "Toyotomi Hideyori",
+        "context": "Book II names Hideyori at Osaka Castle while explaining the unsettled Tokugawa–Toyotomi balance."
+      },
+      "wiki": {
+        "summary": "Son and heir of Toyotomi Hideyoshi (1593–1615), associated with Osaka Castle and the final Toyotomi resistance. Only this general identity is supplied as context."
+      },
+      "source": {
+        "title": "Toyotomi Hideyori, 1593–1615 — authority record",
+        "publisher": "National Diet Library",
+        "url": "https://id.ndl.go.jp/auth/ndlna/00626440"
+      }
     },
     {
-      "id":"okuni_kabuki","type":"historical_performance_tradition","display_name":"Okuni's kabuki-odori",
-      "novel_trigger":{"first_section":9,"name_in_text":"Okuni Kabuki","context":"Seijūrō and his companions discuss attending the popular Okuni performance in Kyoto."},
-      "wiki":{"summary":"At the start of the seventeenth century, a woman calling herself an Izumo shrine maiden, Okuni, made kabuki-odori highly popular in Kyoto; the form used song, dance and the fashions of kabukimono."},
-      "source":{"title":"The Beginning — History of Kabuki","publisher":"National Theatre of Japan / Japan Arts Council","url":"https://www2.ntj.jac.go.jp/unesco/kabuki/en/history/history1.html"}
+      "id": "okuni_kabuki",
+      "type": "historical_performance_tradition",
+      "display_name": "Okuni's kabuki-odori",
+      "novel_trigger": {
+        "first_section": 9,
+        "name_in_text": "Okuni Kabuki",
+        "context": "Seijūrō and his companions discuss attending the popular Okuni performance in Kyoto."
+      },
+      "wiki": {
+        "summary": "At the start of the seventeenth century, a woman calling herself an Izumo shrine maiden, Okuni, made kabuki-odori highly popular in Kyoto; the form used song, dance and the fashions of kabukimono."
+      },
+      "source": {
+        "title": "The Beginning — History of Kabuki",
+        "publisher": "National Theatre of Japan / Japan Arts Council",
+        "url": "https://www2.ntj.jac.go.jp/unesco/kabuki/en/history/history1.html"
+      }
     },
     {
-      "id":"yagyu_sekishusai_historical","type":"historical_person","display_name":"Yagyū Muneyoshi (Sekishūsai)",
-      "novel_trigger":{"first_section":13,"name_in_text":"Yagyū Muneyoshi / Sekishūsai","context":"Travelers describe the retired Yagyū master at Koyagyū before he later enters the narrative physically."},
-      "wiki":{"summary":"Nara City's historical material identifies Yagyū Munetoshi (Sekishūsai, 1527–1606) as a leading Yagyū figure and links his tradition with Kamiizumi Nobutsuna. The novel's meetings and dialogue are not treated as documentary history."},
-      "source":{"title":"Yagyū historical figures guide","publisher":"Nara City","url":"https://www.city.nara.lg.jp/uploaded/attachment/150695.pdf"}
+      "id": "yagyu_sekishusai_historical",
+      "type": "historical_person",
+      "display_name": "Yagyū Muneyoshi (Sekishūsai)",
+      "novel_trigger": {
+        "first_section": 13,
+        "name_in_text": "Yagyū Muneyoshi / Sekishūsai",
+        "context": "Travelers describe the retired Yagyū master at Koyagyū before he later enters the narrative physically."
+      },
+      "wiki": {
+        "summary": "Nara City's historical material identifies Yagyū Munetoshi (Sekishūsai, 1527–1606) as a leading Yagyū figure and links his tradition with Kamiizumi Nobutsuna. The novel's meetings and dialogue are not treated as documentary history."
+      },
+      "source": {
+        "title": "Yagyū historical figures guide",
+        "publisher": "Nara City",
+        "url": "https://www.city.nara.lg.jp/uploaded/attachment/150695.pdf"
+      }
     },
     {
-      "id":"yagyu_munenori_historical","type":"historical_person","display_name":"Yagyū Munenori",
-      "novel_trigger":{"first_section":13,"name_in_text":"Munenori, lord of Tajima","context":"Travelers identify Munenori as Sekishūsai's heir and report that he is away in Edo; this remains a mention, not physical presence."},
-      "wiki":{"summary":"Nara City's guide identifies Munenori as Sekishūsai's fifth son, a servant of Tokugawa Ieyasu and sword instructor to the second and third shoguns; he later became the first Yagyū daimyo."},
-      "source":{"title":"Yagyū historical figures guide","publisher":"Nara City","url":"https://www.city.nara.lg.jp/uploaded/attachment/150695.pdf"}
+      "id": "yagyu_munenori_historical",
+      "type": "historical_person",
+      "display_name": "Yagyū Munenori",
+      "novel_trigger": {
+        "first_section": 13,
+        "name_in_text": "Munenori, lord of Tajima",
+        "context": "Travelers identify Munenori as Sekishūsai's heir and report that he is away in Edo; this remains a mention, not physical presence."
+      },
+      "wiki": {
+        "summary": "Nara City's guide identifies Munenori as Sekishūsai's fifth son, a servant of Tokugawa Ieyasu and sword instructor to the second and third shoguns; he later became the first Yagyū daimyo."
+      },
+      "source": {
+        "title": "Yagyū historical figures guide",
+        "publisher": "Nara City",
+        "url": "https://www.city.nara.lg.jp/uploaded/attachment/150695.pdf"
+      }
     },
     {
       "id": "hozoin_ryu",
@@ -330,28 +414,76 @@
       }
     },
     {
-      "id":"kamiizumi_nobutsuna","type":"historical_person","display_name":"Kamiizumi Nobutsuna (Lord Ise-no-kami)",
-      "novel_trigger":{"first_section":14,"name_in_text":"Lord Kōizumi of Ise","context":"Book II names the master associated with In'ei and Yagyū Muneyoshi; the translation's Kōizumi is normalized cautiously to the historically documented Kamiizumi tradition."},
-      "wiki":{"summary":"Sword master Kamiizumi Nobutsuna, also styled Ise-no-kami, is linked in Nara City's Yagyū historical material with Sekishūsai. The novel's translated name and anecdotes remain literary evidence."},
-      "source":{"title":"Yagyū historical figures guide","publisher":"Nara City","url":"https://www.city.nara.lg.jp/uploaded/attachment/150695.pdf"}
+      "id": "kamiizumi_nobutsuna",
+      "type": "historical_person",
+      "display_name": "Kamiizumi Nobutsuna (Lord Ise-no-kami)",
+      "novel_trigger": {
+        "first_section": 14,
+        "name_in_text": "Lord Kōizumi of Ise",
+        "context": "Book II names the master associated with In'ei and Yagyū Muneyoshi; the translation's Kōizumi is normalized cautiously to the historically documented Kamiizumi tradition."
+      },
+      "wiki": {
+        "summary": "Sword master Kamiizumi Nobutsuna, also styled Ise-no-kami, is linked in Nara City's Yagyū historical material with Sekishūsai. The novel's translated name and anecdotes remain literary evidence."
+      },
+      "source": {
+        "title": "Yagyū historical figures guide",
+        "publisher": "Nara City",
+        "url": "https://www.city.nara.lg.jp/uploaded/attachment/150695.pdf"
+      }
     },
     {
-      "id":"fushimi_castle_historical","type":"historical_place_context","display_name":"Fushimi castle town and port",
-      "novel_trigger":{"first_section":20,"name_in_text":"Fushimi Castle works","context":"Matahachi works at the large construction site and later hides in Fushimi."},
-      "wiki":{"summary":"Kyoto City's history describes Fushimi as a road-and-water transport hub shaped by Hideyoshi's castle construction and port development. This supports the broad setting, not the exact worksite."},
-      "source":{"title":"History of Fushimi","publisher":"Kyoto City, Fushimi Ward","url":"https://www.city.kyoto.lg.jp/fushimi/page/0000013318.html"}
+      "id": "fushimi_castle_historical",
+      "type": "historical_place_context",
+      "display_name": "Fushimi castle town and port",
+      "novel_trigger": {
+        "first_section": 20,
+        "name_in_text": "Fushimi Castle works",
+        "context": "Matahachi works at the large construction site and later hides in Fushimi."
+      },
+      "wiki": {
+        "summary": "Kyoto City's history describes Fushimi as a road-and-water transport hub shaped by Hideyoshi's castle construction and port development. This supports the broad setting, not the exact worksite."
+      },
+      "source": {
+        "title": "History of Fushimi",
+        "publisher": "Kyoto City, Fushimi Ward",
+        "url": "https://www.city.kyoto.lg.jp/fushimi/page/0000013318.html"
+      }
     },
     {
-      "id":"sasaki_kojiro_historical","type":"historical_person","display_name":"Sasaki Kojirō",
-      "novel_trigger":{"first_section":25,"name_in_text":"Sasaki Kojirō / Ganryū","context":"Seijūrō explicitly identifies the previously unnamed young swordsman; this does not identify the earlier dead certificate bearer."},
-      "wiki":{"summary":"The National Diet Library maintains a personal-name authority for Sasaki Kojirō as a swordsman and records 1612 as his death year. The novel's biography and encounters remain literary evidence."},
-      "source":{"title":"Sasaki Kojirō — authority record","publisher":"National Diet Library Authorities","url":"https://id.ndl.go.jp/auth/ndlna/00623269"}
+      "id": "sasaki_kojiro_historical",
+      "type": "historical_person",
+      "display_name": "Sasaki Kojirō",
+      "novel_trigger": {
+        "first_section": 25,
+        "name_in_text": "Sasaki Kojirō / Ganryū",
+        "context": "Seijūrō explicitly identifies the previously unnamed young swordsman; this does not identify the earlier dead certificate bearer."
+      },
+      "wiki": {
+        "summary": "The National Diet Library maintains a personal-name authority for Sasaki Kojirō as a swordsman and records 1612 as his death year. The novel's biography and encounters remain literary evidence."
+      },
+      "source": {
+        "title": "Sasaki Kojirō — authority record",
+        "publisher": "National Diet Library Authorities",
+        "url": "https://id.ndl.go.jp/auth/ndlna/00623269"
+      }
     },
     {
-      "id":"sumiyoshi_taisha_historical","type":"historical_institution","display_name":"Sumiyoshi Taisha",
-      "novel_trigger":{"first_section":23,"name_in_text":"Sumiyoshi shrine","context":"The Yoshioka party stays near the shrine and Akemi reaches the Sumiyoshi shore."},
-      "wiki":{"summary":"The shrine's official chronology supports its long historical presence at Sumiyoshi while noting scholarly debate around its traditional foundation date. It does not authenticate the novel's inn or shoreline scenes."},
-      "source":{"title":"History of Sumiyoshi Taisha","publisher":"Sumiyoshi Taisha","url":"https://www.sumiyoshitaisha.net/about/history.html"}
+      "id": "sumiyoshi_taisha_historical",
+      "type": "historical_institution",
+      "display_name": "Sumiyoshi Taisha",
+      "novel_trigger": {
+        "first_section": 23,
+        "name_in_text": "Sumiyoshi shrine",
+        "context": "The Yoshioka party stays near the shrine and Akemi reaches the Sumiyoshi shore."
+      },
+      "wiki": {
+        "summary": "The shrine's official chronology supports its long historical presence at Sumiyoshi while noting scholarly debate around its traditional foundation date. It does not authenticate the novel's inn or shoreline scenes."
+      },
+      "source": {
+        "title": "History of Sumiyoshi Taisha",
+        "publisher": "Sumiyoshi Taisha",
+        "url": "https://www.sumiyoshitaisha.net/about/history.html"
+      }
     },
     {
       "id": "tsukahara_bokuden_historical",
@@ -372,10 +504,22 @@
       }
     },
     {
-      "id":"ise_jingu_historical","type":"historical_institution","display_name":"Ise Jingū (Naikū)",
-      "novel_trigger":{"first_section":26,"name_in_text":"Inner Shrine","context":"Musashi approaches Naikū, purifies himself in the Isuzu River and leaves his swords before climbing Eagle Mountain."},
-      "wiki":{"summary":"Official Jingū material identifies Naikū and the Uji Bridge over the Isuzugawa at its entrance. This supports the general geography without fixing narrative scene coordinates."},
-      "source":{"title":"About Ise Jingū","publisher":"Ise Jingū","url":"https://www.isejingu.or.jp/en/about/index.html"}
+      "id": "ise_jingu_historical",
+      "type": "historical_institution",
+      "display_name": "Ise Jingū (Naikū)",
+      "novel_trigger": {
+        "first_section": 26,
+        "name_in_text": "Inner Shrine",
+        "context": "Musashi approaches Naikū, purifies himself in the Isuzu River and leaves his swords before climbing Eagle Mountain."
+      },
+      "wiki": {
+        "summary": "Official Jingū material identifies Naikū and the Uji Bridge over the Isuzugawa at its entrance. This supports the general geography without fixing narrative scene coordinates."
+      },
+      "source": {
+        "title": "About Ise Jingū",
+        "publisher": "Ise Jingū",
+        "url": "https://www.isejingu.or.jp/en/about/index.html"
+      }
     },
     {
       "id": "karasumaru_mitsuhiro_historical",
@@ -419,10 +563,22 @@
       }
     },
     {
-      "id":"honami_koetsu_historical","type":"historical_person","display_name":"Hon'ami Kōetsu",
-      "novel_trigger":{"first_section":34,"name_in_text":"Hon'ami Kōetsu","context":"Musashi meets Kōetsu and Myōshū at a tea picnic; the invitation to Hon'ami Lane has not yet become a stay."},
-      "wiki":{"summary":"Kyoto National Museum describes Kōetsu (1558–1637) as a calligrapher and maker in lacquer and ceramics from the Hon'ami sword-polishing and appraisal family. His meetings with Musashi remain literary scenes."},
-      "source":{"title":"Rinpa: The Aesthetics of the Capital","publisher":"Kyoto National Museum","url":"https://www.kyohaku.go.jp/old/eng/special/koremade/20151010_rinpa.html"}
+      "id": "honami_koetsu_historical",
+      "type": "historical_person",
+      "display_name": "Hon'ami Kōetsu",
+      "novel_trigger": {
+        "first_section": 34,
+        "name_in_text": "Hon'ami Kōetsu",
+        "context": "Musashi meets Kōetsu and Myōshū at a tea picnic; the invitation to Hon'ami Lane has not yet become a stay."
+      },
+      "wiki": {
+        "summary": "Kyoto National Museum describes Kōetsu (1558–1637) as a calligrapher and maker in lacquer and ceramics from the Hon'ami sword-polishing and appraisal family. His meetings with Musashi remain literary scenes."
+      },
+      "source": {
+        "title": "Rinpa: The Aesthetics of the Capital",
+        "publisher": "Kyoto National Museum",
+        "url": "https://www.kyohaku.go.jp/old/eng/special/koremade/20151010_rinpa.html"
+      }
     },
     {
       "id": "rengeoin_historical",
@@ -461,10 +617,22 @@
       }
     },
     {
-      "id":"ichijoji_sagarimatsu_historical","type":"historical_place_context","display_name":"Ichijōji Sagarimatsu",
-      "novel_trigger":{"first_section":44,"name_in_text":"Ichijōji Sagarimatsu","context":"The Yoshioka men name the spreading pine as the site for their public duel with Musashi."},
-      "wiki":{"summary":"Kyoto's official guide identifies an old traffic point and presents the Musashi–Yoshioka episode as a famous legend; the present pine is a later generation. This is not independent proof of the novel's battle."},
-      "source":{"title":"Ichijōji Sagarimatsu","publisher":"Kyoto City Official Travel Guide","url":"https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=103"}
+      "id": "ichijoji_sagarimatsu_historical",
+      "type": "historical_place_context",
+      "display_name": "Ichijōji Sagarimatsu",
+      "novel_trigger": {
+        "first_section": 44,
+        "name_in_text": "Ichijōji Sagarimatsu",
+        "context": "The Yoshioka men name the spreading pine as the site for their public duel with Musashi."
+      },
+      "wiki": {
+        "summary": "Kyoto's official guide identifies an old traffic point and presents the Musashi–Yoshioka episode as a famous legend; the present pine is a later generation. This is not independent proof of the novel's battle."
+      },
+      "source": {
+        "title": "Ichijōji Sagarimatsu",
+        "publisher": "Kyoto City Official Travel Guide",
+        "url": "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=103"
+      }
     },
     {
       "id": "enryakuji_historical",
@@ -503,21 +671,203 @@
       }
     },
     {
-      "id":"male_female_waterfalls_literary","type":"literary_place_context","display_name":"Otaki and Metaki waterfalls",
-      "novel_trigger":{"first_section":53,"name_in_text":"Male and Female Waterfalls","context":"The eastbound party pauses at the paired waterfalls while Musashi performs austerity."},
-      "wiki":{"summary":"Nagiso Tourism Association identifies the two waterfalls near the Tsumago–Magome route with the Musashi–Otsū episode in Yoshikawa's novel. This validates the intended literary location, not historical biography or exact routing."},
-      "source":{"title":"O-taki and Me-taki Waterfalls","publisher":"Nagiso Tourism Association","url":"https://nagiso.jp/topics/o-taki-and-me-taki-waterfalls/"}
+      "id": "male_female_waterfalls_literary",
+      "type": "literary_place_context",
+      "display_name": "Otaki and Metaki waterfalls",
+      "novel_trigger": {
+        "first_section": 53,
+        "name_in_text": "Male and Female Waterfalls",
+        "context": "The eastbound party pauses at the paired waterfalls while Musashi performs austerity."
+      },
+      "wiki": {
+        "summary": "Nagiso Tourism Association identifies the two waterfalls near the Tsumago–Magome route with the Musashi–Otsū episode in Yoshikawa's novel. This validates the intended literary location, not historical biography or exact routing."
+      },
+      "source": {
+        "title": "O-taki and Me-taki Waterfalls",
+        "publisher": "Nagiso Tourism Association",
+        "url": "https://nagiso.jp/topics/o-taki-and-me-taki-waterfalls/"
+      }
     },
-    {"id":"fukushima_checkpoint_historical","type":"historical_place_context","display_name":"Fukushima checkpoint","novel_trigger":{"first_section":54,"name_in_text":"Fukushima barrier","context":"Karasumaru's letter lets Otsū and Jōtarō pass the checkpoint before their separation."},"wiki":{"summary":"Kiso Town identifies Fukushima as one of the major Edo-period checkpoints and a transport junction. This supports the broad locality, not the novel's precise passage geometry."},"source":{"title":"National Historic Site: Fukushima Barrier Ruins","publisher":"Kiso Town","url":"https://www.town-kiso.com/manabu/rekishi/bunkazai/m100079/"}},
-    {"id":"narai_juku_historical","type":"historical_place_context","display_name":"Narai-juku","novel_trigger":{"first_section":55,"name_in_text":"Narai","context":"Reports direct the search for Jōtarō toward Daizō's business in Narai."},"wiki":{"summary":"Shiojiri City documents Narai as a Nakasendō post-town settlement along the Narai River. Daizō's premises and the novel's exact movements remain unmapped."},"source":{"title":"Shiojiri City Narai","publisher":"Shiojiri City","url":"https://www.city.shiojiri.lg.jp/site/bunkazaihouhou/29585.html"}},
-    {"id":"shimosuwa_historical","type":"historical_place_context","display_name":"Shimosuwa post town","novel_trigger":{"first_section":58,"name_in_text":"Shimosuwa","context":"Musashi stops at the hot springs and meets Ishimoda Geki."},"wiki":{"summary":"Shimosuwa Town describes the locality as the junction of the Nakasendō and Kōshū routes, a hot-spring post town and a Suwa shrine gateway. The novel's inn and route are not pinpointed."},"source":{"title":"Shimosuwa Historical Landscape Plan","publisher":"Shimosuwa Town","url":"https://www.town.shimosuwa.lg.jp/www/contents/1001000000491/index.html"}},
-    {"id":"yakuoin_hachioji_historical","type":"historical_place_context","display_name":"Mount Takao Yakuōin and Hachiōji","novel_trigger":{"first_section":61,"name_in_text":"Yakuōin / Hachiōji","context":"The separated travelers pass through the temple and Hachiōji streams."},"wiki":{"summary":"Hachiōji City's cultural material supports Mount Takao and Yakuōin as a longstanding religious setting. It does not locate the novel's inn, moat or burial mound."},"source":{"title":"Hachiōji Story: Principal Cultural Properties","publisher":"Hachiōji City","url":"https://www.city.hachioji.tokyo.jp/kankobunka/003/monogatari/p026961.html"}},
-    {"id":"early_edo_urban_context","type":"historical_place_context","display_name":"Early Edo, Nihombashi and the Sumida","novel_trigger":{"first_section":63,"name_in_text":"Edo / Nihombashi","context":"Osugi enters the rapidly developing city and reaches Nihombashi."},"wiki":{"summary":"Tokyo public authorities document the broad early-Edo development chronology and historical Sumida context. Private homes, ferry points and individual narrative routes remain unresolved."},"source":{"title":"Tokyo chronology","publisher":"Tokyo Metropolitan Government","url":"https://www.metro.tokyo.lg.jp/tosei/tokyoto/profile/gaiyo/nenpyo"}},
-    {"id":"sensoji_historical","type":"historical_institution","display_name":"Sensōji / Asakusa Kannon","novel_trigger":{"first_section":64,"name_in_text":"Sensōji","context":"Yajibei's party travels to Sensōji while a donation plaque supplies only a report about Daizō."},"wiki":{"summary":"Sensōji's official history supports the institution's continuity and Sumida origin tradition. The donation plaque and the novel's boat journey remain narrative claims."},"source":{"title":"Asakusa Kannon Sensōji","publisher":"Sensōji","url":"https://www.senso-ji.jp/english/"}},
-    {"id":"kanda_myojin_historical","type":"historical_institution","display_name":"Kanda Myōjin","novel_trigger":{"first_section":64,"name_in_text":"Kanda Myōjin","context":"A donation record is mentioned while Yajibei's party traces Daizō's reported activity."},"wiki":{"summary":"The shrine's official history documents its early-Edo relocations and enshrinement tradition. Daizō's reported donation is not independently authenticated."},"source":{"title":"What's Kanda Myōjin?","publisher":"Kanda Myōjin","url":"https://www.kandamyoujin.or.jp/what/"}},
-    {"id":"tone_river_works_historical","type":"historical_event_context","display_name":"Tone River early-modern works","novel_trigger":{"first_section":68,"name_in_text":"the Tone River had repeatedly flooded the flatlands","context":"Surveying Hōtengahara for farming, Musashi faces land the Tone River has repeatedly flooded."},"wiki":{"summary":"MLIT describes the early-modern eastward diversion of the Tone as a long sequence of works tied to flood control, new fields and transport. This does not identify fictional Hōtengahara."},"source":{"title":"Eastward diversion of the Tone River","publisher":"MLIT Kanto Regional Development Bureau","url":"https://www.ktr.mlit.go.jp/tonejo/tonejo00185.html"}},
-    {"id":"azabu_iigura_historical","type":"historical_place_context","display_name":"Azabu and Iigura","novel_trigger":{"first_section":73,"name_in_text":"Azabu / Iigura","context":"Iori loses his way while attempting to deliver Musashi's letter to the Yagyū residence."},"wiki":{"summary":"Minato City documents Azabu and Iigura as historical place names. The novel's Yagyū residence and Iori's precise route are not geolocated from this correspondence."},"source":{"title":"History of place names: Azabu area","publisher":"Minato City","url":"https://www.city.minato.tokyo.jp/kouhou/kuse/gaiyo/chimerekishi/index-azabu.html"}},
-    {"id":"akagi_ushigome_historical","type":"historical_place_context","display_name":"Akagi shrine and Ushigome","novel_trigger":{"first_section":79,"name_in_text":"Akagi Myōjin / Ushigome","context":"Musashi brings the recovering Shinzō within sight of his father's house."},"wiki":{"summary":"Shinjuku City's cultural register supports the Akagi shrine tradition in Ushigome while cautioning that parts of the received chronology are estimated. The Hōjō house remains unmapped."},"source":{"title":"Shinjuku cultural-property register","publisher":"Shinjuku City","url":"https://www.city.shinjuku.lg.jp/content/000360259.pdf"}},
+    {
+      "id": "fukushima_checkpoint_historical",
+      "type": "historical_place_context",
+      "display_name": "Fukushima checkpoint",
+      "novel_trigger": {
+        "first_section": 54,
+        "name_in_text": "Fukushima barrier",
+        "context": "Karasumaru's letter lets Otsū and Jōtarō pass the checkpoint before their separation."
+      },
+      "wiki": {
+        "summary": "Kiso Town identifies Fukushima as one of the major Edo-period checkpoints and a transport junction. This supports the broad locality, not the novel's precise passage geometry."
+      },
+      "source": {
+        "title": "National Historic Site: Fukushima Barrier Ruins",
+        "publisher": "Kiso Town",
+        "url": "https://www.town-kiso.com/manabu/rekishi/bunkazai/m100079/"
+      }
+    },
+    {
+      "id": "narai_juku_historical",
+      "type": "historical_place_context",
+      "display_name": "Narai-juku",
+      "novel_trigger": {
+        "first_section": 55,
+        "name_in_text": "Narai",
+        "context": "Reports direct the search for Jōtarō toward Daizō's business in Narai."
+      },
+      "wiki": {
+        "summary": "Shiojiri City documents Narai as a Nakasendō post-town settlement along the Narai River. Daizō's premises and the novel's exact movements remain unmapped."
+      },
+      "source": {
+        "title": "Shiojiri City Narai",
+        "publisher": "Shiojiri City",
+        "url": "https://www.city.shiojiri.lg.jp/site/bunkazaihouhou/29585.html"
+      }
+    },
+    {
+      "id": "shimosuwa_historical",
+      "type": "historical_place_context",
+      "display_name": "Shimosuwa post town",
+      "novel_trigger": {
+        "first_section": 58,
+        "name_in_text": "Shimosuwa",
+        "context": "Musashi stops at the hot springs and meets Ishimoda Geki."
+      },
+      "wiki": {
+        "summary": "Shimosuwa Town describes the locality as the junction of the Nakasendō and Kōshū routes, a hot-spring post town and a Suwa shrine gateway. The novel's inn and route are not pinpointed."
+      },
+      "source": {
+        "title": "Shimosuwa Historical Landscape Plan",
+        "publisher": "Shimosuwa Town",
+        "url": "https://www.town.shimosuwa.lg.jp/www/contents/1001000000491/index.html"
+      }
+    },
+    {
+      "id": "yakuoin_hachioji_historical",
+      "type": "historical_place_context",
+      "display_name": "Mount Takao Yakuōin and Hachiōji",
+      "novel_trigger": {
+        "first_section": 61,
+        "name_in_text": "Yakuōin / Hachiōji",
+        "context": "The separated travelers pass through the temple and Hachiōji streams."
+      },
+      "wiki": {
+        "summary": "Hachiōji City's cultural material supports Mount Takao and Yakuōin as a longstanding religious setting. It does not locate the novel's inn, moat or burial mound."
+      },
+      "source": {
+        "title": "Hachiōji Story: Principal Cultural Properties",
+        "publisher": "Hachiōji City",
+        "url": "https://www.city.hachioji.tokyo.jp/kankobunka/003/monogatari/p026961.html"
+      }
+    },
+    {
+      "id": "early_edo_urban_context",
+      "type": "historical_place_context",
+      "display_name": "Early Edo, Nihombashi and the Sumida",
+      "novel_trigger": {
+        "first_section": 63,
+        "name_in_text": "Edo / Nihombashi",
+        "context": "Osugi enters the rapidly developing city and reaches Nihombashi."
+      },
+      "wiki": {
+        "summary": "Tokyo public authorities document the broad early-Edo development chronology and historical Sumida context. Private homes, ferry points and individual narrative routes remain unresolved."
+      },
+      "source": {
+        "title": "Tokyo chronology",
+        "publisher": "Tokyo Metropolitan Government",
+        "url": "https://www.metro.tokyo.lg.jp/tosei/tokyoto/profile/gaiyo/nenpyo"
+      }
+    },
+    {
+      "id": "sensoji_historical",
+      "type": "historical_institution",
+      "display_name": "Sensōji / Asakusa Kannon",
+      "novel_trigger": {
+        "first_section": 64,
+        "name_in_text": "Sensōji",
+        "context": "Yajibei's party travels to Sensōji while a donation plaque supplies only a report about Daizō."
+      },
+      "wiki": {
+        "summary": "Sensōji's official history supports the institution's continuity and Sumida origin tradition. The donation plaque and the novel's boat journey remain narrative claims."
+      },
+      "source": {
+        "title": "Asakusa Kannon Sensōji",
+        "publisher": "Sensōji",
+        "url": "https://www.senso-ji.jp/english/"
+      }
+    },
+    {
+      "id": "kanda_myojin_historical",
+      "type": "historical_institution",
+      "display_name": "Kanda Myōjin",
+      "novel_trigger": {
+        "first_section": 64,
+        "name_in_text": "Kanda Myōjin",
+        "context": "A donation record is mentioned while Yajibei's party traces Daizō's reported activity."
+      },
+      "wiki": {
+        "summary": "The shrine's official history documents its early-Edo relocations and enshrinement tradition. Daizō's reported donation is not independently authenticated."
+      },
+      "source": {
+        "title": "What's Kanda Myōjin?",
+        "publisher": "Kanda Myōjin",
+        "url": "https://www.kandamyoujin.or.jp/what/"
+      }
+    },
+    {
+      "id": "tone_river_works_historical",
+      "type": "historical_event_context",
+      "display_name": "Tone River early-modern works",
+      "novel_trigger": {
+        "first_section": 68,
+        "name_in_text": "the Tone River had repeatedly flooded the flatlands",
+        "context": "Surveying Hōtengahara for farming, Musashi faces land the Tone River has repeatedly flooded."
+      },
+      "wiki": {
+        "summary": "MLIT describes the early-modern eastward diversion of the Tone as a long sequence of works tied to flood control, new fields and transport. This does not identify fictional Hōtengahara."
+      },
+      "source": {
+        "title": "Eastward diversion of the Tone River",
+        "publisher": "MLIT Kanto Regional Development Bureau",
+        "url": "https://www.ktr.mlit.go.jp/tonejo/tonejo00185.html"
+      }
+    },
+    {
+      "id": "azabu_iigura_historical",
+      "type": "historical_place_context",
+      "display_name": "Azabu and Iigura",
+      "novel_trigger": {
+        "first_section": 73,
+        "name_in_text": "Azabu / Iigura",
+        "context": "Iori loses his way while attempting to deliver Musashi's letter to the Yagyū residence."
+      },
+      "wiki": {
+        "summary": "Minato City documents Azabu and Iigura as historical place names. The novel's Yagyū residence and Iori's precise route are not geolocated from this correspondence."
+      },
+      "source": {
+        "title": "History of place names: Azabu area",
+        "publisher": "Minato City",
+        "url": "https://www.city.minato.tokyo.jp/kouhou/kuse/gaiyo/chimerekishi/index-azabu.html"
+      }
+    },
+    {
+      "id": "akagi_ushigome_historical",
+      "type": "historical_place_context",
+      "display_name": "Akagi shrine and Ushigome",
+      "novel_trigger": {
+        "first_section": 79,
+        "name_in_text": "Akagi Myōjin / Ushigome",
+        "context": "Musashi brings the recovering Shinzō within sight of his father's house."
+      },
+      "wiki": {
+        "summary": "Shinjuku City's cultural register supports the Akagi shrine tradition in Ushigome while cautioning that parts of the received chronology are estimated. The Hōjō house remains unmapped."
+      },
+      "source": {
+        "title": "Shinjuku cultural-property register",
+        "publisher": "Shinjuku City",
+        "url": "https://www.city.shinjuku.lg.jp/content/000360259.pdf"
+      }
+    },
     {
       "id": "takanawa_isarago_historical",
       "type": "historical_place_context",

@@ -1,15 +1,127 @@
 {
-  "version": 17,
+  "version": 18,
   "coordinate_policy": "Coordinates are modern identification aids only. Coordinate pairs are stored as [latitude, longitude] in decimal degrees; per-record source CRS and survey epoch are not recorded, so values are map anchors, not survey-grade observations. They must never be interpreted as exact historical positions unless historical_match says otherwise. Every mapped location must carry an explicit precision/confidence classification. Narrative sites with approximate_area coordinates use a deterministic point within an approved radius; the radius is stored explicitly. C/D narrative locations remain coordinate-null unless stronger evidence is established.",
   "locations": [
-    {"id":"sekigahara","name":"Sekigahara","type":"area","introduced_section":1,"coordinates":[35.3705,136.46164],"coordinate_precision":"representative_point","geographic_confidence":"high","historical_match":"strong","modern_name_jp":"関ケ原","modern_name_romaji":"Sekigahara","map_note":"Representative anchor in the Sekigahara battlefield area; the exact opening scene is not located to a single point."},
-    {"id":"mount_ibuki_area","name":"Mount Ibuki","type":"area","introduced_section":1,"coordinates":[35.41784,136.40628],"coordinate_precision":"area","geographic_confidence":"high","historical_match":"strong","modern_name_jp":"伊吹山","modern_name_romaji":"Ibuki-yama","map_note":"The novel uses the surrounding mountain area, not a precise summit position."},
-    {"id":"tarui","name":"Tarui","type":"settlement","introduced_section":1,"coordinates":[35.36625,136.53793],"coordinate_precision":"representative_point","geographic_confidence":"high","historical_match":"strong","modern_name_jp":"垂井町","modern_name_romaji":"Tarui","map_note":"Representative modern town anchor for the direction of travel; chapter 1 does not establish arrival in Tarui or an exact path."},
-    {"id":"oko_akemi_house","name":"Oko and Akemi's House","type":"narrative_site","introduced_section":1,"coordinates":[35.39,136.375],"coordinate_precision":"approximate_area","coordinate_radius_m":1000,"geographic_confidence":"possible","historical_match":"unknown","modern_name_romaji":"Ibuki area","map_note":"House in the Ibuki foothills; exact modern site unresolved. Deterministic approximate placement within the approved 1 km radius."},
-    {"id":"oko_akemi_field","name":"Field near Oko and Akemi's House","type":"narrative_site","introduced_section":2,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_site_unresolved","historical_match":"unresolved","map_note":"The chapter places Temma's death in a field near the house; the field and its modern location are not identified more precisely.","source_chapters":["b1c2"]},
-    {"id":"miyamoto","name":"Miyamoto","type":"settlement_area","introduced_section":3,"coordinates":[35.09504,134.32751],"coordinate_precision":"modern_match","geographic_confidence":"high","historical_match":"strong","modern_name_romaji":"Miyamoto","map_note":"Modern Miyamoto/Musashi-no-Sato area used as the geographic anchor for the narrative settlement. This does not assert that every fictional house occupies the same historical coordinates."},
-    {"id":"aida_river","name":"Aida River","type":"river","introduced_section":3,"coordinates":[35.0935,134.3295],"coordinate_precision":"representative_point","geographic_confidence":"medium","historical_match":"probable","modern_name_romaji":"Aida-gawa","map_note":"Representative point in the Miyamoto area. The river is a linear feature and should not be interpreted as a precise point location."},
-    {"id":"mimasaka_highroad","name":"Mimasaka Highroad","type":"route","introduced_section":3,"coordinates":null,"coordinate_precision":"route","geographic_confidence":"pending","historical_match":"pending","modern_name_romaji":"Mimasaka Highroad","map_note":"Linear route; retained unresolved until route geometry can be represented without misleading point precision."},
+    {
+      "id": "sekigahara",
+      "name": "Sekigahara",
+      "type": "area",
+      "introduced_section": 1,
+      "coordinates": [
+        35.3705,
+        136.46164
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_jp": "関ケ原",
+      "modern_name_romaji": "Sekigahara",
+      "map_note": "Representative anchor in the Sekigahara battlefield area; the exact opening scene is not located to a single point."
+    },
+    {
+      "id": "mount_ibuki_area",
+      "name": "Mount Ibuki",
+      "type": "area",
+      "introduced_section": 1,
+      "coordinates": [
+        35.41784,
+        136.40628
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_jp": "伊吹山",
+      "modern_name_romaji": "Ibuki-yama",
+      "map_note": "The novel uses the surrounding mountain area, not a precise summit position."
+    },
+    {
+      "id": "tarui",
+      "name": "Tarui",
+      "type": "settlement",
+      "introduced_section": 1,
+      "coordinates": [
+        35.36625,
+        136.53793
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_jp": "垂井町",
+      "modern_name_romaji": "Tarui",
+      "map_note": "Representative modern town anchor for the direction of travel; chapter 1 does not establish arrival in Tarui or an exact path."
+    },
+    {
+      "id": "oko_akemi_house",
+      "name": "Oko and Akemi's House",
+      "type": "narrative_site",
+      "introduced_section": 1,
+      "coordinates": [
+        35.39,
+        136.375
+      ],
+      "coordinate_precision": "approximate_area",
+      "coordinate_radius_m": 1000,
+      "geographic_confidence": "possible",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Ibuki area",
+      "map_note": "House in the Ibuki foothills; exact modern site unresolved. Deterministic approximate placement within the approved 1 km radius."
+    },
+    {
+      "id": "oko_akemi_field",
+      "name": "Field near Oko and Akemi's House",
+      "type": "narrative_site",
+      "introduced_section": 2,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "The chapter places Temma's death in a field near the house; the field and its modern location are not identified more precisely.",
+      "source_chapters": [
+        "b1c2"
+      ]
+    },
+    {
+      "id": "miyamoto",
+      "name": "Miyamoto",
+      "type": "settlement_area",
+      "introduced_section": 3,
+      "coordinates": [
+        35.09504,
+        134.32751
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_romaji": "Miyamoto",
+      "map_note": "Modern Miyamoto/Musashi-no-Sato area used as the geographic anchor for the narrative settlement. This does not assert that every fictional house occupies the same historical coordinates."
+    },
+    {
+      "id": "aida_river",
+      "name": "Aida River",
+      "type": "river",
+      "introduced_section": 3,
+      "coordinates": [
+        35.0935,
+        134.3295
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "medium",
+      "historical_match": "probable",
+      "modern_name_romaji": "Aida-gawa",
+      "map_note": "Representative point in the Miyamoto area. The river is a linear feature and should not be interpreted as a precise point location."
+    },
+    {
+      "id": "mimasaka_highroad",
+      "name": "Mimasaka Highroad",
+      "type": "route",
+      "introduced_section": 3,
+      "coordinates": null,
+      "coordinate_precision": "route",
+      "geographic_confidence": "pending",
+      "historical_match": "pending",
+      "modern_name_romaji": "Mimasaka Highroad",
+      "map_note": "Linear route; retained unresolved until route geometry can be represented without misleading point precision."
+    },
     {
       "id": "shippoji",
       "name": "Shippoji",
@@ -26,46 +138,550 @@
       "modern_name_romaji": "Shippoji",
       "map_note": "Miyamoto-area temple and recurring narrative hub; exact historical site not independently established.",
       "source_chapters": [
+        "b1c3",
+        "b1c4",
+        "b1c5",
+        "b1c6",
+        "b1c7",
         "b7c11"
       ]
     },
-    {"id":"ogin_house","name":"Ogin's House","type":"narrative_site","introduced_section":3,"coordinates":[35.0918,134.332],"coordinate_precision":"approximate_area","coordinate_radius_m":1000,"geographic_confidence":"medium","historical_match":"unknown","modern_name_romaji":"Miyamoto area","map_note":"House built by Munisai overlooking the river. Exact site unresolved; deterministic approximate point within about 1 km of the Miyamoto anchor."},
-    {"id":"honiden_house","name":"Hon'den House","type":"narrative_site","introduced_section":4,"coordinates":[35.0975,134.3228],"coordinate_precision":"approximate_area","coordinate_radius_m":1000,"geographic_confidence":"medium","historical_match":"unknown","modern_name_romaji":"Miyamoto area","map_note":"Osugi's family residence across the river from the Shimmen residence. Exact site unresolved; deterministic approximate point within about 1 km of the Miyamoto anchor."},
-    {"id":"sanumo_mountains","name":"Sanumo Mountains","type":"area","introduced_section":4,"coordinates":[35.105,134.3],"coordinate_precision":"approximate_area","coordinate_radius_m":1000,"geographic_confidence":"possible","historical_match":"unknown","modern_name_romaji":"Sanumo","map_note":"Mountain refuge used by Takezo during the pursuit; approximate anchor only."},
-    {"id":"tsujinohara","name":"Tsujinohara","type":"area","introduced_section":5,"coordinates":null,"coordinate_precision":"area","geographic_confidence":"pending","historical_match":"unknown","modern_name_romaji":"Tsujinohara","map_note":"Mountain area passed by Takuan and Otsu en route to Itadori Pasture. No sufficiently authoritative modern identification established."},
-    {"id":"itadori_pasture","name":"Itadori Pasture","type":"area","introduced_section":5,"coordinates":[35.075,134.305],"coordinate_precision":"approximate_area","coordinate_radius_m":1000,"geographic_confidence":"possible","historical_match":"unknown","modern_name_romaji":"Itadori","map_note":"Pasture on the mountain where Takuan and Otsu camp and capture Takezo; approximate anchor only."},
-    {"id":"old_cryptomeria_shippoji","name":"Old Cryptomeria at Shippoji","type":"narrative_site","introduced_section":6,"coordinates":[35.0955,134.3262],"coordinate_precision":"approximate_area","coordinate_radius_m":1000,"geographic_confidence":"strong","historical_match":"unknown","modern_name_romaji":"Shippoji area","map_note":"Tree in the Shippoji grounds; exact modern tree/site not asserted."},
-    {"id":"nakayama_pass","name":"Nakayama Pass","type":"route","introduced_section":7,"coordinates":[35.092,134.345],"coordinate_precision":"approximate_area","coordinate_radius_m":1000,"geographic_confidence":"strong","historical_match":"possible","modern_name_romaji":"Nakayama Pass","map_note":"Pass on the Mimasaka highroad overlooking the Aida River valley and Miyamoto; approximate anchor only."},
-    {"id":"mikazuki_teahouse","name":"Mikazuki Teahouse","type":"narrative_site","introduced_section":7,"coordinates":[34.9827,134.4432],"coordinate_precision":"approximate_area","coordinate_radius_m":1000,"geographic_confidence":"high","historical_match":"unknown","modern_name_romaji":"Mikazuki","map_note":"Roadside teahouse in the Mikazuki area. The settlement is identifiable, but the fictional teahouse is not; deterministic point within about 1 km of the modern anchor."},
-    {"id":"shingu","name":"Shingu","type":"settlement","introduced_section":7,"coordinates":[34.91964,134.55101],"coordinate_precision":"modern_match","geographic_confidence":"high","historical_match":"strong","modern_name_romaji":"Shingū","map_note":"Named as an intended overnight stop by Osugi in chapter 7; the source does not establish that she actually arrives there."},
-    {"id":"hinagura","name":"Hinagura","type":"area","introduced_section":4,"coordinates":[35.035,134.42],"coordinate_precision":"approximate_area","coordinate_radius_m":1000,"geographic_confidence":"strong","historical_match":"probable","modern_name_romaji":"Hinagura","map_note":"Provincial-border area containing the stockade; approximate anchor only."},
-    {"id":"hinagura_stockade","name":"Hinagura Stockade","type":"fortified_site","introduced_section":4,"coordinates":[35.0381,134.4167],"coordinate_precision":"approximate_area","coordinate_radius_m":1000,"geographic_confidence":"medium","historical_match":"unknown","modern_name_romaji":"Hinagura area","map_note":"Fortified prison complex attacked by Musashi. Exact site unresolved; deterministic approximate point within about 1 km of the Hinagura anchor."},
-    {"id":"himeji_area","name":"Himeji","type":"urban_area","introduced_section":7,"coordinates":[34.839,134.694],"coordinate_precision":"area","geographic_confidence":"high","historical_match":"strong","modern_name_romaji":"Himeji","map_note":"Castle town of Harima Province."},
-    {"id":"hanada_bridge","name":"Hanada Bridge","type":"bridge","introduced_section":8,"coordinates":[34.83934,134.71384],"coordinate_precision":"modern_literary_reference","geographic_confidence":"strong","historical_match":"anachronistic_reference","modern_name_romaji":"Hanada Bridge","map_note":"Reader-facing literary landmark; modern identification is kept separate from the historical claim."},
-    {"id":"himeji_castle","name":"Himeji Castle","type":"castle","introduced_section":8,"coordinates":[34.83933,134.69402],"coordinate_precision":"exact","geographic_confidence":"exact","historical_match":"strong","modern_name_jp":"姫路城","modern_name_romaji":"Himeji-jo","map_note":"Castle at Himeji where the Tokugawa garrison settled after the Battle of Sekigahara."},
-    {"id":"sayo_district","name":"Sayo District","type":"region","introduced_section":8,"coordinates":[35.00418,134.35551],"coordinate_precision":"representative_point","geographic_confidence":"high","historical_match":"modern_match","modern_name_romaji":"Sayo","map_note":"Modern Sayo used as a representative point for the named Sayo area; not the exact historical residence."},
-    {"id":"yoshioka_school","name":"Yoshioka School / dōjō","type":"narrative_site","introduced_section":9,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"high","historical_match":"contextual","modern_name_romaji":"Yoshioka school context","map_note":"Kyoto narrative location. Exact historical dojo footprint is not asserted."},
-    {"id":"kamo_river_pleasure_district","name":"Kamo River pleasure district","type":"area","introduced_section":9,"coordinates":null,"coordinate_precision":"area","geographic_confidence":"high","historical_match":"contextual","modern_name_romaji":"Kamo-gawa area","map_note":"General Kamo River entertainment district; no scene-specific point asserted."},
-    {"id":"yomogi","name":"Yomogi","type":"narrative_site","introduced_section":9,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"unknown","historical_match":"unknown","map_note":"Narrative location; no defensible independent modern identification."},
-    {"id":"honnoji_ruins","name":"Honnōji ruins / moat","type":"ruins","introduced_section":10,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"high","historical_match":"contextual","modern_name_romaji":"Honnōji","map_note":"Narrative ruins/moat reference; modern site history differs from the 1600 setting, so no exact historical footprint is asserted."},
-    {"id":"kiyomizudera","name":"Kiyomizudera","type":"temple","introduced_section":11,"coordinates":[34.99442,135.78448],"coordinate_precision":"modern_match","geographic_confidence":"exact","historical_match":"strong","modern_name_jp":"清水寺","modern_name_romaji":"Kiyomizu-dera","map_note":"Official Kiyomizudera location. The temple's official guide identifies Chawan-zaka as an approach to the grounds."},
-    {"id":"chawan_hill","name":"Chawan Hill","type":"area","introduced_section":11,"coordinates":[34.99499,135.78294],"coordinate_precision":"representative_point","geographic_confidence":"high","historical_match":"probable","modern_name_romaji":"Chawan-zaka","map_note":"Represented by the Chawan-zaka approach associated with Kiyomizudera; not asserted as a separately surveyed historical hill."},
-    {"id":"hongando","name":"Hongandō","type":"temple_site","introduced_section":11,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"unknown","historical_match":"unknown","modern_name_romaji":"Hongandō","map_note":"Exact narrative structure unresolved; generic Honganji identification is insufficient."},
-    {"id":"daigo","name":"Daigo","type":"area","introduced_section":12,"coordinates":[34.95111,135.81944],"coordinate_precision":"area","geographic_confidence":"high","historical_match":"strong","modern_name_romaji":"Daigo / Daigoji","map_note":"Daigo-ji/Daigo area is securely identified. The exact narrative scene within the wider area is not asserted."},
-    {"id":"rokuamida","name":"Rokuamida","type":"narrative_site","introduced_section":12,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"unknown","historical_match":"unknown","modern_name_romaji":"Rokuamida","map_note":"Ambiguous narrative reference; no coordinate invented."},
-    {"id":"sanjo_checkpoint","name":"Sanjō Avenue checkpoint","type":"checkpoint","introduced_section":12,"coordinates":[35.00905,135.77172],"coordinate_precision":"representative_point","coordinate_radius_m":1500,"geographic_confidence":"high","historical_match":"probable","modern_name_romaji":"Sanjō Ōhashi / Sanjō","map_note":"Generalized Sanjō-area anchor using Sanjō Ōhashi. The exact narrative checkpoint is not claimed to be the bridge itself."},
-    {"id":"kyoto_cheap_inn","name":"Cheap inn northwest of Kyoto","type":"narrative_site","introduced_section":12,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"unknown","historical_match":"unknown","modern_name_romaji":"Kyoto northwest area","map_note":"Intentionally unmapped narrative inn.","source_chapters":["b2c4","b4c15"]},
-    {"id":"sake_shop","name":"Sake shop","type":"narrative_site","introduced_section":12,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"unknown","historical_match":"unknown","modern_name_romaji":"Unknown","map_note":"Unnamed narrative shop; no coordinate invented."},
-    {"id":"mampukuji","name":"Mampukuji","type":"temple","introduced_section":13,"coordinates":[34.91402,135.80689],"coordinate_precision":"modern_literary_reference","geographic_confidence":"exact","historical_match":"anachronistic_reference","modern_name_romaji":"Manpukuji","map_note":"Modern Ōbaku-san Manpukuji at Gokasho, Uji is a secure present-day namesake anchor, but official temple and Uji City histories date its foundation to 1661, after the novel's early-1600s scene. The coordinate must not be read as historical continuity or as proof that Yoshikawa meant this exact site."},
-    {"id":"yamato_highroad","name":"Yamato highroad","type":"route","introduced_section":13,"coordinates":null,"coordinate_precision":"route","geographic_confidence":"high","historical_match":"probable","modern_name_romaji":"Yamato route","map_note":"Linear route; no point coordinate."},
-    {"id":"uji_bridge","name":"Uji Bridge","type":"bridge","introduced_section":13,"coordinates":[34.89295,135.80625],"coordinate_precision":"modern_match","geographic_confidence":"exact","historical_match":"strong","modern_name_jp":"宇治橋","modern_name_romaji":"Uji-bashi","map_note":"Modern Uji Bridge over the Uji River; used as the geographic anchor for the narrative crossing."},
-    {"id":"kizugawa_ferry","name":"Kizu River ferry","type":"ferry","introduced_section":13,"coordinates":[34.83427,135.7715],"coordinate_precision":"representative_point","coordinate_radius_m":5000,"geographic_confidence":"medium","historical_match":"probable","modern_name_romaji":"Kizu-gawa","map_note":"Representative point within the Kizu River / Minamiyamashiro corridor. The exact historical ferry crossing is not asserted."},
-    {"id":"abura_hill","name":"Abura Hill","type":"area","introduced_section":14,"coordinates":null,"coordinate_precision":"area","geographic_confidence":"medium","historical_match":"unknown","modern_name_romaji":"Abura Hill","map_note":"Narrative name retained, but no unique modern Kyoto/Nara identification is strong enough for coordinates."},
-    {"id":"ozoin","name":"Ōzōin vegetable garden","type":"temple_site","introduced_section":14,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_site_unresolved","historical_match":"unresolved","map_note":"The chapter names the Ōzōin garden, but its exact modern site is not established; no coordinates inferred.","source_chapters":["b2c6"]},
-    {"id":"hozoin","name":"Hōzōin","type":"temple_dojo","introduced_section":14,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"high","historical_match":"strong","modern_name_romaji":"Hōzōin","map_note":"Historical Hōzōin context in Nara; exact surviving site representation requires separate architectural/geographic treatment."},
-    {"id":"sarusawa_pond","name":"Sarusawa Pond","type":"pond","introduced_section":14,"coordinates":[34.68144,135.83096],"coordinate_precision":"modern_match","geographic_confidence":"exact","historical_match":"strong","modern_name_romaji":"Sarusawa-ike","map_note":"Official Nara location; representative modern point for the pond."},
-    {"id":"nara","name":"Nara","type":"urban_area","introduced_section":15,"coordinates":[34.6851,135.8048],"coordinate_precision":"representative_point","geographic_confidence":"high","historical_match":"strong","modern_name_romaji":"Nara","map_note":"Representative city anchor; not a claim about an exact historical street position."},
-    {"id":"todaiji_area","name":"Tōdaiji area","type":"temple_area","introduced_section":15,"coordinates":[34.68899,135.83982],"coordinate_precision":"area","geographic_confidence":"high","historical_match":"strong","modern_name_romaji":"Tōdaiji","map_note":"Modern Tōdaiji area anchor; narrative scenes are not assumed to occupy present-day building footprints."},
+    {
+      "id": "ogin_house",
+      "name": "Ogin's House",
+      "type": "narrative_site",
+      "introduced_section": 3,
+      "coordinates": [
+        35.0918,
+        134.332
+      ],
+      "coordinate_precision": "approximate_area",
+      "coordinate_radius_m": 1000,
+      "geographic_confidence": "medium",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Miyamoto area",
+      "map_note": "House built by Munisai overlooking the river. Exact site unresolved; deterministic approximate point within about 1 km of the Miyamoto anchor."
+    },
+    {
+      "id": "honiden_house",
+      "name": "Hon'iden House",
+      "type": "narrative_site",
+      "introduced_section": 4,
+      "coordinates": [
+        35.0975,
+        134.3228
+      ],
+      "coordinate_precision": "approximate_area",
+      "coordinate_radius_m": 1000,
+      "geographic_confidence": "medium",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Miyamoto area",
+      "map_note": "Osugi's family residence across the river from the Shimmen residence. Exact site unresolved; deterministic approximate point within about 1 km of the Miyamoto anchor."
+    },
+    {
+      "id": "sanumo_mountains",
+      "name": "Sanumo Mountains",
+      "type": "area",
+      "introduced_section": 4,
+      "coordinates": [
+        35.105,
+        134.3
+      ],
+      "coordinate_precision": "approximate_area",
+      "coordinate_radius_m": 1000,
+      "geographic_confidence": "possible",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Sanumo",
+      "map_note": "Mountain refuge used by Takezo during the pursuit; approximate anchor only."
+    },
+    {
+      "id": "tsujinohara",
+      "name": "Tsujinohara",
+      "type": "area",
+      "introduced_section": 5,
+      "coordinates": null,
+      "coordinate_precision": "area",
+      "geographic_confidence": "pending",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Tsujinohara",
+      "map_note": "Mountain area passed by Takuan and Otsu en route to Itadori Pasture. No sufficiently authoritative modern identification established."
+    },
+    {
+      "id": "itadori_pasture",
+      "name": "Itadori Pasture",
+      "type": "area",
+      "introduced_section": 5,
+      "coordinates": [
+        35.075,
+        134.305
+      ],
+      "coordinate_precision": "approximate_area",
+      "coordinate_radius_m": 1000,
+      "geographic_confidence": "possible",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Itadori",
+      "map_note": "Pasture on the mountain where Takuan and Otsu camp and capture Takezo; approximate anchor only."
+    },
+    {
+      "id": "old_cryptomeria_shippoji",
+      "name": "Old Cryptomeria at Shippoji",
+      "type": "narrative_site",
+      "introduced_section": 6,
+      "coordinates": [
+        35.0955,
+        134.3262
+      ],
+      "coordinate_precision": "approximate_area",
+      "coordinate_radius_m": 1000,
+      "geographic_confidence": "strong",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Shippoji area",
+      "map_note": "Tree in the Shippoji grounds; exact modern tree/site not asserted."
+    },
+    {
+      "id": "nakayama_pass",
+      "name": "Nakayama Pass",
+      "type": "route",
+      "introduced_section": 7,
+      "coordinates": [
+        35.092,
+        134.345
+      ],
+      "coordinate_precision": "approximate_area",
+      "coordinate_radius_m": 1000,
+      "geographic_confidence": "strong",
+      "historical_match": "possible",
+      "modern_name_romaji": "Nakayama Pass",
+      "map_note": "Pass on the Mimasaka highroad overlooking the Aida River valley and Miyamoto; approximate anchor only."
+    },
+    {
+      "id": "mikazuki_teahouse",
+      "name": "Mikazuki Teahouse",
+      "type": "narrative_site",
+      "introduced_section": 7,
+      "coordinates": [
+        34.9885,
+        134.4342
+      ],
+      "coordinate_precision": "approximate_area",
+      "coordinate_radius_m": 1000,
+      "geographic_confidence": "high",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Mikazuki",
+      "map_note": "Roadside teahouse in the Mikazuki area. The settlement is identifiable, but the fictional teahouse is not; deterministic point within 1 km of the modern Mikazuki anchor."
+    },
+    {
+      "id": "shingu",
+      "name": "Shingu",
+      "type": "settlement",
+      "introduced_section": 7,
+      "coordinates": [
+        34.91964,
+        134.55101
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_romaji": "Shingū",
+      "map_note": "Named as an intended overnight stop by Osugi in chapter 7; the source does not establish that she actually arrives there."
+    },
+    {
+      "id": "hinagura",
+      "name": "Hinagura",
+      "type": "area",
+      "introduced_section": 4,
+      "coordinates": [
+        35.1478,
+        134.4086
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_romaji": "Hinagura-san",
+      "map_note": "Representative anchor for Mount Hinagura on the Mimasaka–Harima provincial border ridge; exact narrative scene point is unresolved.",
+      "modern_name_jp": "日名倉山"
+    },
+    {
+      "id": "hinagura_stockade",
+      "name": "Hinagura Stockade",
+      "type": "fortified_site",
+      "introduced_section": 4,
+      "coordinates": [
+        35.1445,
+        134.4055
+      ],
+      "coordinate_precision": "approximate_area",
+      "coordinate_radius_m": 1000,
+      "geographic_confidence": "medium",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Hinagura area",
+      "map_note": "Fortified prison complex attacked by Takezō near the Hinagura border ridge. Exact site unresolved; deterministic approximate point within 1 km of the Mount Hinagura anchor."
+    },
+    {
+      "id": "himeji_area",
+      "name": "Himeji",
+      "type": "urban_area",
+      "introduced_section": 7,
+      "coordinates": [
+        34.839,
+        134.694
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_romaji": "Himeji",
+      "map_note": "Castle town of Harima Province."
+    },
+    {
+      "id": "hanada_bridge",
+      "name": "Hanada Bridge",
+      "type": "bridge",
+      "introduced_section": 8,
+      "coordinates": [
+        34.83924,
+        134.71814
+      ],
+      "coordinate_precision": "modern_literary_reference",
+      "geographic_confidence": "high",
+      "historical_match": "anachronistic_reference",
+      "modern_name_romaji": "Shin-Ogawa Bridge / Hanada-chō",
+      "map_note": "Modern literary landmark on the Ichikawa River at Shin-Ogawa Bridge and Otsu Park in Hanada-chō, Himeji; kept separate from historical continuity claims.",
+      "modern_name_jp": "新小川橋・お通公園"
+    },
+    {
+      "id": "himeji_castle",
+      "name": "Himeji Castle",
+      "type": "castle",
+      "introduced_section": 8,
+      "coordinates": [
+        34.83933,
+        134.69402
+      ],
+      "coordinate_precision": "exact",
+      "geographic_confidence": "exact",
+      "historical_match": "strong",
+      "modern_name_jp": "姫路城",
+      "modern_name_romaji": "Himeji-jo",
+      "map_note": "Castle at Himeji where the Tokugawa garrison settled after the Battle of Sekigahara."
+    },
+    {
+      "id": "sayo_district",
+      "name": "Sayo District",
+      "type": "region",
+      "introduced_section": 8,
+      "coordinates": [
+        35.00418,
+        134.35551
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "modern_match",
+      "modern_name_romaji": "Sayo",
+      "map_note": "Modern Sayo used as a representative point for the named Sayo area; not the exact historical residence."
+    },
+    {
+      "id": "yoshioka_school",
+      "name": "Yoshioka School / dōjō",
+      "type": "narrative_site",
+      "introduced_section": 9,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "high",
+      "historical_match": "contextual",
+      "modern_name_romaji": "Yoshioka school context",
+      "map_note": "Kyoto narrative location. Exact historical dojo footprint is not asserted."
+    },
+    {
+      "id": "kamo_river_pleasure_district",
+      "name": "Kamo River pleasure district",
+      "type": "area",
+      "introduced_section": 9,
+      "coordinates": null,
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "contextual",
+      "modern_name_romaji": "Kamo-gawa area",
+      "map_note": "General Kamo River entertainment district; no scene-specific point asserted."
+    },
+    {
+      "id": "yomogi",
+      "name": "Yomogi",
+      "type": "narrative_site",
+      "introduced_section": 9,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "unknown",
+      "historical_match": "unknown",
+      "map_note": "Narrative location; no defensible independent modern identification."
+    },
+    {
+      "id": "honnoji_ruins",
+      "name": "Honnōji ruins / moat",
+      "type": "ruins",
+      "introduced_section": 10,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "high",
+      "historical_match": "contextual",
+      "modern_name_romaji": "Honnōji",
+      "map_note": "Narrative ruins/moat reference; modern site history differs from the 1600 setting, so no exact historical footprint is asserted."
+    },
+    {
+      "id": "kiyomizudera",
+      "name": "Kiyomizudera",
+      "type": "temple",
+      "introduced_section": 11,
+      "coordinates": [
+        34.99442,
+        135.78448
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "exact",
+      "historical_match": "strong",
+      "modern_name_jp": "清水寺",
+      "modern_name_romaji": "Kiyomizu-dera",
+      "map_note": "Official Kiyomizudera location. The temple's official guide identifies Chawan-zaka as an approach to the grounds."
+    },
+    {
+      "id": "chawan_hill",
+      "name": "Chawan Hill",
+      "type": "area",
+      "introduced_section": 11,
+      "coordinates": [
+        34.99499,
+        135.78294
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "probable",
+      "modern_name_romaji": "Chawan-zaka",
+      "map_note": "Represented by the Chawan-zaka approach associated with Kiyomizudera; not asserted as a separately surveyed historical hill."
+    },
+    {
+      "id": "hongando",
+      "name": "Hongandō",
+      "type": "temple_site",
+      "introduced_section": 11,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "unknown",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Hongandō",
+      "map_note": "Exact narrative structure unresolved; generic Honganji identification is insufficient."
+    },
+    {
+      "id": "daigo",
+      "name": "Daigo",
+      "type": "area",
+      "introduced_section": 12,
+      "coordinates": [
+        34.95111,
+        135.81944
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_romaji": "Daigo / Daigoji",
+      "map_note": "Daigo-ji/Daigo area is securely identified. The exact narrative scene within the wider area is not asserted."
+    },
+    {
+      "id": "rokuamida",
+      "name": "Rokuamida",
+      "type": "narrative_site",
+      "introduced_section": 12,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "unknown",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Rokuamida",
+      "map_note": "Ambiguous narrative reference; no coordinate invented."
+    },
+    {
+      "id": "sanjo_checkpoint",
+      "name": "Sanjō Avenue checkpoint",
+      "type": "checkpoint",
+      "introduced_section": 12,
+      "coordinates": [
+        35.00905,
+        135.77172
+      ],
+      "coordinate_precision": "representative_point",
+      "coordinate_radius_m": 1500,
+      "geographic_confidence": "high",
+      "historical_match": "probable",
+      "modern_name_romaji": "Sanjō Ōhashi / Sanjō",
+      "map_note": "Generalized Sanjō-area anchor using Sanjō Ōhashi. The exact narrative checkpoint is not claimed to be the bridge itself."
+    },
+    {
+      "id": "kyoto_cheap_inn",
+      "name": "Cheap inn northwest of Kyoto",
+      "type": "narrative_site",
+      "introduced_section": 12,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "unknown",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Kyoto northwest area",
+      "map_note": "Intentionally unmapped narrative inn.",
+      "source_chapters": [
+        "b2c4",
+        "b4c15"
+      ]
+    },
+    {
+      "id": "sake_shop",
+      "name": "Sake shop",
+      "type": "narrative_site",
+      "introduced_section": 12,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "unknown",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Unknown",
+      "map_note": "Unnamed narrative shop; no coordinate invented."
+    },
+    {
+      "id": "mampukuji",
+      "name": "Mampukuji",
+      "type": "temple",
+      "introduced_section": 13,
+      "coordinates": [
+        34.91402,
+        135.80689
+      ],
+      "coordinate_precision": "modern_literary_reference",
+      "geographic_confidence": "exact",
+      "historical_match": "anachronistic_reference",
+      "modern_name_romaji": "Manpukuji",
+      "map_note": "Modern Ōbaku-san Manpukuji at Gokasho, Uji is a secure present-day namesake anchor, but official temple and Uji City histories date its foundation to 1661, after the novel's early-1600s scene. The coordinate must not be read as historical continuity or as proof that Yoshikawa meant this exact site."
+    },
+    {
+      "id": "yamato_highroad",
+      "name": "Yamato highroad",
+      "type": "route",
+      "introduced_section": 13,
+      "coordinates": null,
+      "coordinate_precision": "route",
+      "geographic_confidence": "high",
+      "historical_match": "probable",
+      "modern_name_romaji": "Yamato route",
+      "map_note": "Linear route; no point coordinate."
+    },
+    {
+      "id": "uji_bridge",
+      "name": "Uji Bridge",
+      "type": "bridge",
+      "introduced_section": 13,
+      "coordinates": [
+        34.89295,
+        135.80625
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "exact",
+      "historical_match": "strong",
+      "modern_name_jp": "宇治橋",
+      "modern_name_romaji": "Uji-bashi",
+      "map_note": "Modern Uji Bridge over the Uji River; used as the geographic anchor for the narrative crossing."
+    },
+    {
+      "id": "kizugawa_ferry",
+      "name": "Kizu River ferry",
+      "type": "ferry",
+      "introduced_section": 13,
+      "coordinates": [
+        34.83427,
+        135.7715
+      ],
+      "coordinate_precision": "representative_point",
+      "coordinate_radius_m": 5000,
+      "geographic_confidence": "medium",
+      "historical_match": "probable",
+      "modern_name_romaji": "Kizu-gawa",
+      "map_note": "Representative point within the Kizu River / Minamiyamashiro corridor. The exact historical ferry crossing is not asserted."
+    },
+    {
+      "id": "abura_hill",
+      "name": "Abura Hill",
+      "type": "area",
+      "introduced_section": 14,
+      "coordinates": null,
+      "coordinate_precision": "area",
+      "geographic_confidence": "medium",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Abura Hill",
+      "map_note": "Narrative name retained, but no unique modern Kyoto/Nara identification is strong enough for coordinates."
+    },
+    {
+      "id": "ozoin",
+      "name": "Ōzōin vegetable garden",
+      "type": "temple_site",
+      "introduced_section": 14,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "The chapter names the Ōzōin garden, but its exact modern site is not established; no coordinates inferred.",
+      "source_chapters": [
+        "b2c6"
+      ]
+    },
+    {
+      "id": "hozoin",
+      "name": "Hōzōin",
+      "type": "temple_dojo",
+      "introduced_section": 14,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_romaji": "Hōzōin",
+      "map_note": "Historical Hōzōin context in Nara; exact surviving site representation requires separate architectural/geographic treatment."
+    },
+    {
+      "id": "sarusawa_pond",
+      "name": "Sarusawa Pond",
+      "type": "pond",
+      "introduced_section": 14,
+      "coordinates": [
+        34.68144,
+        135.83096
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "exact",
+      "historical_match": "strong",
+      "modern_name_romaji": "Sarusawa-ike",
+      "map_note": "Official Nara location; representative modern point for the pond."
+    },
+    {
+      "id": "nara",
+      "name": "Nara",
+      "type": "urban_area",
+      "introduced_section": 15,
+      "coordinates": [
+        34.6851,
+        135.8048
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_romaji": "Nara",
+      "map_note": "Representative city anchor; not a claim about an exact historical street position."
+    },
+    {
+      "id": "todaiji_area",
+      "name": "Tōdaiji area",
+      "type": "temple_area",
+      "introduced_section": 15,
+      "coordinates": [
+        34.68899,
+        135.83982
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_romaji": "Tōdaiji",
+      "map_note": "Modern Tōdaiji area anchor; narrative scenes are not assumed to occupy present-day building footprints."
+    },
     {
       "id": "hannya_plain",
       "name": "Hannya Plain",
@@ -82,13 +698,79 @@
       "modern_name_romaji": "Hannya-no / 般若野",
       "map_note": "Area-level historical/geographic anchor in the Nara/Tōdaiji-Hannyaji vicinity. Not equivalent to Hannya-ji itself and not an exact scene point.",
       "source_chapters": [
+        "b2c7",
+        "b2c8",
         "b7c1"
       ]
     },
-    {"id":"hannya_observation_knoll","name":"Hannya Plain observation knoll","type":"narrative_site","introduced_section":15,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"unknown","historical_match":"unknown","modern_name_romaji":"Hannya Plain","map_note":"Narrative sub-location; no independent coordinate."},
-    {"id":"kasagidera","name":"Kasagidera","type":"temple","introduced_section":16,"coordinates":[34.753512,135.941478],"coordinate_precision":"representative_point","geographic_confidence":"high","historical_match":"probable","modern_name_jp":"笠置寺","modern_name_romaji":"Kasagidera","map_note":"Representative point from the temple's official map embed for the modern Kasagidera site. The novel records a visit but does not establish the precise historical route or temple sub-site.","coordinate_source":"https://kasagidera.net/information/","source_chapters":["b2c8"]},
-    {"id":"joruriji","name":"Jōruriji","type":"temple","introduced_section":16,"coordinates":[34.71563,135.87315],"coordinate_precision":"modern_match","geographic_confidence":"high","historical_match":"strong","modern_name_jp":"浄瑠璃寺","modern_name_romaji":"Jōruriji","map_note":"Modern temple-site point from Japan Heritage; the novel records a visit but does not establish a precise route or temple sub-site.","coordinate_source":"https://japanheritage.jp/ja/kyoto/heritage/joruriji-temple","source_chapters":["b2c8"]},
-    {"id":"yagyu_valley","name":"Yagyū Valley","type":"valley","introduced_section":16,"coordinates":[34.72271,135.9565],"coordinate_precision":"representative_point","coordinate_radius_m":3000,"geographic_confidence":"high","historical_match":"probable","modern_name_romaji":"Yagyū-chō","map_note":"General Yagyū village/valley anchor. The exact trail point in the novel is not asserted."},
+    {
+      "id": "hannya_observation_knoll",
+      "name": "Hannya Plain observation knoll",
+      "type": "narrative_site",
+      "introduced_section": 15,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "unknown",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Hannya Plain",
+      "map_note": "Narrative sub-location; no independent coordinate."
+    },
+    {
+      "id": "kasagidera",
+      "name": "Kasagidera",
+      "type": "temple",
+      "introduced_section": 16,
+      "coordinates": [
+        34.753512,
+        135.941478
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "probable",
+      "modern_name_jp": "笠置寺",
+      "modern_name_romaji": "Kasagidera",
+      "map_note": "Representative point from the temple's official map embed for the modern Kasagidera site. The novel records a visit but does not establish the precise historical route or temple sub-site.",
+      "coordinate_source": "https://kasagidera.net/information/",
+      "source_chapters": [
+        "b2c8"
+      ]
+    },
+    {
+      "id": "joruriji",
+      "name": "Jōruriji",
+      "type": "temple",
+      "introduced_section": 16,
+      "coordinates": [
+        34.71563,
+        135.87315
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "modern_name_jp": "浄瑠璃寺",
+      "modern_name_romaji": "Jōruriji",
+      "map_note": "Modern temple-site point from Japan Heritage; the novel records a visit but does not establish a precise route or temple sub-site.",
+      "coordinate_source": "https://japanheritage.jp/ja/kyoto/heritage/joruriji-temple",
+      "source_chapters": [
+        "b2c8"
+      ]
+    },
+    {
+      "id": "yagyu_valley",
+      "name": "Yagyū Valley",
+      "type": "valley",
+      "introduced_section": 16,
+      "coordinates": [
+        34.72271,
+        135.9565
+      ],
+      "coordinate_precision": "representative_point",
+      "coordinate_radius_m": 3000,
+      "geographic_confidence": "high",
+      "historical_match": "probable",
+      "modern_name_romaji": "Yagyū-chō",
+      "map_note": "General Yagyū village/valley anchor. The exact trail point in the novel is not asserted."
+    },
     {
       "id": "koyagyu_castle",
       "name": "Koyagyū Castle / Main House",
@@ -105,121 +787,1525 @@
       "modern_name_romaji": "Yagyū Castle / 柳生城",
       "map_note": "Historical Yagyū castle context used as a regional anchor. Modern ruins are not asserted to be the exact footprint of every narrative building in the 1600 setting.",
       "source_chapters": [
+        "b2c8",
+        "b2c9",
+        "b2c10",
+        "b2c11",
+        "b5c21",
+        "b6c6",
         "b7c1",
         "b7c2"
       ]
     },
-    {"id":"wataya","name":"Wataya","type":"narrative_site","introduced_section":16,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"unknown","historical_match":"unknown","modern_name_romaji":"Wataya","map_note":"Narrative location; no defensible independent modern identification."},
-    {"id":"shinindo","name":"Shin'indō","type":"narrative_site","introduced_section":17,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"medium","historical_match":"unknown","modern_name_romaji":"Shin'indō","map_note":"Narrative sub-location within the Yagyū estate sequence; exact historical building footprint unresolved."},
-    {"id":"sekishusai_mountain_house","name":"Sekishūsai's mountain house","type":"narrative_site","introduced_section":17,"coordinates":null,"coordinate_precision":"narrative_site","geographic_confidence":"unknown","historical_match":"unknown","modern_name_romaji":"Yagyū mountain area","map_note":"Child narrative location under the Yagyū context; no independent coordinate."},
-    {"id":"tsukigase_iga_back_road","name":"Tsukigase–Iga back road","type":"route","introduced_section":19,"coordinates":null,"coordinate_precision":"route","geographic_confidence":"medium","historical_match":"probable","modern_name_romaji":"Tsukigase–Iga route","map_note":"Narrative route retained as a route entity; no arbitrary point coordinate."},
-    {"id":"fushimi_castle_works","name":"Fushimi Castle construction works","type":"site","introduced_section":20,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historically_validated_area_not_point","historical_match":"unresolved","map_note":"Book III staging status: historically validated area not point.","source_chapters":["b3c1"]},
-    {"id":"fushimi_deserted_house","name":"Deserted house in Fushimi","type":"fictional_or_unresolved_site","introduced_section":20,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book III staging status: unmappable.","source_chapters":["b3c1","b3c2"]},
-    {"id":"fushimi_osaka_road","name":"Fushimi–Osaka road","type":"route","introduced_section":21,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"route_not_reconstructed","historical_match":"unresolved","map_note":"Book III staging status: route not reconstructed.","source_chapters":["b3c2"]},
+    {
+      "id": "wataya",
+      "name": "Wataya",
+      "type": "narrative_site",
+      "introduced_section": 16,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "unknown",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Wataya",
+      "map_note": "Narrative location; no defensible independent modern identification."
+    },
+    {
+      "id": "shinindo",
+      "name": "Shin'indō",
+      "type": "narrative_site",
+      "introduced_section": 17,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "medium",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Shin'indō",
+      "map_note": "Narrative sub-location within the Yagyū estate sequence; exact historical building footprint unresolved."
+    },
+    {
+      "id": "sekishusai_mountain_house",
+      "name": "Sekishūsai's mountain house",
+      "type": "narrative_site",
+      "introduced_section": 17,
+      "coordinates": null,
+      "coordinate_precision": "narrative_site",
+      "geographic_confidence": "unknown",
+      "historical_match": "unknown",
+      "modern_name_romaji": "Yagyū mountain area",
+      "map_note": "Child narrative location under the Yagyū context; no independent coordinate."
+    },
+    {
+      "id": "tsukigase_iga_back_road",
+      "name": "Tsukigase–Iga back road",
+      "type": "route",
+      "introduced_section": 19,
+      "coordinates": null,
+      "coordinate_precision": "route",
+      "geographic_confidence": "medium",
+      "historical_match": "probable",
+      "modern_name_romaji": "Tsukigase–Iga route",
+      "map_note": "Narrative route retained as a route entity; no arbitrary point coordinate."
+    },
+    {
+      "id": "fushimi_castle_works",
+      "name": "Fushimi Castle construction works",
+      "type": "site",
+      "introduced_section": 20,
+      "coordinates": [
+        34.9395,
+        135.7767
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for the historical Fushimi Castle hill area; the exact narrative construction worksite is not pinpointed.",
+      "source_chapters": [
+        "b3c1"
+      ],
+      "modern_name_jp": "伏見城跡",
+      "modern_name_romaji": "Fushimi-jō"
+    },
+    {
+      "id": "fushimi_deserted_house",
+      "name": "Deserted house in Fushimi",
+      "type": "fictional_or_unresolved_site",
+      "introduced_section": 20,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b3c1",
+        "b3c2"
+      ]
+    },
+    {
+      "id": "fushimi_osaka_road",
+      "name": "Fushimi–Osaka road",
+      "type": "route",
+      "introduced_section": 21,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "route_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
+      "source_chapters": [
+        "b3c2"
+      ]
+    },
     {
       "id": "osaka",
       "name": "Osaka",
       "type": "city",
       "introduced_section": 20,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "region_only",
-      "historical_match": "unresolved",
-      "map_note": "Book III staging status: region only.",
+      "coordinates": [
+        34.6937,
+        135.502
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative city-area anchor for Osaka; individual streets and unnamed venues are not pinpointed.",
       "source_chapters": [
         "b3c1",
         "b3c2",
         "b3c3",
         "b3c4",
         "b3c6",
+        "b4c3",
         "b7c10"
+      ],
+      "modern_name_jp": "大阪",
+      "modern_name_romaji": "Ōsaka"
+    },
+    {
+      "id": "osaka_town_of_priestesses",
+      "name": "Osaka Town of Priestesses",
+      "type": "district",
+      "introduced_section": 21,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_name_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Historical district name from the novel whose exact modern site remains unresolved.",
+      "source_chapters": [
+        "b3c2"
       ]
     },
-    {"id":"osaka_town_of_priestesses","name":"Osaka Town of Priestesses","type":"district","introduced_section":21,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_name_unresolved","historical_match":"unresolved","map_note":"Book III staging status: historical name unresolved.","source_chapters":["b3c2"]},
-    {"id":"osaka_sideshow_lot","name":"Osaka sideshow and gambling lot","type":"fictional_or_unresolved_site","introduced_section":21,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book III staging status: unmappable.","source_chapters":["b3c2"]},
-    {"id":"inland_sea_ship","name":"Ship from Awa toward Osaka","type":"moving_scene","introduced_section":22,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"route_only","historical_match":"unresolved","map_note":"Book III staging status: route only.","source_chapters":["b3c3","b3c4"]},
-    {"id":"kizugawa_harbor","name":"Kizugawa harbor","type":"harbor","introduced_section":23,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_extent_unresolved","historical_match":"unresolved","map_note":"Book III staging status: historical extent unresolved.","source_chapters":["b3c4"]},
-    {"id":"sumiyoshi_taisha","name":"Sumiyoshi Taisha","type":"shrine","introduced_section":23,"coordinates":[34.612797,135.490752],"coordinate_precision":"modern_match","geographic_confidence":"strong","historical_match":"strong","map_note":"Representative point for the modern shrine complex from the official Sumiyoshi Taisha access-map embed; no sub-site narrative precision is asserted.","coordinate_source":"https://www.sumiyoshitaisha.net/access/index.html","source_chapters":["b3c4","b3c5"]},
-    {"id":"sumiyoshi_inn","name":"Unnamed inn at Sumiyoshi","type":"fictional_or_unresolved_site","introduced_section":23,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book III staging status: unmappable.","source_chapters":["b3c4","b3c5","b3c11"]},
-    {"id":"sumiyoshi_shore","name":"Sumiyoshi shore","type":"shoreline","introduced_section":23,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_shoreline_shifted","historical_match":"unresolved","map_note":"Book III staging status: historical shoreline shifted.","source_chapters":["b3c4","b3c5"]},
-    {"id":"osaka_east_moat","name":"Osaka East Moat","type":"historical_feature","introduced_section":25,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_extent_unresolved","historical_match":"unresolved","map_note":"Book III staging status: historical extent unresolved.","source_chapters":["b3c6"]},
-    {"id":"temma_landing","name":"Temma ferry landing","type":"landing","introduced_section":25,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"validated_historical_waterway_context","historical_match":"unresolved","map_note":"Book III staging status: validated historical waterway context.","source_chapters":["b3c6"]},
-    {"id":"yodo_river","name":"Yodo River","type":"river_route","introduced_section":20,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"validated_corridor_not_point","historical_match":"unresolved","map_note":"Book III staging status: validated corridor not point.","source_chapters":["b3c1","b3c6","b3c11"]},
-    {"id":"kema_landing","name":"Kema dike and landing","type":"landing","introduced_section":25,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"validated_locality_route_not_point","historical_match":"unresolved","map_note":"Book III staging status: validated locality route not point.","source_chapters":["b3c6"]},
-    {"id":"baiken_smithy","name":"Shishido Baiken's smithy near Ujii","type":"fictional_or_unresolved_site","introduced_section":26,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book III staging status: unmappable.","source_chapters":["b3c7","b3c9"]},
-    {"id":"yokkaichi","name":"Yokkaichi","type":"town","introduced_section":26,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"validated_historical_tokaido_context","historical_match":"unresolved","map_note":"Book III staging status: validated historical tokaido context.","source_chapters":["b3c7"]},
-    {"id":"yamada_ise","name":"Yamada, Ise","type":"town","introduced_section":26,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_extent_unresolved","historical_match":"unresolved","map_note":"Book III staging status: historical extent unresolved.","source_chapters":["b3c7"]},
-    {"id":"ise_naiku","name":"Ise Jingu Naiku and Isuzu River","type":"shrine_complex","introduced_section":26,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"validated_name_and_locality","historical_match":"unresolved","map_note":"Book III staging status: validated name and locality.","source_chapters":["b3c7","b3c8"]},
-    {"id":"house_of_virgins","name":"House of Virgins","type":"narrative_site","introduced_section":26,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_correspondence_unverified","historical_match":"unresolved","map_note":"Book III staging status: historical correspondence unverified.","source_chapters":["b3c7","b3c8"]},
-    {"id":"arakida_house","name":"Arakida House / House of Study","type":"narrative_site","introduced_section":27,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_correspondence_unverified","historical_match":"unresolved","map_note":"Book III staging status: historical correspondence unverified.","source_chapters":["b3c8"]},
-    {"id":"eagle_mountain","name":"Eagle Mountain (Shūrei / 鷲嶺)","type":"mountain","introduced_section":26,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_name_correspondence_validated_no_point_imported","historical_match":"unresolved","map_note":"Book III staging status: official name correspondence validated no point imported.","source_chapters":["b3c7"]},
-    {"id":"ominato","name":"Ōminato","type":"historic_port","introduced_section":28,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"validated_historic_maritime_locality","historical_match":"unresolved","map_note":"Book III staging status: validated historic maritime locality.","source_chapters":["b3c9"]},
-    {"id":"tsu","name":"Tsu","type":"town","introduced_section":28,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"region_only","historical_match":"unresolved","map_note":"Book III staging status: region only.","source_chapters":["b3c9"]},
-    {"id":"tokaido_omi_corridor","name":"Tōkaidō corridor from Suzuka toward Ōmi","type":"route","introduced_section":29,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"route_not_reconstructed","historical_match":"unresolved","map_note":"Book III staging status: route not reconstructed.","source_chapters":["b3c10"]},
-    {"id":"koji_hill","name":"Kōji Hill","type":"road_feature","introduced_section":29,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"toponym_unresolved","historical_match":"unresolved","map_note":"Book III staging status: toponym unresolved.","source_chapters":["b3c10"]},
-    {"id":"toribe_ruined_temple","name":"Ruined temple near Toribe Hill","type":"fictional_or_unresolved_site","introduced_section":30,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book III staging status: unmappable.","source_chapters":["b3c11"]},
-    {"id":"rendaiji_field","name":"Field at Rendaiji","type":"duel_site","introduced_section":31,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_extent_and_exact_site_unresolved","historical_match":"unresolved","map_note":"Book III staging status: historical extent and exact site unresolved.","source_chapters":["b3c12","b3c13"]},
-    {"id":"matsuo_house","name":"Matsuo household on Yoshida Hill","type":"private_residence","introduced_section":31,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book III staging status: unmappable.","source_chapters":["b3c12"]},
-    {"id":"kamo_river_gojo","name":"Kamo River at Gojō Avenue bridge","type":"river_crossing","introduced_section":31,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_bridge_context_validated_exact_narrative_point_unresolved","historical_match":"unresolved","map_note":"Book III staging status: historical bridge context validated exact narrative point unresolved.","source_chapters":["b3c12","b3c13"]},
-    {"id":"karasumaru_house","name":"Karasumaru residence at Horikawa","type":"private_residence","introduced_section":27,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_exact_site_unresolved","historical_match":"unresolved","map_note":"Book III staging status: historical exact site unresolved.","source_chapters":["b3c8","b3c10","b3c13","b4c10","b4c12","b4c15"]},
-    {"id":"zuzuya_inn","name":"Zuzuya Inn near Rokujō monastery","type":"fictional_or_unresolved_site","introduced_section":32,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book III staging status: unmappable.","source_chapters":["b3c13"]},
-    {"id":"sannen_hill_inn","name":"Osugi's inn near Sannen Hill","type":"fictional_or_unresolved_site","introduced_section":32,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book III staging status: unmappable.","source_chapters":["b3c13","b4c13"]},
-    {"id":"nagasaka_tamba_road","name":"Nagasaka / Tamba highroad","type":"route","introduced_section":33,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"route_not_reconstructed","historical_match":"unresolved","map_note":"Book IV staging status: route not reconstructed.","source_chapters":["b4c1"]},
-    {"id":"koetsu_field_picnic","name":"Field and brook near Rendaiji","type":"narrative_site","introduced_section":34,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book IV staging status: unmappable.","source_chapters":["b4c2"]},
-    {"id":"honami_lane_house","name":"Kōetsu household on Hon’ami Lane","type":"private_residence","introduced_section":34,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_exact_site_unresolved","historical_match":"unresolved","map_note":"Book IV staging status: historical exact site unresolved.","source_chapters":["b4c2","b4c4","b4c6"]},
-    {"id":"rakan_bridge","name":"Rakan Bridge over the Lower Kogawa","type":"crossing","introduced_section":38,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"modern_correspondence_unresolved","historical_match":"unresolved","map_note":"The chapter names Rakan Bridge over the Lower Kogawa, but the modern bridge and river correspondence are not established; no coordinates inferred.","source_chapters":["b4c6"]},
-    {"id":"rakanji","name":"Rakanji","type":"lost_temple_site","introduced_section":38,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"modern_correspondence_unresolved","historical_match":"unresolved","map_note":"The novel describes a lost temple east of the Upper/Lower Kogawa transition; its modern site is not established.","source_chapters":["b4c6"]},
-    {"id":"toji_outskirts","name":"Tōji outskirts drinking shop","type":"narrative_site","introduced_section":35,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book IV staging status: unmappable.","source_chapters":["b4c3"]},
-    {"id":"matsubara_pine_wood","name":"Matsubara pine wood","type":"narrative_site","introduced_section":35,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_extent_unresolved","historical_match":"unresolved","map_note":"Book IV staging status: historical extent unresolved.","source_chapters":["b4c3","b4c4"]},
-    {"id":"kyoto_south_avenues","name":"Kujō–Horikawa–Rokujō–Gojō route","type":"route","introduced_section":35,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"route_not_reconstructed","historical_match":"unresolved","map_note":"Book IV staging status: route not reconstructed.","source_chapters":["b4c3"]},
-    {"id":"mountain_god_hall","name":"Mountain-god hall and marsh near Kiyomizudera","type":"narrative_site","introduced_section":37,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book IV staging status: unmappable.","source_chapters":["b4c5"]},
-    {"id":"ogiya_yanagimachi","name":"Ōgiya in Yanagimachi","type":"pleasure_house","introduced_section":38,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_correspondence_unresolved","historical_match":"unresolved","map_note":"Book IV staging status: historical correspondence unresolved.","source_chapters":["b4c6","b4c7","b4c8","b4c9","b4c10","b4c11","b4c12"]},
-    {"id":"yoshino_cottage","name":"Yoshino's cottage and peony garden behind Ōgiya","type":"narrative_site","introduced_section":40,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book IV staging status: unmappable.","source_chapters":["b4c8","b4c9","b4c11"]},
-    {"id":"gion_woods","name":"Gion Shrine woods","type":"woodland","introduced_section":39,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_extent_unresolved","historical_match":"unresolved","map_note":"Book IV staging status: historical extent unresolved.","source_chapters":["b4c7"]},
-    {"id":"rengeoin_sanjusangendo","name":"Rengeōin / Sanjūsangendō","type":"temple","introduced_section":39,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"validated_name_and_site_context","historical_match":"unresolved","map_note":"Book IV staging status: validated name and site context.","source_chapters":["b4c7"]},
-    {"id":"yanagi_riding_ground","name":"Yanagi Riding Grounds","type":"narrative_site","introduced_section":38,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"toponym_unresolved","historical_match":"unresolved","map_note":"Book IV staging status: toponym unresolved.","source_chapters":["b4c6","b4c12"]},
-    {"id":"daitokuji","name":"Daitokuji","type":"temple","introduced_section":42,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"validated_name_only","historical_match":"unresolved","map_note":"Book IV staging status: validated name only.","source_chapters":["b4c10"]},
-    {"id":"ichijoji_sagarimatsu","name":"Spreading Pine at Ichijōji","type":"traditional_duel_site","introduced_section":44,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"officially_documented_literary_tradition_not_proof","historical_match":"unresolved","map_note":"Book IV staging status: officially documented literary tradition not proof.","source_chapters":["b4c12","b4c13","b4c14","b4c15","b4c17"]},
-    {"id":"kurama","name":"Kurama inner temple area","type":"mountain_temple_area","introduced_section":47,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"area_only","historical_match":"unresolved","map_note":"Book IV staging status: area only.","source_chapters":["b4c15"]},
-    {"id":"upper_kamo_bridge","name":"Upper Kamo pontoon bridge","type":"crossing","introduced_section":47,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_crossing_unresolved","historical_match":"unresolved","map_note":"Book IV staging status: historical crossing unresolved.","source_chapters":["b4c15"]},
-    {"id":"ichijoji_mountain_approach","name":"Mountain approach toward Ichijōji","type":"route","introduced_section":47,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"route_not_reconstructed","historical_match":"unresolved","map_note":"Book IV staging status: route not reconstructed.","source_chapters":["b4c15"]},
-    {"id":"mount_daimonji_ravine","name":"Mount Daimonji ravine","type":"mountain_area","introduced_section":48,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"area_only_exact_scene_unresolved","historical_match":"unresolved","map_note":"Book IV staging status: area only exact scene unresolved.","source_chapters":["b4c16"]},
-    {"id":"shugakuin_escape_route","name":"Shugakuin path, barley fields and woods","type":"route","introduced_section":49,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"route_not_reconstructed","historical_match":"unresolved","map_note":"Book IV staging status: route not reconstructed.","source_chapters":["b4c17"]},
-    {"id":"mudoji_mount_hiei","name":"Mudōji on Mount Hiei","type":"temple_area","introduced_section":50,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_correspondence_unresolved","historical_match":"unresolved","map_note":"Book IV staging status: historical correspondence unresolved.","source_chapters":["b4c18"]},
-    {"id":"enryakuji","name":"Enryakuji","type":"temple_complex","introduced_section":50,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"validated_historical_context","historical_match":"unresolved","map_note":"Book IV staging status: validated historical context.","source_chapters":["b4c18"]},
-    {"id":"mount_hiei_otsu_road","name":"Mount Hiei–Miidera–Ōtsu road","type":"route","introduced_section":50,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"route_not_reconstructed","historical_match":"unresolved","map_note":"Book IV staging status: route not reconstructed.","source_chapters":["b4c18","b4c19"]},
-    {"id":"otsu_pass_inn","name":"Pass inn above Ōtsu","type":"narrative_site","introduced_section":51,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book IV staging status: unmappable.","source_chapters":["b4c19"]},
-    {"id":"mountain_moon_hermitage","name":"Hermitage of the Mountain Moon near Ginkakuji","type":"narrative_site","introduced_section":52,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book IV staging status: unmappable.","source_chapters":["b4c20"]},
-    {"id":"shiga_pass","name":"Shiga Pass","type":"route","introduced_section":52,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"corridor_only","historical_match":"unresolved","map_note":"Book IV staging status: corridor only.","source_chapters":["b4c20"]},
-    {"id":"uchidegahama","name":"Uchidegahama, Ōtsu","type":"locality","introduced_section":52,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"locality_only","historical_match":"unresolved","map_note":"Book IV staging status: locality only.","source_chapters":["b4c20"]},
-    {"id":"seta_karahashi","name":"Seta no Karahashi","type":"bridge","introduced_section":29,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"officially_validated_name_and_locality","historical_match":"unresolved","map_note":"Book IV staging status: officially validated name and locality.","source_chapters":["b3c10","b4c19","b4c20"]},
-    {"id":"nakasendo_omi_mino","name":"Nakasendō from Kusatsu through Ōmi and Mino","type":"route","introduced_section":52,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"corridor_only_route_not_reconstructed","historical_match":"unresolved","map_note":"Book IV staging status: corridor only route not reconstructed.","source_chapters":["b4c20","b4c21"]},
-    {"id":"nakatsugawa","name":"Nakatsugawa","type":"post_town_area","introduced_section":52,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"locality_only","historical_match":"unresolved","map_note":"Book IV staging status: locality only.","source_chapters":["b4c20"]},
-    {"id":"magome_pass","name":"Magome Pass","type":"route","introduced_section":53,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"corridor_only","historical_match":"unresolved","map_note":"Book IV staging status: corridor only.","source_chapters":["b4c21"]},
-    {"id":"otaki_metaki","name":"Male and Female Waterfalls (O-taki / Me-taki)","type":"waterfalls","introduced_section":53,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"officially_validated_literary_location_route_chronology_uncertain","historical_match":"unresolved","map_note":"Book IV staging status: officially validated literary location route chronology uncertain.","source_chapters":["b4c21"]},
-    {"id":"edo","name":"Edo","type":"city","introduced_section":48,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"intended_destination_only","historical_match":"unresolved","map_note":"Book IV staging status: intended destination only.","source_chapters":["b4c16","b4c19","b4c20","b4c21"]},
-    {"id":"kozukeshimonida","name":"Shimonida, Kōzuke","type":"regional_destination","introduced_section":35,"coordinates":null,"coordinate_precision":"area","geographic_confidence":"probable_modern_toponym_area","historical_match":"probable","modern_name_jp":"下仁田","modern_name_romaji":"Shimonita, Gunma","map_note":"The novel's Shimonida in Kōzuke probably corresponds to present-day Shimonita, Gunma. The official town source confirms the modern location and its historic road role; no point coordinate is assigned because the narrative destination is regional and the spelling correspondence is not independently proved.","source_chapters":["b4c3"]},
-    {"id":"tajima","name":"Tajima","type":"province","introduced_section":42,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"region_only","historical_match":"unresolved","map_note":"Book IV staging status: region only.","source_chapters":["b4c10"]},
-    {"id":"suhara_nezame","name":"Suhara–Nezame corridor","type":"route","introduced_section":54,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"named_corridor_not_reconstructed","historical_match":"unresolved","map_note":"Book V staging status: named corridor not reconstructed.","source_chapters":["b5c1"]},
-    {"id":"fukushima_checkpoint","name":"Fukushima checkpoint, Shinano","type":"checkpoint","introduced_section":54,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_historical_site_correspondence","historical_match":"unresolved","map_note":"Book V staging status: official historical site correspondence.","source_chapters":["b5c1"]},
-    {"id":"kozenji_turn","name":"Kōzenji turn/checkpoint road","type":"road_feature","introduced_section":54,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"toponym_or_exact_point_unresolved","historical_match":"unresolved","map_note":"Book V staging status: toponym or exact point unresolved.","source_chapters":["b5c1"]},
-    {"id":"kiso_highroad","name":"Kiso/Nakasendō highroad","type":"route","introduced_section":54,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"route_not_reconstructed","historical_match":"unresolved","map_note":"Book V staging status: route not reconstructed.","source_chapters":["b5c1","b5c2"]},
-    {"id":"nobu_pond","name":"Nobu Pond","type":"waterbody","introduced_section":55,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"narrative_toponym_unresolved","historical_match":"unresolved","map_note":"Book V staging status: narrative toponym unresolved.","source_chapters":["b5c2","b5c3"]},
-    {"id":"gonnosuke_farmhouse","name":"Gonnosuke farmhouse near Mount Koma","type":"private_residence","introduced_section":55,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book V staging status: unmappable.","source_chapters":["b5c2","b5c4"]},
-    {"id":"nobu_shrine","name":"Tiny shrine at Nobu Pond","type":"narrative_site","introduced_section":56,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book V staging status: unmappable.","source_chapters":["b5c3"]},
-    {"id":"ina_koshu_backroad","name":"Back road through Ina toward Kōshū","type":"route","introduced_section":56,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"route_not_reconstructed","historical_match":"unresolved","map_note":"Book V staging status: route not reconstructed.","source_chapters":["b5c3"]},
-    {"id":"narai","name":"Narai / Narai-juku","type":"post_town","introduced_section":57,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_historical_locality","historical_match":"unresolved","map_note":"Book V staging status: official historical locality.","source_chapters":["b5c4"]},
-    {"id":"shiojiri_pass","name":"Shiojiri Pass","type":"pass","introduced_section":57,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"named_area_not_point","historical_match":"unresolved","map_note":"Book V staging status: named area not point.","source_chapters":["b5c4"]},
-    {"id":"inojigahara","name":"Inojigahara / Sengen Shrine area","type":"area","introduced_section":57,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_historical_extent_unresolved","historical_match":"unresolved","map_note":"Book V staging status: exact historical extent unresolved.","source_chapters":["b5c4"]},
-    {"id":"shimosuwa","name":"Shimosuwa hot-spring post town / Lake Suwa","type":"post_town","introduced_section":58,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_historical_locality","historical_match":"unresolved","map_note":"Book V staging status: official historical locality.","source_chapters":["b5c5","b5c6"]},
-    {"id":"suwa_myojin","name":"Suwa Myōjin Shrine","type":"shrine","introduced_section":59,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"named_complex_not_point","historical_match":"unresolved","map_note":"Book V staging status: named complex not point.","source_chapters":["b5c6"]},
-    {"id":"wada_daimon_corridor","name":"Wada–Daimon pass corridor","type":"route","introduced_section":59,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_historical_corridor_not_reconstructed","historical_match":"unresolved","map_note":"Book V staging status: official historical corridor not reconstructed.","source_chapters":["b5c6"]},
-    {"id":"buna_valley","name":"Buna Valley ravine and bandit cabin","type":"narrative_area","introduced_section":59,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book V staging status: unmappable.","source_chapters":["b5c6","b5c7"]},
-    {"id":"kobotoke_pass","name":"Kobotoke Pass","type":"pass","introduced_section":61,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"named_area_not_point","historical_match":"unresolved","map_note":"Book V staging status: named area not point.","source_chapters":["b5c8"]},
-    {"id":"yakuoin_takao","name":"Yakuōin at Mount Takao","type":"temple","introduced_section":61,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_name_and_locality","historical_match":"unresolved","map_note":"Book V staging status: official name and locality.","source_chapters":["b5c8"]},
-    {"id":"hachioji","name":"Hachiōji inn town and old fortress","type":"town_area","introduced_section":61,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"city_area_only","historical_match":"unresolved","map_note":"Book V staging status: city area only.","source_chapters":["b5c8","b5c9"]},
-    {"id":"hachioji_mound","name":"Head-burying mound near Hachiōji","type":"narrative_site","introduced_section":62,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_site_unresolved","historical_match":"unresolved","map_note":"Book V staging status: exact site unresolved.","source_chapters":["b5c9"]},
-    {"id":"hachioji_edo_road","name":"Road from Hachiōji toward Edo (Musashi plain)","type":"route","introduced_section":62,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_corridor_not_reconstructed","historical_match":"unresolved","map_note":"Book V staging status: historical corridor not reconstructed.","source_chapters":["b5c9"]},
+    {
+      "id": "osaka_sideshow_lot",
+      "name": "Osaka sideshow and gambling lot",
+      "type": "fictional_or_unresolved_site",
+      "introduced_section": 21,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b3c2"
+      ]
+    },
+    {
+      "id": "inland_sea_ship",
+      "name": "Ship from Awa toward Osaka",
+      "type": "moving_scene",
+      "introduced_section": 22,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "route_only",
+      "historical_match": "unresolved",
+      "map_note": "Moving narrative scene along a travel route; no single point coordinate applies.",
+      "source_chapters": [
+        "b3c3",
+        "b3c4"
+      ]
+    },
+    {
+      "id": "kizugawa_harbor",
+      "name": "Kizugawa harbor",
+      "type": "harbor",
+      "introduced_section": 23,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_extent_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Historically attested locality or district whose early-1600s extent is unresolved for point mapping.",
+      "source_chapters": [
+        "b3c4"
+      ]
+    },
+    {
+      "id": "sumiyoshi_taisha",
+      "name": "Sumiyoshi Taisha",
+      "type": "shrine",
+      "introduced_section": 23,
+      "coordinates": [
+        34.612797,
+        135.490752
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "strong",
+      "historical_match": "strong",
+      "map_note": "Representative point for the modern shrine complex from the official Sumiyoshi Taisha access-map embed; no sub-site narrative precision is asserted.",
+      "coordinate_source": "https://www.sumiyoshitaisha.net/access/index.html",
+      "source_chapters": [
+        "b3c4",
+        "b3c5"
+      ]
+    },
+    {
+      "id": "sumiyoshi_inn",
+      "name": "Unnamed inn at Sumiyoshi",
+      "type": "fictional_or_unresolved_site",
+      "introduced_section": 23,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b3c4",
+        "b3c5",
+        "b3c11"
+      ]
+    },
+    {
+      "id": "sumiyoshi_shore",
+      "name": "Sumiyoshi shore",
+      "type": "shoreline",
+      "introduced_section": 23,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_shoreline_shifted",
+      "historical_match": "unresolved",
+      "map_note": "Historical shoreline shifted; retained without point coordinates.",
+      "source_chapters": [
+        "b3c4",
+        "b3c5"
+      ]
+    },
+    {
+      "id": "osaka_east_moat",
+      "name": "Osaka East Moat",
+      "type": "historical_feature",
+      "introduced_section": 25,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_extent_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Historically attested locality or district whose early-1600s extent is unresolved for point mapping.",
+      "source_chapters": [
+        "b3c6"
+      ]
+    },
+    {
+      "id": "temma_landing",
+      "name": "Temma ferry landing",
+      "type": "landing",
+      "introduced_section": 25,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "validated_historical_waterway_context",
+      "historical_match": "unresolved",
+      "map_note": "Validated historical waterway context; retained without point coordinates.",
+      "source_chapters": [
+        "b3c6"
+      ]
+    },
+    {
+      "id": "yodo_river",
+      "name": "Yodo River",
+      "type": "river_route",
+      "introduced_section": 20,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "validated_corridor_not_point",
+      "historical_match": "unresolved",
+      "map_note": "Validated corridor not point; retained without point coordinates.",
+      "source_chapters": [
+        "b3c1",
+        "b3c6",
+        "b3c11"
+      ]
+    },
+    {
+      "id": "kema_landing",
+      "name": "Kema dike and landing",
+      "type": "landing",
+      "introduced_section": 25,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "validated_locality_route_not_point",
+      "historical_match": "unresolved",
+      "map_note": "Validated locality route not point; retained without point coordinates.",
+      "source_chapters": [
+        "b3c6"
+      ]
+    },
+    {
+      "id": "baiken_smithy",
+      "name": "Shishido Baiken's smithy near Ujii",
+      "type": "fictional_or_unresolved_site",
+      "introduced_section": 26,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b3c7",
+        "b3c9"
+      ]
+    },
+    {
+      "id": "yokkaichi",
+      "name": "Yokkaichi",
+      "type": "town",
+      "introduced_section": 26,
+      "coordinates": [
+        34.9648,
+        136.6244
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative modern anchor for the Tōkaidō post town of Yokkaichi; exact passage point unresolved.",
+      "source_chapters": [
+        "b3c7"
+      ],
+      "modern_name_jp": "四日市",
+      "modern_name_romaji": "Yokkaichi"
+    },
+    {
+      "id": "yamada_ise",
+      "name": "Yamada, Ise",
+      "type": "town",
+      "introduced_section": 26,
+      "coordinates": [
+        34.4872,
+        136.7029
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for the Yamada / Outer Shrine (Gekū) town area of Ise; exact narrative street unresolved.",
+      "source_chapters": [
+        "b3c7"
+      ],
+      "modern_name_jp": "伊勢市山田（外宮周辺）",
+      "modern_name_romaji": "Yamada / Ise Gekū area"
+    },
+    {
+      "id": "ise_naiku",
+      "name": "Ise Jingu Naiku and Isuzu River",
+      "type": "shrine_complex",
+      "introduced_section": 26,
+      "coordinates": [
+        34.455,
+        136.7258
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern location of Ise Jingū Inner Shrine (Naikū) beside the Isuzu River; does not fix exact narrative sub-sites.",
+      "source_chapters": [
+        "b3c7",
+        "b3c8"
+      ],
+      "modern_name_jp": "伊勢神宮 内宮",
+      "modern_name_romaji": "Ise Jingū Naikū"
+    },
+    {
+      "id": "house_of_virgins",
+      "name": "House of Virgins",
+      "type": "narrative_site",
+      "introduced_section": 26,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_correspondence_unverified",
+      "historical_match": "unresolved",
+      "map_note": "Narrative place name whose modern geographic correspondence is not yet independently verified.",
+      "source_chapters": [
+        "b3c7",
+        "b3c8"
+      ]
+    },
+    {
+      "id": "arakida_house",
+      "name": "Arakida House / House of Study",
+      "type": "narrative_site",
+      "introduced_section": 27,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_correspondence_unverified",
+      "historical_match": "unresolved",
+      "map_note": "Narrative place name whose modern geographic correspondence is not yet independently verified.",
+      "source_chapters": [
+        "b3c8"
+      ]
+    },
+    {
+      "id": "eagle_mountain",
+      "name": "Eagle Mountain (Shūrei / 鷲嶺)",
+      "type": "mountain",
+      "introduced_section": 26,
+      "coordinates": [
+        34.4575,
+        136.7856
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "probable",
+      "map_note": "Representative anchor for Mount Asama / Kongōshōji (traditionally associated with Shūrei / Eagle Mountain above Ise); exact narrative trail unresolved.",
+      "source_chapters": [
+        "b3c7",
+        "b3c8"
+      ],
+      "modern_name_jp": "朝熊山（鷲嶺）",
+      "modern_name_romaji": "Asama-yama / Shūrei"
+    },
+    {
+      "id": "ominato",
+      "name": "Ōminato",
+      "type": "historic_port",
+      "introduced_section": 28,
+      "coordinates": [
+        34.5333,
+        136.7333
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative modern anchor for the historic port of Ōminato at Ise; exact early-1600s waterfront unresolved.",
+      "source_chapters": [
+        "b3c9"
+      ],
+      "modern_name_jp": "大湊",
+      "modern_name_romaji": "Ōminato"
+    },
+    {
+      "id": "tsu",
+      "name": "Tsu",
+      "type": "town",
+      "introduced_section": 28,
+      "coordinates": [
+        34.7333,
+        136.5167
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative modern city anchor for Tsu in Ise Province.",
+      "source_chapters": [
+        "b3c9"
+      ],
+      "modern_name_jp": "津",
+      "modern_name_romaji": "Tsu"
+    },
+    {
+      "id": "tokaido_omi_corridor",
+      "name": "Tōkaidō corridor from Suzuka toward Ōmi",
+      "type": "route",
+      "introduced_section": 29,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "route_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
+      "source_chapters": [
+        "b3c10"
+      ]
+    },
+    {
+      "id": "koji_hill",
+      "name": "Kōji Hill",
+      "type": "road_feature",
+      "introduced_section": 29,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "toponym_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative toponym whose exact modern location remains unresolved.",
+      "source_chapters": [
+        "b3c10"
+      ]
+    },
+    {
+      "id": "toribe_ruined_temple",
+      "name": "Ruined temple near Toribe Hill",
+      "type": "fictional_or_unresolved_site",
+      "introduced_section": 30,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b3c11"
+      ]
+    },
+    {
+      "id": "rendaiji_field",
+      "name": "Field at Rendaiji",
+      "type": "duel_site",
+      "introduced_section": 31,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_extent_and_exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Historical extent and exact site unresolved; retained without point coordinates.",
+      "source_chapters": [
+        "b3c12",
+        "b3c13",
+        "b4c1",
+        "b4c2"
+      ]
+    },
+    {
+      "id": "matsuo_house",
+      "name": "Matsuo household on Yoshida Hill",
+      "type": "private_residence",
+      "introduced_section": 31,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b3c12"
+      ]
+    },
+    {
+      "id": "kamo_river_gojo",
+      "name": "Kamo River at Gojō Avenue bridge",
+      "type": "river_crossing",
+      "introduced_section": 31,
+      "coordinates": [
+        34.9958,
+        135.7678
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Gojō Ōhashi crossing over the Kamo River used as a representative anchor for the Great Bridge at Gojō Avenue.",
+      "source_chapters": [
+        "b3c12",
+        "b3c13"
+      ],
+      "modern_name_jp": "五条大橋",
+      "modern_name_romaji": "Gojō Ōhashi"
+    },
+    {
+      "id": "karasumaru_house",
+      "name": "Karasumaru residence at Horikawa",
+      "type": "private_residence",
+      "introduced_section": 27,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Historically attested setting whose exact early-1600s building footprint remains unresolved.",
+      "source_chapters": [
+        "b3c8",
+        "b3c10",
+        "b3c13",
+        "b4c8",
+        "b4c10",
+        "b4c12",
+        "b4c15"
+      ]
+    },
+    {
+      "id": "zuzuya_inn",
+      "name": "Zuzuya Inn near Rokujō monastery",
+      "type": "fictional_or_unresolved_site",
+      "introduced_section": 32,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b3c13"
+      ]
+    },
+    {
+      "id": "sannen_hill_inn",
+      "name": "Osugi's inn near Sannen Hill",
+      "type": "fictional_or_unresolved_site",
+      "introduced_section": 32,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b3c13",
+        "b4c5",
+        "b4c13"
+      ]
+    },
+    {
+      "id": "nagasaka_tamba_road",
+      "name": "Nagasaka / Tamba highroad",
+      "type": "route",
+      "introduced_section": 33,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "route_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
+      "source_chapters": [
+        "b4c1"
+      ]
+    },
+    {
+      "id": "koetsu_field_picnic",
+      "name": "Field and brook near Rendaiji",
+      "type": "narrative_site",
+      "introduced_section": 34,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b4c2"
+      ]
+    },
+    {
+      "id": "honami_lane_house",
+      "name": "Kōetsu household on Hon’ami Lane",
+      "type": "private_residence",
+      "introduced_section": 34,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Historically attested setting whose exact early-1600s building footprint remains unresolved.",
+      "source_chapters": [
+        "b4c2",
+        "b4c4",
+        "b4c6"
+      ]
+    },
+    {
+      "id": "rakan_bridge",
+      "name": "Rakan Bridge over the Lower Kogawa",
+      "type": "crossing",
+      "introduced_section": 38,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "modern_correspondence_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "The chapter names Rakan Bridge over the Lower Kogawa, but the modern bridge and river correspondence are not established; no coordinates inferred.",
+      "source_chapters": [
+        "b4c6"
+      ]
+    },
+    {
+      "id": "rakanji",
+      "name": "Rakanji",
+      "type": "lost_temple_site",
+      "introduced_section": 38,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "modern_correspondence_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "The novel describes a lost temple east of the Upper/Lower Kogawa transition; its modern site is not established.",
+      "source_chapters": [
+        "b4c6"
+      ]
+    },
+    {
+      "id": "toji_outskirts",
+      "name": "Tōji outskirts drinking shop",
+      "type": "narrative_site",
+      "introduced_section": 35,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b4c3"
+      ]
+    },
+    {
+      "id": "matsubara_pine_wood",
+      "name": "Matsubara pine wood",
+      "type": "narrative_site",
+      "introduced_section": 35,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_extent_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Historically attested locality or district whose early-1600s extent is unresolved for point mapping.",
+      "source_chapters": [
+        "b4c3",
+        "b4c4"
+      ]
+    },
+    {
+      "id": "kyoto_south_avenues",
+      "name": "Kujō–Horikawa–Rokujō–Gojō route",
+      "type": "route",
+      "introduced_section": 35,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "route_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
+      "source_chapters": [
+        "b4c3"
+      ]
+    },
+    {
+      "id": "mountain_god_hall",
+      "name": "Mountain-god hall and marsh near Kiyomizudera",
+      "type": "narrative_site",
+      "introduced_section": 37,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b4c5"
+      ]
+    },
+    {
+      "id": "ogiya_yanagimachi",
+      "name": "Ōgiya in Yanagimachi",
+      "type": "pleasure_house",
+      "introduced_section": 38,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_correspondence_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative place name whose modern geographic correspondence remains unresolved.",
+      "source_chapters": [
+        "b4c6",
+        "b4c7",
+        "b4c8",
+        "b4c9",
+        "b4c10",
+        "b4c11",
+        "b4c12"
+      ]
+    },
+    {
+      "id": "yoshino_cottage",
+      "name": "Yoshino's cottage and peony garden behind Ōgiya",
+      "type": "narrative_site",
+      "introduced_section": 40,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b4c8",
+        "b4c9",
+        "b4c11"
+      ]
+    },
+    {
+      "id": "gion_woods",
+      "name": "Gion Shrine woods",
+      "type": "woodland",
+      "introduced_section": 39,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_extent_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Historically attested locality or district whose early-1600s extent is unresolved for point mapping.",
+      "source_chapters": [
+        "b4c7"
+      ]
+    },
+    {
+      "id": "rengeoin_sanjusangendo",
+      "name": "Rengeōin / Sanjūsangendō",
+      "type": "temple",
+      "introduced_section": 39,
+      "coordinates": [
+        34.9882,
+        135.7717
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Rengeōin / Sanjūsangendō temple complex in Kyoto; does not establish the exact duel footprint.",
+      "source_chapters": [
+        "b4c7"
+      ],
+      "modern_name_jp": "蓮華王院（三十三間堂）",
+      "modern_name_romaji": "Rengeōin / Sanjūsangendō"
+    },
+    {
+      "id": "yanagi_riding_ground",
+      "name": "Yanagi Riding Grounds",
+      "type": "narrative_site",
+      "introduced_section": 38,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "toponym_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative toponym whose exact modern location remains unresolved.",
+      "source_chapters": [
+        "b4c6",
+        "b4c12"
+      ]
+    },
+    {
+      "id": "daitokuji",
+      "name": "Daitokuji",
+      "type": "temple",
+      "introduced_section": 42,
+      "coordinates": [
+        35.0439,
+        135.7461
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Daitoku-ji Zen temple complex in northern Kyoto.",
+      "source_chapters": [
+        "b4c10"
+      ],
+      "modern_name_jp": "大徳寺",
+      "modern_name_romaji": "Daitoku-ji"
+    },
+    {
+      "id": "ichijoji_sagarimatsu",
+      "name": "Spreading Pine at Ichijōji",
+      "type": "traditional_duel_site",
+      "introduced_section": 44,
+      "coordinates": [
+        35.0442,
+        135.7942
+      ],
+      "coordinate_precision": "modern_literary_reference",
+      "geographic_confidence": "high",
+      "historical_match": "traditional_literary_site",
+      "map_note": "Official Kyoto traditional landmark for Ichijōji Sagarimatsu; the present pine is a later generation and reflects literary/legendary tradition rather than archaeological proof.",
+      "source_chapters": [
+        "b4c12",
+        "b4c13",
+        "b4c14",
+        "b4c15",
+        "b4c16",
+        "b4c17"
+      ],
+      "modern_name_jp": "一乗寺下り松",
+      "modern_name_romaji": "Ichijōji Sagarimatsu"
+    },
+    {
+      "id": "kurama",
+      "name": "Kurama inner temple area",
+      "type": "mountain_temple_area",
+      "introduced_section": 47,
+      "coordinates": [
+        35.1181,
+        135.7707
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative mountain-temple area anchor for Kurama north of Kyoto.",
+      "source_chapters": [
+        "b4c15"
+      ],
+      "modern_name_jp": "鞍馬",
+      "modern_name_romaji": "Kurama"
+    },
+    {
+      "id": "upper_kamo_bridge",
+      "name": "Upper Kamo pontoon bridge",
+      "type": "crossing",
+      "introduced_section": 47,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_crossing_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Historical crossing unresolved; retained without point coordinates.",
+      "source_chapters": [
+        "b4c15"
+      ]
+    },
+    {
+      "id": "ichijoji_mountain_approach",
+      "name": "Mountain approach toward Ichijōji",
+      "type": "route",
+      "introduced_section": 47,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "route_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
+      "source_chapters": [
+        "b4c15"
+      ]
+    },
+    {
+      "id": "mount_daimonji_ravine",
+      "name": "Mount Daimonji ravine",
+      "type": "mountain_area",
+      "introduced_section": 48,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "area_only_exact_scene_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Area only exact scene unresolved; retained without point coordinates.",
+      "source_chapters": [
+        "b4c16"
+      ]
+    },
+    {
+      "id": "shugakuin_escape_route",
+      "name": "Shugakuin path, barley fields and woods",
+      "type": "route",
+      "introduced_section": 49,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "route_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
+      "source_chapters": [
+        "b4c17"
+      ]
+    },
+    {
+      "id": "mudoji_mount_hiei",
+      "name": "Mudōji on Mount Hiei",
+      "type": "temple_area",
+      "introduced_section": 50,
+      "coordinates": [
+        35.0536,
+        135.8236
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Mudō-ji Valley precinct on Mount Hiei; exact narrative quarters unresolved.",
+      "source_chapters": [
+        "b4c18"
+      ],
+      "modern_name_jp": "比叡山 無動寺谷",
+      "modern_name_romaji": "Mudō-ji Valley, Mount Hiei"
+    },
+    {
+      "id": "enryakuji",
+      "name": "Enryakuji",
+      "type": "temple_complex",
+      "introduced_section": 50,
+      "coordinates": [
+        35.0704,
+        135.842
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Enryaku-ji central monastic precinct on Mount Hiei.",
+      "source_chapters": [
+        "b4c18"
+      ],
+      "modern_name_jp": "比叡山 延暦寺",
+      "modern_name_romaji": "Enryaku-ji"
+    },
+    {
+      "id": "mount_hiei_otsu_road",
+      "name": "Mount Hiei–Miidera–Ōtsu road",
+      "type": "route",
+      "introduced_section": 50,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "route_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
+      "source_chapters": [
+        "b4c18",
+        "b4c19"
+      ]
+    },
+    {
+      "id": "otsu_pass_inn",
+      "name": "Pass inn above Ōtsu",
+      "type": "narrative_site",
+      "introduced_section": 51,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b4c19",
+        "b4c20"
+      ]
+    },
+    {
+      "id": "mountain_moon_hermitage",
+      "name": "Hermitage of the Mountain Moon near Ginkakuji",
+      "type": "narrative_site",
+      "introduced_section": 52,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b4c20"
+      ]
+    },
+    {
+      "id": "shiga_pass",
+      "name": "Shiga Pass",
+      "type": "route",
+      "introduced_section": 52,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "corridor_only",
+      "historical_match": "unresolved",
+      "map_note": "Corridor only; retained without point coordinates.",
+      "source_chapters": [
+        "b4c20"
+      ]
+    },
+    {
+      "id": "uchidegahama",
+      "name": "Uchidegahama, Ōtsu",
+      "type": "locality",
+      "introduced_section": 52,
+      "coordinates": [
+        35.00803,
+        135.87673
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for the Uchidehama lakeshore locality in Ōtsu.",
+      "source_chapters": [
+        "b4c20"
+      ],
+      "modern_name_jp": "打出浜",
+      "modern_name_romaji": "Uchidehama"
+    },
+    {
+      "id": "seta_karahashi",
+      "name": "Seta no Karahashi",
+      "type": "bridge",
+      "introduced_section": 29,
+      "coordinates": [
+        34.9731,
+        135.9061
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Seta no Karahashi bridge in Ōtsu used as the geographic anchor for the historical crossing.",
+      "source_chapters": [
+        "b3c10",
+        "b4c19",
+        "b4c20"
+      ],
+      "modern_name_jp": "瀬田の唐橋",
+      "modern_name_romaji": "Seta no Karahashi"
+    },
+    {
+      "id": "nakasendo_omi_mino",
+      "name": "Nakasendō from Kusatsu through Ōmi and Mino",
+      "type": "route",
+      "introduced_section": 52,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "corridor_only_route_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Corridor only route not reconstructed; retained without point coordinates.",
+      "source_chapters": [
+        "b4c20",
+        "b4c21"
+      ]
+    },
+    {
+      "id": "nakatsugawa",
+      "name": "Nakatsugawa",
+      "type": "post_town_area",
+      "introduced_section": 52,
+      "coordinates": [
+        35.4875,
+        137.5006
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative town anchor for Nakatsugawa along the Nakasendō in Mino.",
+      "source_chapters": [
+        "b4c20"
+      ],
+      "modern_name_jp": "中津川宿",
+      "modern_name_romaji": "Nakatsugawa"
+    },
+    {
+      "id": "magome_pass",
+      "name": "Magome Pass",
+      "type": "route",
+      "introduced_section": 53,
+      "coordinates": [
+        35.5333,
+        137.555
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for Magome Pass between Mino and Shinano; the full trail geometry is not reconstructed.",
+      "source_chapters": [
+        "b4c21"
+      ],
+      "modern_name_jp": "馬籠峠",
+      "modern_name_romaji": "Magome-tōge"
+    },
+    {
+      "id": "otaki_metaki",
+      "name": "Male and Female Waterfalls (O-taki / Me-taki)",
+      "type": "waterfalls",
+      "introduced_section": 53,
+      "coordinates": [
+        35.5456,
+        137.5858
+      ],
+      "coordinate_precision": "modern_literary_reference",
+      "geographic_confidence": "high",
+      "historical_match": "literary_landmark",
+      "map_note": "Modern Otaki and Metaki waterfalls in Nagiso, officially associated with Yoshikawa's novel episode.",
+      "source_chapters": [
+        "b4c21"
+      ],
+      "modern_name_jp": "男滝・女滝",
+      "modern_name_romaji": "Otaki / Metaki Waterfalls"
+    },
+    {
+      "id": "edo",
+      "name": "Edo",
+      "type": "city",
+      "introduced_section": 48,
+      "coordinates": [
+        35.6837,
+        139.7544
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Broad urban-area anchor for Edo; individual private residences and narrative venues are tracked separately.",
+      "source_chapters": [
+        "b4c16",
+        "b4c19",
+        "b4c20",
+        "b4c21",
+        "b5c8",
+        "b5c9",
+        "b5c26",
+        "b6c5"
+      ],
+      "modern_name_jp": "江戸（東京）",
+      "modern_name_romaji": "Edo"
+    },
+    {
+      "id": "kozukeshimonida",
+      "name": "Shimonida, Kōzuke",
+      "type": "regional_destination",
+      "introduced_section": 35,
+      "coordinates": null,
+      "coordinate_precision": "area",
+      "geographic_confidence": "probable_modern_toponym_area",
+      "historical_match": "probable",
+      "modern_name_romaji": "Shimonita, Gunma",
+      "map_note": "The novel's Shimonida in Kōzuke probably corresponds to present-day Shimonita, Gunma. The chapter does not establish that Gempachi arrives there, so no coordinate is placed.",
+      "source_chapters": [
+        "b4c3"
+      ]
+    },
+    {
+      "id": "tajima",
+      "name": "Tajima",
+      "type": "province",
+      "introduced_section": 42,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "region_only",
+      "historical_match": "unresolved",
+      "map_note": "Region only; retained without point coordinates.",
+      "source_chapters": [
+        "b4c10"
+      ]
+    },
+    {
+      "id": "suhara_nezame",
+      "name": "Suhara–Nezame corridor",
+      "type": "route",
+      "introduced_section": 54,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "named_corridor_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Named corridor not reconstructed; retained without point coordinates.",
+      "source_chapters": [
+        "b5c1"
+      ]
+    },
+    {
+      "id": "fukushima_checkpoint",
+      "name": "Fukushima checkpoint, Shinano",
+      "type": "checkpoint",
+      "introduced_section": 54,
+      "coordinates": [
+        35.8425,
+        137.6916
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Fukushima Barrier historic site in Kiso Town, Nagano.",
+      "source_chapters": [
+        "b5c1"
+      ],
+      "modern_name_jp": "福島関所跡",
+      "modern_name_romaji": "Fukushima Sekisho"
+    },
+    {
+      "id": "kozenji_turn",
+      "name": "Kōzenji turn/checkpoint road",
+      "type": "road_feature",
+      "introduced_section": 54,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "toponym_or_exact_point_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Toponym or exact point unresolved; retained without point coordinates.",
+      "source_chapters": [
+        "b5c1"
+      ]
+    },
+    {
+      "id": "kiso_highroad",
+      "name": "Kiso/Nakasendō highroad",
+      "type": "route",
+      "introduced_section": 54,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "route_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
+      "source_chapters": [
+        "b5c1",
+        "b5c2"
+      ]
+    },
+    {
+      "id": "nobu_pond",
+      "name": "Nobu Pond",
+      "type": "waterbody",
+      "introduced_section": 55,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "narrative_toponym_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative toponym not independently matched to a modern location.",
+      "source_chapters": [
+        "b5c2",
+        "b5c3"
+      ]
+    },
+    {
+      "id": "gonnosuke_farmhouse",
+      "name": "Gonnosuke farmhouse near Mount Koma",
+      "type": "private_residence",
+      "introduced_section": 55,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b5c2",
+        "b5c4"
+      ]
+    },
+    {
+      "id": "nobu_shrine",
+      "name": "Tiny shrine at Nobu Pond",
+      "type": "narrative_site",
+      "introduced_section": 56,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b5c3"
+      ]
+    },
+    {
+      "id": "ina_koshu_backroad",
+      "name": "Back road through Ina toward Kōshū",
+      "type": "route",
+      "introduced_section": 56,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "route_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
+      "source_chapters": [
+        "b5c3"
+      ]
+    },
+    {
+      "id": "narai",
+      "name": "Narai / Narai-juku",
+      "type": "post_town",
+      "introduced_section": 57,
+      "coordinates": [
+        35.9653,
+        137.8114
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Narai-juku historic Nakasendō post town in Shiojiri; Daizō's fictional premises are not pinpointed.",
+      "source_chapters": [
+        "b5c4"
+      ],
+      "modern_name_jp": "奈良井宿",
+      "modern_name_romaji": "Narai-juku"
+    },
+    {
+      "id": "shiojiri_pass",
+      "name": "Shiojiri Pass",
+      "type": "pass",
+      "introduced_section": 57,
+      "coordinates": [
+        36.115,
+        137.9534
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for Shiojiri Pass overlooking Lake Suwa.",
+      "source_chapters": [
+        "b5c4"
+      ],
+      "modern_name_jp": "塩尻峠",
+      "modern_name_romaji": "Shiojiri-tōge"
+    },
+    {
+      "id": "inojigahara",
+      "name": "Inojigahara / Sengen Shrine area",
+      "type": "area",
+      "introduced_section": 57,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_historical_extent_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Exact historical extent unresolved; retained without point coordinates.",
+      "source_chapters": [
+        "b5c4"
+      ]
+    },
+    {
+      "id": "shimosuwa",
+      "name": "Shimosuwa hot-spring post town / Lake Suwa",
+      "type": "post_town",
+      "introduced_section": 58,
+      "coordinates": [
+        36.0696,
+        138.0802
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for the Shimosuwa hot-spring post town at the Nakasendō–Kōshū junction.",
+      "source_chapters": [
+        "b5c5",
+        "b5c6"
+      ],
+      "modern_name_jp": "下諏訪宿",
+      "modern_name_romaji": "Shimosuwa"
+    },
+    {
+      "id": "suwa_myojin",
+      "name": "Suwa Myōjin Shrine",
+      "type": "shrine",
+      "introduced_section": 59,
+      "coordinates": [
+        36.0753,
+        138.0912
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for the Suwa Taisha Shimosha shrine complex in Shimosuwa.",
+      "source_chapters": [
+        "b5c6"
+      ],
+      "modern_name_jp": "諏訪大社下社秋宮",
+      "modern_name_romaji": "Suwa Taisha Shimosha"
+    },
+    {
+      "id": "wada_daimon_corridor",
+      "name": "Wada–Daimon pass corridor",
+      "type": "route",
+      "introduced_section": 59,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "official_historical_corridor_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Official historical corridor not reconstructed; retained without point coordinates.",
+      "source_chapters": [
+        "b5c6"
+      ]
+    },
+    {
+      "id": "buna_valley",
+      "name": "Buna Valley ravine and bandit cabin",
+      "type": "narrative_area",
+      "introduced_section": 59,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b5c6",
+        "b5c7"
+      ]
+    },
+    {
+      "id": "kobotoke_pass",
+      "name": "Kobotoke Pass",
+      "type": "pass",
+      "introduced_section": 61,
+      "coordinates": [
+        35.6417,
+        139.2661
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for the Kobotoke Pass / barrier area on the Kōshū Kaidō.",
+      "source_chapters": [
+        "b5c8"
+      ],
+      "modern_name_jp": "小仏関跡・小仏峠",
+      "modern_name_romaji": "Kobotoke Pass / Barrier"
+    },
+    {
+      "id": "yakuoin_takao",
+      "name": "Yakuōin at Mount Takao",
+      "type": "temple",
+      "introduced_section": 61,
+      "coordinates": [
+        35.6285,
+        139.243
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Yakuō-in temple complex on Mount Takao, Hachiōji.",
+      "source_chapters": [
+        "b5c8"
+      ],
+      "modern_name_jp": "高尾山薬王院",
+      "modern_name_romaji": "Takaosan Yakuō-in"
+    },
+    {
+      "id": "hachioji",
+      "name": "Hachiōji inn town and old fortress",
+      "type": "town_area",
+      "introduced_section": 61,
+      "coordinates": [
+        35.6664,
+        139.316
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative urban-area anchor for Hachiōji; narrative inn and unnamed sites remain unmapped.",
+      "source_chapters": [
+        "b5c8",
+        "b5c9"
+      ],
+      "modern_name_jp": "八王子",
+      "modern_name_romaji": "Hachiōji"
+    },
+    {
+      "id": "hachioji_mound",
+      "name": "Head-burying mound near Hachiōji",
+      "type": "narrative_site",
+      "introduced_section": 62,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative site attested in the novel; exact modern coordinates remain unresolved.",
+      "source_chapters": [
+        "b5c9"
+      ]
+    },
+    {
+      "id": "hachioji_edo_road",
+      "name": "Road from Hachiōji toward Edo (Musashi plain)",
+      "type": "route",
+      "introduced_section": 62,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_corridor_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Historical corridor not reconstructed; retained without point coordinates.",
+      "source_chapters": [
+        "b5c9"
+      ]
+    },
     {
       "id": "takanawa_highroad",
       "name": "Takanawa highroad",
@@ -229,37 +2315,404 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_corridor_not_reconstructed",
       "historical_match": "unresolved",
-      "map_note": "Book V staging status: historical corridor not reconstructed.",
+      "map_note": "Historical corridor not reconstructed; retained without point coordinates.",
       "source_chapters": [
         "b5c10",
+        "b6c3",
+        "b6c8"
+      ]
+    },
+    {
+      "id": "nihombashi",
+      "name": "Nihombashi",
+      "type": "district_bridge",
+      "introduced_section": 63,
+      "coordinates": [
+        35.6837,
+        139.7713
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Nihonbashi bridge and district anchor in central Tokyo.",
+      "source_chapters": [
+        "b5c10",
+        "b5c26"
+      ],
+      "modern_name_jp": "日本橋",
+      "modern_name_romaji": "Nihonbashi"
+    },
+    {
+      "id": "bakurocho_yajibei",
+      "name": "Yajibei house in Bakurōchō",
+      "type": "private_residence",
+      "introduced_section": 63,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b5c10",
+        "b5c11",
+        "b5c12",
+        "b5c22",
+        "b5c23"
+      ]
+    },
+    {
+      "id": "sumida_river",
+      "name": "Sumida River and ferry",
+      "type": "river_route",
+      "introduced_section": 64,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "official_historical_corridor_not_point",
+      "historical_match": "unresolved",
+      "map_note": "Official historical corridor not point; retained without point coordinates.",
+      "source_chapters": [
+        "b5c11",
+        "b5c12",
+        "b5c18"
+      ]
+    },
+    {
+      "id": "sensoji",
+      "name": "Sensōji, Asakusa",
+      "type": "temple",
+      "introduced_section": 64,
+      "coordinates": [
+        35.7147,
+        139.7968
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Sensō-ji (Asakusa Kannon) temple complex in Tokyo; narrative boat landing remains separate.",
+      "source_chapters": [
+        "b5c11"
+      ],
+      "modern_name_jp": "浅草寺",
+      "modern_name_romaji": "Sensō-ji"
+    },
+    {
+      "id": "sensoji_riverside",
+      "name": "Riverside by Sensōji",
+      "type": "narrative_site",
+      "introduced_section": 64,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative site attested in the novel; exact modern coordinates remain unresolved.",
+      "source_chapters": [
+        "b5c11"
+      ]
+    },
+    {
+      "id": "sumiya_yoshiwara",
+      "name": "Sumiya in early Yoshiwara",
+      "type": "narrative_venue",
+      "introduced_section": 65,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative site attested in the novel; exact modern coordinates remain unresolved.",
+      "source_chapters": [
+        "b5c12"
+      ]
+    },
+    {
+      "id": "kyobashi_moat",
+      "name": "Kyōbashi moat",
+      "type": "moat",
+      "introduced_section": 65,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "narrative_toponym_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "The novel places the boat in the Kyōbashi moat when Kojirō disembarks; the exact modern segment is not identified.",
+      "source_chapters": [
+        "b5c12"
+      ]
+    },
+    {
+      "id": "obata_school",
+      "name": "Obata School by Hirakawa Tenjin Shrine",
+      "type": "academy",
+      "introduced_section": 66,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative site attested in the novel; exact modern coordinates remain unresolved.",
+      "source_chapters": [
+        "b5c13",
+        "b5c24",
+        "b5c25",
+        "b6c5"
+      ]
+    },
+    {
+      "id": "hotengahara",
+      "name": "Hōtengahara, Shimōsa",
+      "type": "plain",
+      "introduced_section": 67,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "narrative_toponym_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative toponym not independently matched to a modern location.",
+      "source_chapters": [
+        "b5c14",
+        "b5c15",
+        "b5c16",
+        "b5c17"
+      ]
+    },
+    {
+      "id": "hotengahara_shack",
+      "name": "San'emon's shack / Musashi and Iori's cabin",
+      "type": "narrative_site",
+      "introduced_section": 67,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b5c14",
+        "b5c15",
+        "b5c16"
+      ]
+    },
+    {
+      "id": "hotengahara_burial",
+      "name": "Family burial ground near Hōtengahara",
+      "type": "narrative_site",
+      "introduced_section": 67,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b5c14"
+      ]
+    },
+    {
+      "id": "tone_floodplain",
+      "name": "Tone River floodplain and fields",
+      "type": "landscape",
+      "introduced_section": 68,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "official_historical_context_region_only",
+      "historical_match": "unresolved",
+      "map_note": "Official historical context region only; retained without point coordinates.",
+      "source_chapters": [
+        "b5c15"
+      ]
+    },
+    {
+      "id": "tokuganji",
+      "name": "Tokuganji",
+      "type": "temple",
+      "introduced_section": 68,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "narrative_correspondence_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative place reference whose modern correspondence remains unresolved.",
+      "source_chapters": [
+        "b5c15",
+        "b5c16",
+        "b5c17"
+      ]
+    },
+    {
+      "id": "raid_village",
+      "name": "Village and bridge near Hōtengahara",
+      "type": "narrative_area",
+      "introduced_section": 69,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b5c16"
+      ]
+    },
+    {
+      "id": "hosokawa_edo",
+      "name": "Hosokawa residence in Edo",
+      "type": "private_residence",
+      "introduced_section": 70,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative site attested in the novel; exact modern coordinates remain unresolved.",
+      "source_chapters": [
+        "b5c17",
+        "b6c1",
         "b6c3"
       ]
     },
-    {"id":"nihombashi","name":"Nihombashi","type":"district_bridge","introduced_section":63,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_historical_correspondence","historical_match":"unresolved","map_note":"Book V staging status: official historical correspondence.","source_chapters":["b5c10","b5c26"]},
-    {"id":"bakurocho_yajibei","name":"Yajibei house in Bakurōchō","type":"private_residence","introduced_section":63,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book V staging status: unmappable.","source_chapters":["b5c10","b5c11","b5c12","b5c22","b5c23"]},
-    {"id":"sumida_river","name":"Sumida River and ferry","type":"river_route","introduced_section":64,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_historical_corridor_not_point","historical_match":"unresolved","map_note":"Book V staging status: official historical corridor not point.","source_chapters":["b5c11","b5c12","b5c18"]},
-    {"id":"sensoji","name":"Sensōji, Asakusa","type":"temple","introduced_section":64,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_name_and_locality","historical_match":"unresolved","map_note":"Book V staging status: official name and locality.","source_chapters":["b5c11"]},
-    {"id":"sensoji_riverside","name":"Riverside by Sensōji","type":"narrative_site","introduced_section":64,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_site_unresolved","historical_match":"unresolved","map_note":"Book V staging status: exact site unresolved.","source_chapters":["b5c11"]},
-    {"id":"sumiya_yoshiwara","name":"Sumiya in early Yoshiwara","type":"narrative_venue","introduced_section":65,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_site_unresolved","historical_match":"unresolved","map_note":"Book V staging status: exact site unresolved.","source_chapters":["b5c12"]},
-    {"id":"kyobashi_moat","name":"Kyōbashi moat","type":"moat","introduced_section":65,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"narrative_toponym_unresolved","historical_match":"unresolved","map_note":"The novel places the boat in the Kyōbashi moat when Kojirō disembarks; the exact modern segment is not identified.","source_chapters":["b5c12"]},
-    {"id":"obata_school","name":"Obata School by Hirakawa Tenjin Shrine","type":"academy","introduced_section":66,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_site_unresolved","historical_match":"unresolved","map_note":"Book V staging status: exact site unresolved.","source_chapters":["b5c13","b5c24","b5c25"]},
-    {"id":"hotengahara","name":"Hōtengahara, Shimōsa","type":"plain","introduced_section":67,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"narrative_toponym_unresolved","historical_match":"unresolved","map_note":"Book V staging status: narrative toponym unresolved.","source_chapters":["b5c14","b5c15","b5c16","b5c17"]},
-    {"id":"hotengahara_shack","name":"San'emon's shack / Musashi and Iori's cabin","type":"narrative_site","introduced_section":67,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book V staging status: unmappable.","source_chapters":["b5c14","b5c15"]},
-    {"id":"hotengahara_burial","name":"Family burial ground near Hōtengahara","type":"narrative_site","introduced_section":67,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book V staging status: unmappable.","source_chapters":["b5c14"]},
-    {"id":"tone_floodplain","name":"Tone River floodplain and fields","type":"landscape","introduced_section":68,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_historical_context_region_only","historical_match":"unresolved","map_note":"Book V staging status: official historical context region only.","source_chapters":["b5c15"]},
-    {"id":"tokuganji","name":"Tokuganji","type":"temple","introduced_section":68,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"narrative_correspondence_unresolved","historical_match":"unresolved","map_note":"Book V staging status: narrative correspondence unresolved.","source_chapters":["b5c15","b5c16","b5c17"]},
-    {"id":"raid_village","name":"Village and bridge near Hōtengahara","type":"narrative_area","introduced_section":69,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book V staging status: unmappable.","source_chapters":["b5c16"]},
-    {"id":"hosokawa_edo","name":"Hosokawa residence in Edo","type":"private_residence","introduced_section":70,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_site_unresolved","historical_match":"unresolved","map_note":"Book V staging status: exact site unresolved.","source_chapters":["b5c17","b6c1","b6c3"]},
-    {"id":"edo_east_barrier","name":"East-bank Sumida barrier","type":"checkpoint","introduced_section":71,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_site_unresolved","historical_match":"unresolved","map_note":"Book V staging status: exact site unresolved.","source_chapters":["b5c18"]},
-    {"id":"bakurocho_inn","name":"Horse-traders' inn in Bakurōchō","type":"narrative_venue","introduced_section":71,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book V staging status: unmappable.","source_chapters":["b5c18","b5c19","b5c24"]},
-    {"id":"kosuke_shop","name":"Zushino Kōsuke's shop and house","type":"narrative_venue","introduced_section":72,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"unmappable","historical_match":"unresolved","map_note":"Book V staging status: unmappable.","source_chapters":["b5c19","b5c23","b5c24","b5c26"]},
-    {"id":"kobikicho","name":"Kobikichō","type":"district","introduced_section":71,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_extent_unresolved","historical_match":"unresolved","map_note":"Book V staging status: historical extent unresolved.","source_chapters":["b5c18","b5c20"]},
-    {"id":"edo_castle_hibiya","name":"Edo Castle works and Hibiya","type":"urban_area","introduced_section":73,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_historical_area_not_point","historical_match":"unresolved","map_note":"Book V staging status: official historical area not point.","source_chapters":["b5c20"]},
-    {"id":"azabu_hill","name":"Azabu Hill / Iigura shrine area","type":"area","introduced_section":73,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_historical_toponym_area_only","historical_match":"unresolved","map_note":"Book V staging status: official historical toponym area only.","source_chapters":["b5c20"]},
-    {"id":"higakubo_yagyu","name":"Yagyū residence at Higakubo","type":"private_residence","introduced_section":73,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_site_unresolved","historical_match":"unresolved","map_note":"Book V staging status: exact site unresolved.","source_chapters":["b5c20","b5c21"]},
-    {"id":"higakubo_valley","name":"Higakubo valley","type":"valley","introduced_section":73,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_site_unresolved","historical_match":"unresolved","map_note":"The novel identifies the Higakubo valley and distinguishes its north and south sides, but does not locate the exact descent point or establish arrival at the Yagyū residence.","source_chapters":["b5c20"]},
-    {"id":"dogen_slope","name":"Dōgen Slope and Shibuya valley road","type":"route","introduced_section":74,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_correspondence_unverified","historical_match":"unresolved","map_note":"Book V staging status: historical correspondence unverified.","source_chapters":["b5c21"]},
-    {"id":"sangenya_route","name":"Route toward Sangen'ya / Oyama highroad","type":"route","introduced_section":74,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"route_not_reconstructed","historical_match":"unresolved","map_note":"Book V staging status: route not reconstructed.","source_chapters":["b5c21"]},
+    {
+      "id": "edo_east_barrier",
+      "name": "East-bank Sumida barrier",
+      "type": "checkpoint",
+      "introduced_section": 71,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative site attested in the novel; exact modern coordinates remain unresolved.",
+      "source_chapters": [
+        "b5c18"
+      ]
+    },
+    {
+      "id": "bakurocho_inn",
+      "name": "Horse-traders' inn in Bakurōchō",
+      "type": "narrative_venue",
+      "introduced_section": 71,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b5c18",
+        "b5c19",
+        "b5c24"
+      ]
+    },
+    {
+      "id": "kosuke_shop",
+      "name": "Zushino Kōsuke's shop and house",
+      "type": "narrative_venue",
+      "introduced_section": 72,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "unmappable",
+      "historical_match": "unresolved",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
+      "source_chapters": [
+        "b5c19",
+        "b5c23",
+        "b5c24",
+        "b5c26"
+      ]
+    },
+    {
+      "id": "kobikicho",
+      "name": "Kobikichō",
+      "type": "district",
+      "introduced_section": 71,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_extent_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Historically attested locality or district whose early-1600s extent is unresolved for point mapping.",
+      "source_chapters": [
+        "b5c18",
+        "b5c20"
+      ]
+    },
+    {
+      "id": "edo_castle_hibiya",
+      "name": "Edo Castle works and Hibiya",
+      "type": "urban_area",
+      "introduced_section": 73,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "official_historical_area_not_point",
+      "historical_match": "unresolved",
+      "map_note": "Official historical area not point; retained without point coordinates.",
+      "source_chapters": [
+        "b5c20"
+      ]
+    },
+    {
+      "id": "azabu_hill",
+      "name": "Azabu Hill / Iigura shrine area",
+      "type": "area",
+      "introduced_section": 73,
+      "coordinates": [
+        35.6528,
+        139.7356
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "probable",
+      "map_note": "Broad modern area anchor for Azabu in Minato, Tokyo; exact hillside path is unresolved.",
+      "source_chapters": [
+        "b5c20"
+      ],
+      "modern_name_jp": "麻布",
+      "modern_name_romaji": "Azabu"
+    },
+    {
+      "id": "higakubo_yagyu",
+      "name": "Yagyū residence at Higakubo",
+      "type": "private_residence",
+      "introduced_section": 73,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Narrative site attested in the novel; exact modern coordinates remain unresolved.",
+      "source_chapters": [
+        "b5c20",
+        "b5c21"
+      ]
+    },
+    {
+      "id": "higakubo_valley",
+      "name": "Higakubo valley",
+      "type": "valley",
+      "introduced_section": 73,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_site_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "The novel identifies the Higakubo valley and distinguishes its north and south sides, but does not locate the exact descent point or establish arrival at the Yagyū residence.",
+      "source_chapters": [
+        "b5c20"
+      ]
+    },
+    {
+      "id": "dogen_slope",
+      "name": "Dōgen Slope and Shibuya valley road",
+      "type": "route",
+      "introduced_section": 74,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_correspondence_unverified",
+      "historical_match": "unresolved",
+      "map_note": "Narrative place name whose modern geographic correspondence is not yet independently verified.",
+      "source_chapters": [
+        "b5c21"
+      ]
+    },
+    {
+      "id": "sangenya_route",
+      "name": "Route toward Sangen'ya / Oyama highroad",
+      "type": "route",
+      "introduced_section": 74,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "route_not_reconstructed",
+      "historical_match": "unresolved",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
+      "source_chapters": [
+        "b5c21"
+      ]
+    },
     {
       "id": "isarago_hill",
       "name": "Isarago Hill / Tsukinomisaki",
@@ -269,16 +2722,60 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_extent_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book V staging status: historical extent unresolved.",
+      "map_note": "Historically attested locality or district whose early-1600s extent is unresolved for point mapping.",
       "source_chapters": [
         "b5c22",
         "b6c2",
         "b6c3"
       ]
     },
-    {"id":"yanagihara","name":"Yanagihara dike, horse market and firebreak","type":"urban_area","introduced_section":76,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"exact_scene_unresolved","historical_match":"unresolved","map_note":"Book V staging status: exact scene unresolved.","source_chapters":["b5c23"]},
-    {"id":"ushigafuchi_kudan","name":"Ushigafuchi and wooded Kudan Hill","type":"area","introduced_section":79,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"historical_landscape_not_point","historical_match":"unresolved","map_note":"Book V staging status: historical landscape not point.","source_chapters":["b5c26"]},
-    {"id":"akagi_myojin","name":"Akagi Myōjin Shrine area, Ushigome","type":"shrine_area","introduced_section":79,"coordinates":null,"coordinate_precision":"unmapped","geographic_confidence":"official_historical_correspondence_area_only","historical_match":"unresolved","map_note":"Book V staging status: official historical correspondence area only.","source_chapters":["b5c26"]},
+    {
+      "id": "yanagihara",
+      "name": "Yanagihara dike, horse market and firebreak",
+      "type": "urban_area",
+      "introduced_section": 76,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "exact_scene_unresolved",
+      "historical_match": "unresolved",
+      "map_note": "Exact scene unresolved; retained without point coordinates.",
+      "source_chapters": [
+        "b5c23"
+      ]
+    },
+    {
+      "id": "ushigafuchi_kudan",
+      "name": "Ushigafuchi and wooded Kudan Hill",
+      "type": "area",
+      "introduced_section": 79,
+      "coordinates": null,
+      "coordinate_precision": "unmapped",
+      "geographic_confidence": "historical_landscape_not_point",
+      "historical_match": "unresolved",
+      "map_note": "Historical landscape not point; retained without point coordinates.",
+      "source_chapters": [
+        "b5c26"
+      ]
+    },
+    {
+      "id": "akagi_myojin",
+      "name": "Akagi Myōjin Shrine area, Ushigome",
+      "type": "shrine_area",
+      "introduced_section": 79,
+      "coordinates": [
+        35.7049,
+        139.7361
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Akagi Shrine in Ushigome / Kagurazaka, Shinjuku; does not fix the fictional Hōjō residence footprint.",
+      "source_chapters": [
+        "b5c26"
+      ],
+      "modern_name_jp": "赤城神社",
+      "modern_name_romaji": "Akagi-jinja (Ushigome)"
+    },
     {
       "id": "hojo_ushigome",
       "name": "Hōjō family house in Ushigome",
@@ -288,9 +2785,10 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book V staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b5c26",
+        "b6c5",
         "b6c6",
         "b6c13",
         "b6c15",
@@ -307,7 +2805,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_exact_site_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: historical exact site unresolved.",
+      "map_note": "Historically attested setting whose exact early-1600s building footprint remains unresolved.",
       "source_chapters": [
         "b6c1",
         "b6c3"
@@ -322,7 +2820,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "official_area_context_validated_not_point",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: official area context validated not point.",
+      "map_note": "Official area context validated not point; retained without point coordinates.",
       "source_chapters": [
         "b6c2",
         "b6c4"
@@ -337,7 +2835,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b6c3"
       ]
@@ -351,7 +2849,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b6c4"
       ]
@@ -365,7 +2863,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b6c4",
         "b6c7"
@@ -380,11 +2878,12 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b6c5",
         "b6c9",
         "b6c12",
+        "b6c13",
         "b6c15",
         "b6c16",
         "b6c17"
@@ -399,7 +2898,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b6c7",
         "b6c12",
@@ -415,7 +2914,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b6c8"
       ]
@@ -429,7 +2928,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_exact_site_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: historical exact site unresolved.",
+      "map_note": "Historically attested setting whose exact early-1600s building footprint remains unresolved.",
       "source_chapters": [
         "b6c8"
       ]
@@ -439,43 +2938,58 @@
       "name": "Tanashi",
       "type": "historic_locality",
       "introduced_section": 88,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_historical_context_validated_area_only",
-      "historical_match": "unresolved",
-      "map_note": "Book VI staging status: official historical context validated area only.",
+      "coordinates": [
+        35.7275,
+        139.5447
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative locality anchor for Tanashi in Nishitōkyō; the overnight lodging is not identified.",
       "source_chapters": [
         "b6c9"
-      ]
+      ],
+      "modern_name_jp": "田無",
+      "modern_name_romaji": "Tanashi"
     },
     {
       "id": "kotesashigahara",
       "name": "Kotesashigahara and Iruma River corridor",
       "type": "historic_battlefield_route",
       "introduced_section": 88,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_battlefield_context_validated_route_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Book VI staging status: official battlefield context validated route unresolved.",
+      "coordinates": [
+        35.797,
+        139.4231
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative area anchor for the historic Kotesashigahara battlefield in Tokorozawa; exact route across the plain is unresolved.",
       "source_chapters": [
         "b6c9"
-      ]
+      ],
+      "modern_name_jp": "小手指ヶ原古戦場",
+      "modern_name_romaji": "Kotesashigahara"
     },
     {
       "id": "mitsumine_shrine",
       "name": "Mitsumine Shrine and Kannon'in",
       "type": "shrine_complex",
       "introduced_section": 88,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_name_and_mountain_context_validated_no_point_imported",
-      "historical_match": "unresolved",
-      "map_note": "Book VI staging status: official name and mountain context validated no point imported.",
+      "coordinates": [
+        35.9254,
+        138.9304
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Mitsumine Shrine mountain precinct in Chichibu, Saitama; does not locate the narrative ambush sites.",
       "source_chapters": [
         "b6c10",
         "b6c11"
-      ]
+      ],
+      "modern_name_jp": "三峯神社",
+      "modern_name_romaji": "Mitsumine-jinja"
     },
     {
       "id": "oinu_teahouse",
@@ -486,7 +3000,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b6c11",
         "b6c12"
@@ -501,7 +3015,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "toponym_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: toponym unresolved.",
+      "map_note": "Narrative toponym whose exact modern location remains unresolved.",
       "source_chapters": [
         "b6c11"
       ]
@@ -511,14 +3025,19 @@
       "name": "Shōmaru Pass",
       "type": "mountain_route",
       "introduced_section": 91,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "route_not_reconstructed",
-      "historical_match": "unresolved",
-      "map_note": "Book VI staging status: route not reconstructed.",
+      "coordinates": [
+        35.9419,
+        139.1608
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative mountain-pass anchor for Shōmaru Pass in Saitama; full escape trail is not reconstructed.",
       "source_chapters": [
         "b6c12"
-      ]
+      ],
+      "modern_name_jp": "正丸峠",
+      "modern_name_romaji": "Shōmaru-tōge"
     },
     {
       "id": "ogimachiya",
@@ -529,7 +3048,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "toponym_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: toponym unresolved.",
+      "map_note": "Narrative toponym whose exact modern location remains unresolved.",
       "source_chapters": [
         "b6c12"
       ]
@@ -543,7 +3062,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b6c12"
       ]
@@ -557,7 +3076,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_correspondence_unverified",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: historical correspondence unverified.",
+      "map_note": "Narrative place name whose modern geographic correspondence is not yet independently verified.",
       "source_chapters": [
         "b6c12"
       ]
@@ -567,15 +3086,21 @@
       "name": "Edo Castle, Fukiage and Momiji Hill",
       "type": "castle_complex",
       "introduced_section": 86,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_historical_complex_validated_scene_point_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Book VI staging status: official historical complex validated scene point unresolved.",
+      "coordinates": [
+        35.6837,
+        139.7544
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern former Edo Castle / Imperial Palace grounds anchor; interior narrative chambers are not pinpointed.",
       "source_chapters": [
         "b6c7",
+        "b6c13",
         "b6c14"
-      ]
+      ],
+      "modern_name_jp": "江戸城跡（皇居）",
+      "modern_name_romaji": "Edo-jō"
     },
     {
       "id": "otemachi_prison",
@@ -586,7 +3111,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_exact_site_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: historical exact site unresolved.",
+      "map_note": "Historically attested setting whose exact early-1600s building footprint remains unresolved.",
       "source_chapters": [
         "b6c14"
       ]
@@ -600,7 +3125,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "blocked_possible_1655_anachronism",
       "historical_match": "unresolved",
-      "map_note": "Book VI staging status: blocked possible 1655 anachronism.",
+      "map_note": "Kept unmapped: Niiza City documents Nobidome development from 1655, later than the novel's narrative frame.",
       "source_chapters": [
         "b6c15"
       ]
@@ -610,14 +3135,19 @@
       "name": "Wadakura Gate Reception Pavilion, Orchid Room",
       "type": "castle_site",
       "introduced_section": 95,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_gate_context_validated_narrative_room_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Book VI staging status: official gate context validated narrative room unresolved.",
+      "coordinates": [
+        35.6835,
+        139.7578
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "probable",
+      "map_note": "Representative anchor for the historic Wadakura Gate area of Edo Castle; the narrative Reception Pavilion and Orchid Room are unresolved.",
       "source_chapters": [
         "b6c16"
-      ]
+      ],
+      "modern_name_jp": "和田倉門跡",
+      "modern_name_romaji": "Wadakura-mon"
     },
     {
       "id": "koyagyu_dojo",
@@ -628,7 +3158,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "exact_site_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: exact site unresolved.",
+      "map_note": "Narrative site attested in the novel; exact modern coordinates remain unresolved.",
       "source_chapters": [
         "b7c1",
         "b7c2"
@@ -643,7 +3173,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "route_not_reconstructed",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: route not reconstructed.",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
       "source_chapters": [
         "b7c1"
       ]
@@ -657,7 +3187,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "route_not_reconstructed",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: route not reconstructed.",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
       "source_chapters": [
         "b7c2"
       ]
@@ -667,42 +3197,57 @@
       "name": "Kōfukuji, Nara",
       "type": "temple_complex",
       "introduced_section": 98,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_institution_complex_not_point",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: official institution complex not point.",
+      "coordinates": [
+        34.68318,
+        135.8319
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Kōfuku-ji temple complex in Nara.",
       "source_chapters": [
         "b7c2"
-      ]
+      ],
+      "modern_name_jp": "興福寺",
+      "modern_name_romaji": "Kōfuku-ji"
     },
     {
       "id": "amano_village",
       "name": "Amano village, Kawachi",
       "type": "village",
       "introduced_section": 99,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "named_area_not_point",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: named area not point.",
+      "coordinates": [
+        34.4445,
+        135.5358
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative locality anchor for Amano in Kawachinagano, Osaka Prefecture, near Amanosan Kongō-ji.",
       "source_chapters": [
         "b7c3"
-      ]
+      ],
+      "modern_name_jp": "天野町",
+      "modern_name_romaji": "Amano (Kawachinagano)"
     },
     {
       "id": "kongoji",
       "name": "Amanosan Kongōji",
       "type": "temple_complex",
       "introduced_section": 99,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_institution_complex_not_point",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: official institution complex not point.",
+      "coordinates": [
+        34.4286,
+        135.52935
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Amanosan Kongō-ji temple complex in Kawachinagano, Osaka.",
       "source_chapters": [
         "b7c3"
-      ]
+      ],
+      "modern_name_jp": "天野山金剛寺",
+      "modern_name_romaji": "Amanosan Kongō-ji"
     },
     {
       "id": "amami_plateau",
@@ -713,7 +3258,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "exact_scene_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: exact scene unresolved.",
+      "map_note": "Exact scene unresolved; retained without point coordinates.",
       "source_chapters": [
         "b7c3"
       ]
@@ -723,71 +3268,96 @@
       "name": "Mount Kōya / Kongōbuji and inner shrine",
       "type": "sacred_area",
       "introduced_section": 100,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_historic_complex_not_point",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: official historic complex not point.",
+      "coordinates": [
+        34.2125,
+        135.58639
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative sacred-area anchor for Mount Kōya / Kongōbu-ji in Wakayama.",
       "source_chapters": [
         "b7c4"
-      ]
+      ],
+      "modern_name_jp": "高野山（金剛峯寺）",
+      "modern_name_romaji": "Kōyasan"
     },
     {
       "id": "mount_kudo",
       "name": "Mount Kudo network and Yukimura residence",
       "type": "narrative_area",
       "introduced_section": 100,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "exact_site_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: exact site unresolved.",
+      "coordinates": [
+        34.28717,
+        135.56225
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative area anchor for Kudoyama in Wakayama, historical exile locality of Sanada Yukimura.",
       "source_chapters": [
         "b7c4"
-      ]
+      ],
+      "modern_name_jp": "九度山",
+      "modern_name_romaji": "Kudoyama"
     },
     {
       "id": "kamuro",
       "name": "Kamuro",
       "type": "settlement_route",
       "introduced_section": 100,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "toponym_exact_scene_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: toponym exact scene unresolved.",
+      "coordinates": [
+        34.29664,
+        135.58036
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative locality anchor for Kamuro in Hashimoto, Wakayama; exact narrative scene point unresolved.",
       "source_chapters": [
         "b7c4"
-      ]
+      ],
+      "modern_name_jp": "学文路",
+      "modern_name_romaji": "Kamuro"
     },
     {
       "id": "kishiwada",
       "name": "Kishiwada pier",
       "type": "port",
       "introduced_section": 101,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "city_area_only",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: city area only.",
+      "coordinates": [
+        34.46667,
+        135.36667
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative coastal town anchor for Kishiwada in Osaka Prefecture; exact early-1600s pier unresolved.",
       "source_chapters": [
         "b7c5"
-      ]
+      ],
+      "modern_name_jp": "岸和田",
+      "modern_name_romaji": "Kishiwada"
     },
     {
       "id": "sakai_port",
       "name": "Sakai port and Kobayashi establishment",
       "type": "port_district",
       "introduced_section": 101,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_historic_port_private_site_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: official historic port private site unresolved.",
+      "coordinates": [
+        34.57333,
+        135.48306
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative port-city anchor for historic Sakai; private establishments such as Kobayashi's house remain unresolved.",
       "source_chapters": [
         "b7c5",
         "b7c10"
-      ]
+      ],
+      "modern_name_jp": "堺",
+      "modern_name_romaji": "Sakai"
     },
     {
       "id": "tatsumimaru",
@@ -798,7 +3368,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "moving_narrative_site",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: moving narrative site.",
+      "map_note": "Moving vessel or mobile narrative setting; no fixed geographic coordinate applies.",
       "source_chapters": [
         "b7c5"
       ]
@@ -812,7 +3382,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "exact_historical_extent_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: exact historical extent unresolved.",
+      "map_note": "Exact historical extent unresolved; retained without point coordinates.",
       "source_chapters": [
         "b7c6"
       ]
@@ -822,28 +3392,38 @@
       "name": "Yahagi River bridge",
       "type": "bridge_corridor",
       "introduced_section": 102,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "historical_correspondence_not_pinpointed",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: historical correspondence not pinpointed.",
+      "coordinates": [
+        34.95909,
+        137.14956
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative modern anchor for Yahagi Bridge in Okazaki along the historic Tōkaidō.",
       "source_chapters": [
         "b7c6"
-      ]
+      ],
+      "modern_name_jp": "矢作橋",
+      "modern_name_romaji": "Yahagi-bashi"
     },
     {
       "id": "honda_castle",
       "name": "Honda castle in Okazaki",
       "type": "castle",
       "introduced_section": 102,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "narrative_correspondence_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: narrative correspondence unresolved.",
+      "coordinates": [
+        34.95639,
+        137.15889
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for Okazaki Castle (held by the Honda clan in the early Edo period).",
       "source_chapters": [
         "b7c6"
-      ]
+      ],
+      "modern_name_jp": "岡崎城",
+      "modern_name_romaji": "Okazaki-jō"
     },
     {
       "id": "tokaido_west",
@@ -854,7 +3434,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "route_not_reconstructed",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: route not reconstructed.",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
       "source_chapters": [
         "b7c6"
       ]
@@ -868,7 +3448,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "exact_correspondence_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: exact correspondence unresolved.",
+      "map_note": "Named site whose exact modern correspondence remains unresolved.",
       "source_chapters": [
         "b7c7"
       ]
@@ -882,7 +3462,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unidentified_institution",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: unidentified institution.",
+      "map_note": "Unnamed temple or institution in the novel; no modern coordinate is inferred.",
       "source_chapters": [
         "b7c7"
       ]
@@ -896,7 +3476,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unidentified_institution",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: unidentified institution.",
+      "map_note": "Unnamed temple or institution in the novel; no modern coordinate is inferred.",
       "source_chapters": [
         "b7c7"
       ]
@@ -910,7 +3490,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "route_not_reconstructed",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: route not reconstructed.",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
       "source_chapters": [
         "b7c7"
       ]
@@ -920,28 +3500,38 @@
       "name": "Shikama dyers' quarter and port",
       "type": "port_district",
       "introduced_section": 104,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "historical_area_not_point",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: historical area not point.",
+      "coordinates": [
+        34.7998,
+        134.6749
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative port-district anchor for Shikama in Himeji; narrative dyer's house remains unresolved.",
       "source_chapters": [
         "b7c8"
-      ]
+      ],
+      "modern_name_jp": "飾磨",
+      "modern_name_romaji": "Shikama"
     },
     {
       "id": "tatsuno",
       "name": "Tatsuno",
       "type": "town",
       "introduced_section": 104,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "city_area_only",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: city area only.",
+      "coordinates": [
+        34.8508,
+        134.5453
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative modern town anchor for Tatsuno in Hyōgo.",
       "source_chapters": [
         "b7c8"
-      ]
+      ],
+      "modern_name_jp": "たつの（龍野）",
+      "modern_name_romaji": "Tatsuno"
     },
     {
       "id": "mikazuki_shrine",
@@ -952,7 +3542,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "exact_site_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: exact site unresolved.",
+      "map_note": "Narrative site attested in the novel; exact modern coordinates remain unresolved.",
       "source_chapters": [
         "b7c8",
         "b7c9"
@@ -967,7 +3557,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b7c8",
         "b7c9"
@@ -982,7 +3572,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b7c8",
         "b7c9"
@@ -997,7 +3587,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "route_not_reconstructed",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: route not reconstructed.",
+      "map_note": "Linear travel route attested in the novel; retained unmapped until route geometry is modeled.",
       "source_chapters": [
         "b7c8"
       ]
@@ -1006,13 +3596,14 @@
       "id": "himeji_aoki",
       "name": "Aoki household in Himeji",
       "type": "private_residence",
-      "introduced_section": 107,
+      "introduced_section": 104,
       "coordinates": null,
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
+        "b7c8",
         "b7c11"
       ]
     },
@@ -1025,7 +3616,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_area_not_point",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: historical area not point.",
+      "map_note": "Historical area not point; retained without point coordinates.",
       "source_chapters": [
         "b7c11"
       ]
@@ -1039,7 +3630,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b7c12",
         "b7c13"
@@ -1050,91 +3641,123 @@
       "name": "Kokura Castle",
       "type": "castle_complex",
       "introduced_section": 108,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_historical_complex_not_point",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: official historical complex not point.",
+      "coordinates": [
+        33.8844,
+        130.8743
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Kokura Castle complex in Kitakyūshū, built under the Hosokawa clan from 1602.",
       "source_chapters": [
         "b7c12"
-      ]
+      ],
+      "modern_name_jp": "小倉城",
+      "modern_name_romaji": "Kokura-jō"
     },
     {
       "id": "shimonoseki",
       "name": "Shimonoseki port and town",
       "type": "port_town",
       "introduced_section": 110,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "city_area_only",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: city area only.",
+      "coordinates": [
+        33.9578,
+        130.9414
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative port-town anchor for Shimonoseki on the Honshū side of the Kanmon Strait.",
       "source_chapters": [
         "b7c14",
         "b7c15",
         "b7c16"
-      ]
+      ],
+      "modern_name_jp": "下関",
+      "modern_name_romaji": "Shimonoseki"
     },
     {
       "id": "moji",
       "name": "Moji / Mojigasaki",
       "type": "port_town",
       "introduced_section": 110,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "city_area_only",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: city area only.",
+      "coordinates": [
+        33.9042,
+        130.9331
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative port-town anchor for Moji on the Kyūshū side of the Kanmon Strait.",
       "source_chapters": [
         "b7c14"
-      ]
+      ],
+      "modern_name_jp": "門司",
+      "modern_name_romaji": "Moji"
     },
     {
       "id": "kokura",
       "name": "Kokura castle town",
       "type": "town_area",
-      "introduced_section": 109,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "historical_area_not_point",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: historical area not point.",
+      "introduced_section": 107,
+      "coordinates": [
+        33.8844,
+        130.8743
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative castle-town area anchor for Kokura in Kitakyūshū.",
       "source_chapters": [
+        "b7c11",
         "b7c13",
         "b7c14",
         "b7c15"
-      ]
+      ],
+      "modern_name_jp": "小倉",
+      "modern_name_romaji": "Kokura"
     },
     {
       "id": "funashima",
       "name": "Funashima / Ganryū-jima",
       "type": "island",
       "introduced_section": 108,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_historical_correspondence_island_not_scene_point",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: official historical correspondence island not scene point.",
+      "coordinates": [
+        33.9333,
+        130.9303
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Funashima (Ganryū-jima) island in the Kanmon Strait, officially associated with the 1612 duel tradition; exact shoreline point is not asserted.",
       "source_chapters": [
         "b7c12",
         "b7c13",
+        "b7c14",
         "b7c15",
         "b7c16"
-      ]
+      ],
+      "modern_name_jp": "巌流島（船島）",
+      "modern_name_romaji": "Ganryū-jima / Funashima"
     },
     {
       "id": "hikojima",
       "name": "Hikojima and Teshimachi inlet",
       "type": "island_coast",
       "introduced_section": 112,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "official_area_not_point",
-      "historical_match": "unresolved",
-      "map_note": "Book VII staging status: official area not point.",
+      "coordinates": [
+        33.942,
+        130.911
+      ],
+      "coordinate_precision": "area",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative island-area anchor for Hikojima in Shimonoseki near Funashima.",
       "source_chapters": [
         "b7c16"
-      ]
+      ],
+      "modern_name_jp": "彦島",
+      "modern_name_romaji": "Hikojima"
     },
     {
       "id": "heike_pine",
@@ -1145,7 +3768,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "exact_site_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: exact site unresolved.",
+      "map_note": "Narrative site attested in the novel; exact modern coordinates remain unresolved.",
       "source_chapters": [
         "b7c15"
       ]
@@ -1159,7 +3782,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "unmappable",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: unmappable.",
+      "map_note": "Private residence, inn or narrative venue; exact modern coordinates cannot be established.",
       "source_chapters": [
         "b7c14",
         "b7c15"
@@ -1174,7 +3797,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "exact_site_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book VII staging status: exact site unresolved.",
+      "map_note": "Narrative site attested in the novel; exact modern coordinates remain unresolved.",
       "source_chapters": [
         "b7c14"
       ]
@@ -1190,7 +3813,8 @@
       "historical_match": "unresolved",
       "map_note": "Narrative scene or waypoint attested in local text; no modern coordinates inferred.",
       "source_chapters": [
-        "b1c7"
+        "b1c7",
+        "b1c8"
       ]
     },
     {
@@ -1198,14 +3822,19 @@
       "name": "Hachidai Shrine",
       "type": "narrative_site",
       "introduced_section": 49,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "exact_site_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Narrative scene or waypoint attested in local text; no modern coordinates inferred.",
+      "coordinates": [
+        35.0437,
+        135.7967
+      ],
+      "coordinate_precision": "modern_match",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Modern Hachidai Shrine in Ichijōji, Kyoto, immediately east of the Sagarimatsu landmark.",
       "source_chapters": [
         "b4c17"
-      ]
+      ],
+      "modern_name_jp": "八大神社",
+      "modern_name_romaji": "Hachidai-jinja"
     },
     {
       "id": "edo_new_moat_road",
@@ -1408,56 +4037,76 @@
       "name": "Keage",
       "type": "route_waypoint",
       "introduced_section": 29,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "exact_site_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Narrative scene or waypoint attested in local text; no modern coordinates inferred.",
+      "coordinates": [
+        35.0076,
+        135.79056
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for the Keage eastern approach into Kyoto.",
       "source_chapters": [
         "b3c10"
-      ]
+      ],
+      "modern_name_jp": "蹴上",
+      "modern_name_romaji": "Keage"
     },
     {
       "id": "kusatsu_nakasendo",
       "name": "Kusatsu on the Nakasendō",
       "type": "route_waypoint",
       "introduced_section": 52,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "exact_site_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Narrative scene or waypoint attested in local text; no modern coordinates inferred.",
+      "coordinates": [
+        35.01767,
+        135.96047
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for the historic Kusatsu-juku post town on the Nakasendō/Tōkaidō junction.",
       "source_chapters": [
         "b4c20"
-      ]
+      ],
+      "modern_name_jp": "草津宿",
+      "modern_name_romaji": "Kusatsu-juku"
     },
     {
       "id": "hikone_nakasendo",
       "name": "Hikone on the Nakasendō",
       "type": "route_waypoint",
       "introduced_section": 52,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "exact_site_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Narrative scene or waypoint attested in local text; no modern coordinates inferred.",
+      "coordinates": [
+        35.27446,
+        136.25962
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative city anchor for Hikone on the eastern shore of Lake Biwa.",
       "source_chapters": [
         "b4c20"
-      ]
+      ],
+      "modern_name_jp": "彦根",
+      "modern_name_romaji": "Hikone"
     },
     {
       "id": "toriimoto",
       "name": "Toriimoto",
       "type": "route_waypoint",
       "introduced_section": 52,
-      "coordinates": null,
-      "coordinate_precision": "unmapped",
-      "geographic_confidence": "exact_site_unresolved",
-      "historical_match": "unresolved",
-      "map_note": "Narrative scene or waypoint attested in local text; no modern coordinates inferred.",
+      "coordinates": [
+        35.28389,
+        136.28417
+      ],
+      "coordinate_precision": "representative_point",
+      "geographic_confidence": "high",
+      "historical_match": "strong",
+      "map_note": "Representative anchor for the historic Toriimoto-juku post town on the Nakasendō.",
       "source_chapters": [
         "b4c20"
-      ]
+      ],
+      "modern_name_jp": "鳥居本宿",
+      "modern_name_romaji": "Toriimoto-juku"
     },
     {
       "id": "suribachi_pass",
@@ -1524,7 +4173,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_exact_site_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Book IV staging status: historical exact site unresolved.",
+      "map_note": "Historically attested setting whose exact early-1600s building footprint remains unresolved.",
       "source_chapters": [
         "b4c6",
         "b4c7"
