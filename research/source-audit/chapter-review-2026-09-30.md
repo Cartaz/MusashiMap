@@ -18,7 +18,7 @@ Le correzioni sono state ricostruite il 1 ottobre dopo un ripristino del workspa
 |---|---:|
 | characters | 156 |
 | events | 790 |
-| states | 469 |
+| states | 470 |
 | groups | 40 |
 | locations | 262 |
 | relationships | 83 |
@@ -2303,8 +2303,8 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 | ID | Tipo | Scena | Prova |
 |---|---|---|
 | b3c13_e01 | challenge_reading | kamo_river_gojo | chapter13-the-great-bridge-at-gojo-avenue.txt:L1-L58 |
-| b3c13-fc-01 | movement | karasumaru_house | data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt:L109-L119 |
 | b3c13_e02 | reunion_and_disclosure | kamo_river_gojo | chapter13-the-great-bridge-at-gojo-avenue.txt:L59-L181 |
+| b3c13-fc-01 | movement | karasumaru_house | data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt:L109-L119 |
 | b3c13_e03 | first_encounter | kamo_river_gojo | chapter13-the-great-bridge-at-gojo-avenue.txt:L182-L270 |
 | b3c13_e04 | escape | kamo_river_gojo | chapter13-the-great-bridge-at-gojo-avenue.txt:L271-L438 |
 | b3c13_e05 | manipulation | kamo_river_gojo | chapter13-the-great-bridge-at-gojo-avenue.txt:L439-L557 |
@@ -2599,9 +2599,9 @@ Differenza normalizzata dall'oracolo congelato: solo oracolo []; solo produzione
 | ID | Tipo | Scena | Prova |
 |---|---|---|
 | b4c5-e01 | confinement | sannen_hill_inn | data/source/book4/chapter5-a-mothers-love.txt |
-| b4c5-fc-01 | coerced_promise | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L265-L433 |
 | b4c5-e02 | lure | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt |
 | b4c5-e03 | encounter | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt |
+| b4c5-fc-01 | coerced_promise | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L265-L433 |
 | b4c5-e04 | rejection | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L433-L573 |
 | b4c5-e05 | mistaken_killing | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L580-L726 |
 | b4c5-e07 | flight | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L727-L806 |
@@ -5291,8 +5291,8 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 
 | ID | Tipo | Scena | Prova |
 |---|---|---|
-| b6c5-e01 | construction | musashino_cabin | data/source/book6/chapter5-eyes.txt:L1-L142 |
 | b6c5-fc-01 | journey | — | data/source/book6/chapter5-eyes.txt:L4-L53 |
+| b6c5-e01 | construction | musashino_cabin | data/source/book6/chapter5-eyes.txt:L1-L142 |
 | b6c5-e02 | news_and_departure | musashino_cabin | data/source/book6/chapter5-eyes.txt:L143-L266 |
 | b6c5-audit-s05 | death_news | musashino_cabin | data/source/book6/chapter5-eyes.txt:L170-L185 |
 | b6c5-audit-s06 | succession_revelation | musashino_cabin | data/source/book6/chapter5-eyes.txt:L170-L185 |
@@ -5468,8 +5468,8 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 
 | ID | Tipo | Scena | Prova |
 |---|---|---|
-| b6c8-e01 | abduction | hamacho_house | data/source/book6/chapter8-tadaakis-madness.txt:L1-L165 |
 | b6c8-fc-01 | message | hamacho_house | data/source/book6/chapter8-tadaakis-madness.txt:L4-L53 |
+| b6c8-e01 | abduction | hamacho_house | data/source/book6/chapter8-tadaakis-madness.txt:L1-L165 |
 | b6c8-audit-route | journey | — | data/source/book6/chapter8-tadaakis-madness.txt:L138-L174 |
 | b6c8-e02 | dojo_confrontation | ono_dojo | data/source/book6/chapter8-tadaakis-madness.txt:L166-L420 |
 | b6c8-e03 | retirement_and_release | ono_dojo | data/source/book6/chapter8-tadaakis-madness.txt:L421-L496 |
@@ -5482,6 +5482,7 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 - Stato: `hamada_toranosuke`; unknown; posizione non risolta; Expelled from the Ono school. (posizione esplicita/invariata).
 - Stato: `osugi`; departed; posizione non risolta; Released by Tadaaki into Kojirō's charge, she leaves the Ono residence with him at sunset. (unknown).
 - Stato: `kojiro`; departed; posizione non risolta; Leaves the Ono residence at sunset, Osugi having been released into his charge, displeased to hear Musashi may become a shōgunal tutor. (unknown).
+- Stato: `yajibei`; present; posizione bakurocho_yajibei; At his Bakurōchō house; answers Kojirō's detailed questions about Osugi's abduction and puts him up for the night. (posizione esplicita/invariata).
 
 ## 88. The Poignancy of Things (b6c9)
 

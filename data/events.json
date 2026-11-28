@@ -5701,31 +5701,6 @@
       "section": 32
     },
     {
-      "id": "b3c13-fc-01",
-      "chapter": "b3c13",
-      "section": 32,
-      "type": "movement",
-      "description": "Before dawn Otsū leaves the Karasumaru residence, where she and Jōtarō have been staying, in a kimono given her by the family, and goes by way of Gion Shrine and Kiyomizudera to the Gojō Avenue bridge.",
-      "characters": [
-        "otsu"
-      ],
-      "referenced_characters": [
-        "jotaro"
-      ],
-      "groups": [],
-      "referenced_groups": [],
-      "location": "karasumaru_house",
-      "origin": "karasumaru_house",
-      "via": [
-        "kiyomizudera"
-      ],
-      "destination": "kamo_river_gojo",
-      "movement_status": "arrival_confirmed",
-      "certainty": "strong_inference",
-      "source_ref": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt:L109-L119",
-      "source_file": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt"
-    },
-    {
       "id": "b3c13_e02",
       "chapter": "b3c13",
       "type": "reunion_and_disclosure",
@@ -5750,6 +5725,31 @@
         "legacy_movement_status": "none"
       },
       "section": 32
+    },
+    {
+      "id": "b3c13-fc-01",
+      "chapter": "b3c13",
+      "section": 32,
+      "type": "movement",
+      "description": "Before dawn Otsū leaves the Karasumaru residence, where she and Jōtarō have been staying, in a kimono given her by the family, and goes by way of Gion Shrine and Kiyomizudera to the Gojō Avenue bridge.",
+      "characters": [
+        "otsu"
+      ],
+      "referenced_characters": [
+        "jotaro"
+      ],
+      "groups": [],
+      "referenced_groups": [],
+      "location": "karasumaru_house",
+      "origin": "karasumaru_house",
+      "via": [
+        "kiyomizudera"
+      ],
+      "destination": "kamo_river_gojo",
+      "movement_status": "arrival_confirmed",
+      "certainty": "strong_inference",
+      "source_ref": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt:L109-L119",
+      "source_file": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt"
     },
     {
       "id": "b3c13_e03",
@@ -6516,28 +6516,6 @@
       "section": 37
     },
     {
-      "id": "b4c5-fc-01",
-      "chapter": "b4c5",
-      "type": "coerced_promise",
-      "description": "Meeting Matahachi on the hillside, Osugi points her short sword at her own throat until he gives up Otsū and promises to kill her; she sends him to Chirimazuka.",
-      "characters": [
-        "osugi",
-        "matahachi"
-      ],
-      "referenced_characters": [
-        "otsu",
-        "musashi"
-      ],
-      "groups": [],
-      "referenced_groups": [],
-      "location": "mountain_god_hall",
-      "source_ref": "data/source/book4/chapter5-a-mothers-love.txt:L265-L433",
-      "source_file": "data/source/book4/chapter5-a-mothers-love.txt",
-      "certainty": "explicit",
-      "movement_status": null,
-      "section": 37
-    },
-    {
       "id": "b4c5-e02",
       "chapter": "b4c5",
       "type": "lure",
@@ -6581,6 +6559,28 @@
       "extensions": {
         "legacy_movement_status": "none"
       },
+      "section": 37
+    },
+    {
+      "id": "b4c5-fc-01",
+      "chapter": "b4c5",
+      "type": "coerced_promise",
+      "description": "Meeting Matahachi on the hillside, Osugi points her short sword at her own throat until he gives up Otsū and promises to kill her; she sends him to Chirimazuka.",
+      "characters": [
+        "osugi",
+        "matahachi"
+      ],
+      "referenced_characters": [
+        "otsu",
+        "musashi"
+      ],
+      "groups": [],
+      "referenced_groups": [],
+      "location": "mountain_god_hall",
+      "source_ref": "data/source/book4/chapter5-a-mothers-love.txt:L265-L433",
+      "source_file": "data/source/book4/chapter5-a-mothers-love.txt",
+      "certainty": "explicit",
+      "movement_status": null,
       "section": 37
     },
     {
@@ -12420,6 +12420,27 @@
       "movement_status": null
     },
     {
+      "id": "b6c5-fc-01",
+      "chapter": "b6c5",
+      "type": "journey",
+      "description": "Leaving Edo after the insulting signs, Musashi and Iori enter Musashino Plain at Kashiwagi, come down the slope from Jūnisho Gongen and settle on a pine-covered knoll.",
+      "characters": [
+        "musashi",
+        "iori"
+      ],
+      "referenced_characters": [],
+      "groups": [],
+      "referenced_groups": [],
+      "location": null,
+      "source_ref": "data/source/book6/chapter5-eyes.txt:L4-L53",
+      "source_file": "data/source/book6/chapter5-eyes.txt",
+      "certainty": "explicit",
+      "movement_status": "arrival_confirmed",
+      "section": 84,
+      "origin": "edo",
+      "destination": "musashino_cabin"
+    },
+    {
       "id": "b6c5-e01",
       "chapter": "b6c5",
       "type": "construction",
@@ -12442,27 +12463,6 @@
         "legacy_movement_status": "none"
       },
       "section": 84
-    },
-    {
-      "id": "b6c5-fc-01",
-      "chapter": "b6c5",
-      "type": "journey",
-      "description": "Leaving Edo after the insulting signs, Musashi and Iori enter Musashino Plain at Kashiwagi, come down the slope from Jūnisho Gongen and settle on a pine-covered knoll.",
-      "characters": [
-        "musashi",
-        "iori"
-      ],
-      "referenced_characters": [],
-      "groups": [],
-      "referenced_groups": [],
-      "location": null,
-      "source_ref": "data/source/book6/chapter5-eyes.txt:L4-L53",
-      "source_file": "data/source/book6/chapter5-eyes.txt",
-      "certainty": "explicit",
-      "movement_status": "arrival_confirmed",
-      "section": 84,
-      "origin": "edo",
-      "destination": "musashino_cabin"
     },
     {
       "id": "b6c5-e02",
@@ -12733,6 +12733,29 @@
       "movement_status": null
     },
     {
+      "id": "b6c8-fc-01",
+      "chapter": "b6c8",
+      "type": "message",
+      "description": "At her rented house in Hamachō, Osugi finds two gold pieces left at her back door, wrapped in a note in which Matahachi apologizes for not yet daring to face her.",
+      "characters": [
+        "osugi"
+      ],
+      "referenced_characters": [
+        "matahachi",
+        "yajibei"
+      ],
+      "groups": [
+        "hangawara_group"
+      ],
+      "referenced_groups": [],
+      "location": "hamacho_house",
+      "source_ref": "data/source/book6/chapter8-tadaakis-madness.txt:L4-L53",
+      "source_file": "data/source/book6/chapter8-tadaakis-madness.txt",
+      "certainty": "explicit",
+      "movement_status": null,
+      "section": 87
+    },
+    {
       "id": "b6c8-e01",
       "chapter": "b6c8",
       "type": "abduction",
@@ -12762,36 +12785,12 @@
       "destination": "ono_dojo"
     },
     {
-      "id": "b6c8-fc-01",
-      "chapter": "b6c8",
-      "type": "message",
-      "description": "At her rented house in Hamachō, Osugi finds two gold pieces left at her back door, wrapped in a note in which Matahachi apologizes for not yet daring to face her.",
-      "characters": [
-        "osugi"
-      ],
-      "referenced_characters": [
-        "matahachi",
-        "yajibei"
-      ],
-      "groups": [
-        "hangawara_group"
-      ],
-      "referenced_groups": [],
-      "location": "hamacho_house",
-      "source_ref": "data/source/book6/chapter8-tadaakis-madness.txt:L4-L53",
-      "source_file": "data/source/book6/chapter8-tadaakis-madness.txt",
-      "certainty": "explicit",
-      "movement_status": null,
-      "section": 87
-    },
-    {
       "id": "b6c8-audit-route",
       "chapter": "b6c8",
       "section": 87,
       "type": "journey",
       "characters": [
-        "kojiro",
-        "yajibei"
+        "kojiro"
       ],
       "referenced_characters": [],
       "groups": [],

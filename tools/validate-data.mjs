@@ -333,7 +333,7 @@ export function validateRepository(root = process.cwd()) {
     if (!section) errors.push(`State ${key} uses unknown section.`);
     else if (section.chapter_id !== state.chapter) errors.push(`State ${key} chapter ${state.chapter} disagrees with its section.`);
     assertCharacter(state.character, `State ${key}`);
-    for (const id of [state.location, state.last_known_location, state.departure_from]) assertLocation(id, `State ${key}`);
+    for (const id of [state.location, state.last_known_location, state.departure_from, state.intended_destination]) assertLocation(id, `State ${key}`);
     if (!CERTAINTIES.has(state.certainty)) errors.push(`State ${key} has invalid certainty ${state.certainty}.`);
     if (state.source_ref !== undefined) validateSourceRef(state, `State ${key}`);
     if (state.location === null && state.status === "away" && !state.location_status && !state.last_known_location) {
@@ -506,7 +506,7 @@ export function validateRepository(root = process.cwd()) {
   }
   for (const state of states) {
     if (!publishedSections.some(section => section.number === state.section)) continue;
-    for (const locId of [state.location, state.last_known_location, state.departure_from]) {
+    for (const locId of [state.location, state.last_known_location, state.departure_from, state.intended_destination]) {
       const location = locId && locationById.get(locId);
       if (location && location.introduced_section > state.section) {
         errors.push(`State ${state.character}@${state.section} uses ${location.id} before its introduction.`);

@@ -693,8 +693,8 @@
       ],
       "event_ids": [
         "b3c13_e01",
-        "b3c13-fc-01",
         "b3c13_e02",
+        "b3c13-fc-01",
         "b3c13_e03",
         "b3c13_e04",
         "b3c13_e05",
@@ -3487,31 +3487,6 @@
       "section": 32
     },
     {
-      "id": "b3c13-fc-01",
-      "chapter": "b3c13",
-      "section": 32,
-      "type": "movement",
-      "description": "Before dawn Otsū leaves the Karasumaru residence, where she and Jōtarō have been staying, in a kimono given her by the family, and goes by way of Gion Shrine and Kiyomizudera to the Gojō Avenue bridge.",
-      "characters": [
-        "otsu"
-      ],
-      "referenced_characters": [
-        "jotaro"
-      ],
-      "groups": [],
-      "referenced_groups": [],
-      "location": "karasumaru_house",
-      "origin": "karasumaru_house",
-      "via": [
-        "kiyomizudera"
-      ],
-      "destination": "kamo_river_gojo",
-      "movement_status": "arrival_confirmed",
-      "certainty": "strong_inference",
-      "source_ref": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt:L109-L119",
-      "source_file": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt"
-    },
-    {
       "id": "b3c13_e02",
       "chapter": "b3c13",
       "type": "reunion_and_disclosure",
@@ -3536,6 +3511,31 @@
         "legacy_movement_status": "none"
       },
       "section": 32
+    },
+    {
+      "id": "b3c13-fc-01",
+      "chapter": "b3c13",
+      "section": 32,
+      "type": "movement",
+      "description": "Before dawn Otsū leaves the Karasumaru residence, where she and Jōtarō have been staying, in a kimono given her by the family, and goes by way of Gion Shrine and Kiyomizudera to the Gojō Avenue bridge.",
+      "characters": [
+        "otsu"
+      ],
+      "referenced_characters": [
+        "jotaro"
+      ],
+      "groups": [],
+      "referenced_groups": [],
+      "location": "karasumaru_house",
+      "origin": "karasumaru_house",
+      "via": [
+        "kiyomizudera"
+      ],
+      "destination": "kamo_river_gojo",
+      "movement_status": "arrival_confirmed",
+      "certainty": "strong_inference",
+      "source_ref": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt:L109-L119",
+      "source_file": "data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt"
     },
     {
       "id": "b3c13_e03",

@@ -23,7 +23,7 @@
   "production_counts": {
     "characters": 156,
     "events": 790,
-    "states": 469,
+    "states": 470,
     "groups": 40,
     "locations": 262,
     "relationships": 83
@@ -10321,8 +10321,8 @@
         "witnesses": [],
         "event_ids": [
           "b3c13_e01",
-          "b3c13-fc-01",
           "b3c13_e02",
+          "b3c13-fc-01",
           "b3c13_e03",
           "b3c13_e04",
           "b3c13_e05",
@@ -11558,9 +11558,9 @@
         "witnesses": [],
         "event_ids": [
           "b4c5-e01",
-          "b4c5-fc-01",
           "b4c5-e02",
           "b4c5-e03",
+          "b4c5-fc-01",
           "b4c5-e04",
           "b4c5-e05",
           "b4c5-e07",
@@ -22195,8 +22195,8 @@
         ],
         "witnesses": [],
         "event_ids": [
-          "b6c5-e01",
           "b6c5-fc-01",
+          "b6c5-e01",
           "b6c5-e02",
           "b6c5-audit-s05",
           "b6c5-audit-s06",
@@ -22983,8 +22983,8 @@
         ],
         "witnesses": [],
         "event_ids": [
-          "b6c8-e01",
           "b6c8-fc-01",
+          "b6c8-e01",
           "b6c8-audit-route",
           "b6c8-e02",
           "b6c8-e03",
@@ -23047,6 +23047,18 @@
             "last_known_location": "ono_dojo",
             "departure_from": "ono_dojo",
             "location_status": "unknown"
+          },
+          {
+            "chapter": "b6c8",
+            "section": 87,
+            "character": "yajibei",
+            "location": "bakurocho_yajibei",
+            "status": "present",
+            "activity": "At his Bakurōchō house; answers Kojirō's detailed questions about Osugi's abduction and puts him up for the night.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book6/chapter8-tadaakis-madness.txt:L139-L141",
+            "source_file": "data/source/book6/chapter8-tadaakis-madness.txt",
+            "scope": "chapter_end"
           }
         ],
         "relationships_introduced": []

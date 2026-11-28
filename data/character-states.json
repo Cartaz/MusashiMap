@@ -6120,6 +6120,18 @@
       "scope": "chapter_end",
       "location_status": "reported_position",
       "last_known_location": "edo_castle"
+    },
+    {
+      "chapter": "b6c8",
+      "section": 87,
+      "character": "yajibei",
+      "location": "bakurocho_yajibei",
+      "status": "present",
+      "activity": "At his Bakurōchō house; answers Kojirō's detailed questions about Osugi's abduction and puts him up for the night.",
+      "certainty": "explicit",
+      "source_ref": "data/source/book6/chapter8-tadaakis-madness.txt:L139-L141",
+      "source_file": "data/source/book6/chapter8-tadaakis-madness.txt",
+      "scope": "chapter_end"
     }
   ]
 }

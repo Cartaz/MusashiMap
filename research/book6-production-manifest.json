@@ -336,8 +336,8 @@
         "hojo_ushigome"
       ],
       "event_ids": [
-        "b6c5-e01",
         "b6c5-fc-01",
+        "b6c5-e01",
         "b6c5-e02",
         "b6c5-audit-s05",
         "b6c5-audit-s06",
@@ -458,8 +458,8 @@
         "saikachi_slope"
       ],
       "event_ids": [
-        "b6c8-e01",
         "b6c8-fc-01",
+        "b6c8-e01",
         "b6c8-audit-route",
         "b6c8-e02",
         "b6c8-e03",
@@ -2260,6 +2260,27 @@
       "movement_status": null
     },
     {
+      "id": "b6c5-fc-01",
+      "chapter": "b6c5",
+      "type": "journey",
+      "description": "Leaving Edo after the insulting signs, Musashi and Iori enter Musashino Plain at Kashiwagi, come down the slope from Jūnisho Gongen and settle on a pine-covered knoll.",
+      "characters": [
+        "musashi",
+        "iori"
+      ],
+      "referenced_characters": [],
+      "groups": [],
+      "referenced_groups": [],
+      "location": null,
+      "source_ref": "data/source/book6/chapter5-eyes.txt:L4-L53",
+      "source_file": "data/source/book6/chapter5-eyes.txt",
+      "certainty": "explicit",
+      "movement_status": "arrival_confirmed",
+      "section": 84,
+      "origin": "edo",
+      "destination": "musashino_cabin"
+    },
+    {
       "id": "b6c5-e01",
       "chapter": "b6c5",
       "type": "construction",
@@ -2282,27 +2303,6 @@
         "legacy_movement_status": "none"
       },
       "section": 84
-    },
-    {
-      "id": "b6c5-fc-01",
-      "chapter": "b6c5",
-      "type": "journey",
-      "description": "Leaving Edo after the insulting signs, Musashi and Iori enter Musashino Plain at Kashiwagi, come down the slope from Jūnisho Gongen and settle on a pine-covered knoll.",
-      "characters": [
-        "musashi",
-        "iori"
-      ],
-      "referenced_characters": [],
-      "groups": [],
-      "referenced_groups": [],
-      "location": null,
-      "source_ref": "data/source/book6/chapter5-eyes.txt:L4-L53",
-      "source_file": "data/source/book6/chapter5-eyes.txt",
-      "certainty": "explicit",
-      "movement_status": "arrival_confirmed",
-      "section": 84,
-      "origin": "edo",
-      "destination": "musashino_cabin"
     },
     {
       "id": "b6c5-e02",
@@ -2573,6 +2573,29 @@
       "movement_status": null
     },
     {
+      "id": "b6c8-fc-01",
+      "chapter": "b6c8",
+      "type": "message",
+      "description": "At her rented house in Hamachō, Osugi finds two gold pieces left at her back door, wrapped in a note in which Matahachi apologizes for not yet daring to face her.",
+      "characters": [
+        "osugi"
+      ],
+      "referenced_characters": [
+        "matahachi",
+        "yajibei"
+      ],
+      "groups": [
+        "hangawara_group"
+      ],
+      "referenced_groups": [],
+      "location": "hamacho_house",
+      "source_ref": "data/source/book6/chapter8-tadaakis-madness.txt:L4-L53",
+      "source_file": "data/source/book6/chapter8-tadaakis-madness.txt",
+      "certainty": "explicit",
+      "movement_status": null,
+      "section": 87
+    },
+    {
       "id": "b6c8-e01",
       "chapter": "b6c8",
       "type": "abduction",
@@ -2602,36 +2625,12 @@
       "destination": "ono_dojo"
     },
     {
-      "id": "b6c8-fc-01",
-      "chapter": "b6c8",
-      "type": "message",
-      "description": "At her rented house in Hamachō, Osugi finds two gold pieces left at her back door, wrapped in a note in which Matahachi apologizes for not yet daring to face her.",
-      "characters": [
-        "osugi"
-      ],
-      "referenced_characters": [
-        "matahachi",
-        "yajibei"
-      ],
-      "groups": [
-        "hangawara_group"
-      ],
-      "referenced_groups": [],
-      "location": "hamacho_house",
-      "source_ref": "data/source/book6/chapter8-tadaakis-madness.txt:L4-L53",
-      "source_file": "data/source/book6/chapter8-tadaakis-madness.txt",
-      "certainty": "explicit",
-      "movement_status": null,
-      "section": 87
-    },
-    {
       "id": "b6c8-audit-route",
       "chapter": "b6c8",
       "section": 87,
       "type": "journey",
       "characters": [
-        "kojiro",
-        "yajibei"
+        "kojiro"
       ],
       "referenced_characters": [],
       "groups": [],

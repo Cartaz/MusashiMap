@@ -1062,7 +1062,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "validated_corridor_not_point",
       "historical_match": "unresolved",
-      "map_note": "Validated corridor not point; retained without point coordinates.",
+      "map_note": "Historically attested river corridor; retained without a single point coordinate.",
       "source_chapters": [
         "b3c1",
         "b3c6",
@@ -1078,7 +1078,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "validated_locality_route_not_point",
       "historical_match": "unresolved",
-      "map_note": "Validated locality route not point; retained without point coordinates.",
+      "map_note": "Historically attested locality and waterway corridor; retained without a single point coordinate.",
       "source_chapters": [
         "b3c6"
       ]
@@ -1294,7 +1294,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_extent_and_exact_site_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Historical extent and exact site unresolved; retained without point coordinates.",
+      "map_note": "Historical extent and exact narrative duel site remain unresolved; retained without point coordinates.",
       "source_chapters": [
         "b3c12",
         "b3c13",
@@ -1670,7 +1670,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_crossing_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Historical crossing unresolved; retained without point coordinates.",
+      "map_note": "Exact historical river crossing remains unresolved; retained without point coordinates.",
       "source_chapters": [
         "b4c15"
       ]
@@ -1698,7 +1698,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "area_only_exact_scene_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Area only exact scene unresolved; retained without point coordinates.",
+      "map_note": "Mount Daimonji area is historically attested, but the exact narrative ravine remains unresolved.",
       "source_chapters": [
         "b4c16"
       ]
@@ -1808,7 +1808,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "corridor_only",
       "historical_match": "unresolved",
-      "map_note": "Corridor only; retained without point coordinates.",
+      "map_note": "Mountain pass corridor attested in the novel; retained without a single point coordinate.",
       "source_chapters": [
         "b4c20"
       ]
@@ -1862,7 +1862,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "corridor_only_route_not_reconstructed",
       "historical_match": "unresolved",
-      "map_note": "Corridor only route not reconstructed; retained without point coordinates.",
+      "map_note": "Nakasendō route corridor through Ōmi and Mino; retained without point coordinates until route geometry is modeled.",
       "source_chapters": [
         "b4c20",
         "b4c21"
@@ -1975,7 +1975,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "region_only",
       "historical_match": "unresolved",
-      "map_note": "Region only; retained without point coordinates.",
+      "map_note": "Broad historical province reference; retained without a single point coordinate.",
       "source_chapters": [
         "b4c10"
       ]
@@ -1989,7 +1989,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "named_corridor_not_reconstructed",
       "historical_match": "unresolved",
-      "map_note": "Named corridor not reconstructed; retained without point coordinates.",
+      "map_note": "Named Kiso travel corridor; retained without a single point coordinate.",
       "source_chapters": [
         "b5c1"
       ]
@@ -2022,7 +2022,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "toponym_or_exact_point_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Toponym or exact point unresolved; retained without point coordinates.",
+      "map_note": "Exact road junction and modern point remain unresolved; retained without point coordinates.",
       "source_chapters": [
         "b5c1"
       ]
@@ -2147,7 +2147,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "exact_historical_extent_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Exact historical extent unresolved; retained without point coordinates.",
+      "map_note": "Exact historical extent of the plain remains unresolved; retained without point coordinates.",
       "source_chapters": [
         "b5c4"
       ]
@@ -2200,7 +2200,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "official_historical_corridor_not_reconstructed",
       "historical_match": "unresolved",
-      "map_note": "Official historical corridor not reconstructed; retained without point coordinates.",
+      "map_note": "Historically attested mountain pass corridor; retained without a single point coordinate.",
       "source_chapters": [
         "b5c6"
       ]
@@ -2301,7 +2301,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_corridor_not_reconstructed",
       "historical_match": "unresolved",
-      "map_note": "Historical corridor not reconstructed; retained without point coordinates.",
+      "map_note": "Historical travel corridor between Hachiōji and Edo; retained without point coordinates.",
       "source_chapters": [
         "b5c9"
       ]
@@ -2315,7 +2315,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_corridor_not_reconstructed",
       "historical_match": "unresolved",
-      "map_note": "Historical corridor not reconstructed; retained without point coordinates.",
+      "map_note": "Historical southern approach corridor into Edo; retained without point coordinates.",
       "source_chapters": [
         "b5c10",
         "b6c3",
@@ -2369,7 +2369,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "official_historical_corridor_not_point",
       "historical_match": "unresolved",
-      "map_note": "Official historical corridor not point; retained without point coordinates.",
+      "map_note": "Historically attested river corridor; retained without a single point coordinate.",
       "source_chapters": [
         "b5c11",
         "b5c12",
@@ -2510,7 +2510,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "official_historical_context_region_only",
       "historical_match": "unresolved",
-      "map_note": "Official historical context region only; retained without point coordinates.",
+      "map_note": "Broad historical floodplain context; retained without a single point coordinate.",
       "source_chapters": [
         "b5c15"
       ]
@@ -2632,7 +2632,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "official_historical_area_not_point",
       "historical_match": "unresolved",
-      "map_note": "Official historical area not point; retained without point coordinates.",
+      "map_note": "Historically attested urban area around Edo Castle and Hibiya; exact narrative scene point remains unresolved.",
       "source_chapters": [
         "b5c20"
       ]
@@ -2738,7 +2738,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "exact_scene_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Exact scene unresolved; retained without point coordinates.",
+      "map_note": "Historically attested Edo district; exact narrative scene point remains unresolved.",
       "source_chapters": [
         "b5c23"
       ]
@@ -2752,7 +2752,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_landscape_not_point",
       "historical_match": "unresolved",
-      "map_note": "Historical landscape not point; retained without point coordinates.",
+      "map_note": "Historically attested Edo landscape area; exact narrative scene point remains unresolved.",
       "source_chapters": [
         "b5c26"
       ]
@@ -2820,7 +2820,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "official_area_context_validated_not_point",
       "historical_match": "unresolved",
-      "map_note": "Official area context validated not point; retained without point coordinates.",
+      "map_note": "Historically attested scenic area; exact narrative scene point remains unresolved.",
       "source_chapters": [
         "b6c2",
         "b6c4"
@@ -3258,7 +3258,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "exact_scene_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Exact scene unresolved; retained without point coordinates.",
+      "map_note": "Narrative plateau area attested in the chapter; exact ambush scene point remains unresolved.",
       "source_chapters": [
         "b7c3"
       ]
@@ -3382,7 +3382,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "exact_historical_extent_unresolved",
       "historical_match": "unresolved",
-      "map_note": "Exact historical extent unresolved; retained without point coordinates.",
+      "map_note": "Historical urban district in Okazaki whose exact early-1600s extent remains unresolved.",
       "source_chapters": [
         "b7c6"
       ]
@@ -3616,7 +3616,7 @@
       "coordinate_precision": "unmapped",
       "geographic_confidence": "historical_area_not_point",
       "historical_match": "unresolved",
-      "map_note": "Historical area not point; retained without point coordinates.",
+      "map_note": "Historically attested coastal area at Shikama; exact narrative beach point remains unresolved.",
       "source_chapters": [
         "b7c11"
       ]

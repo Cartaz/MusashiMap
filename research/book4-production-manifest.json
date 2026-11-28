@@ -390,9 +390,9 @@
       ],
       "event_ids": [
         "b4c5-e01",
-        "b4c5-fc-01",
         "b4c5-e02",
         "b4c5-e03",
+        "b4c5-fc-01",
         "b4c5-e04",
         "b4c5-e05",
         "b4c5-e07",
@@ -2928,28 +2928,6 @@
       "section": 37
     },
     {
-      "id": "b4c5-fc-01",
-      "chapter": "b4c5",
-      "type": "coerced_promise",
-      "description": "Meeting Matahachi on the hillside, Osugi points her short sword at her own throat until he gives up Otsū and promises to kill her; she sends him to Chirimazuka.",
-      "characters": [
-        "osugi",
-        "matahachi"
-      ],
-      "referenced_characters": [
-        "otsu",
-        "musashi"
-      ],
-      "groups": [],
-      "referenced_groups": [],
-      "location": "mountain_god_hall",
-      "source_ref": "data/source/book4/chapter5-a-mothers-love.txt:L265-L433",
-      "source_file": "data/source/book4/chapter5-a-mothers-love.txt",
-      "certainty": "explicit",
-      "movement_status": null,
-      "section": 37
-    },
-    {
       "id": "b4c5-e02",
       "chapter": "b4c5",
       "type": "lure",
@@ -2993,6 +2971,28 @@
       "extensions": {
         "legacy_movement_status": "none"
       },
+      "section": 37
+    },
+    {
+      "id": "b4c5-fc-01",
+      "chapter": "b4c5",
+      "type": "coerced_promise",
+      "description": "Meeting Matahachi on the hillside, Osugi points her short sword at her own throat until he gives up Otsū and promises to kill her; she sends him to Chirimazuka.",
+      "characters": [
+        "osugi",
+        "matahachi"
+      ],
+      "referenced_characters": [
+        "otsu",
+        "musashi"
+      ],
+      "groups": [],
+      "referenced_groups": [],
+      "location": "mountain_god_hall",
+      "source_ref": "data/source/book4/chapter5-a-mothers-love.txt:L265-L433",
+      "source_file": "data/source/book4/chapter5-a-mothers-love.txt",
+      "certainty": "explicit",
+      "movement_status": null,
       "section": 37
     },
     {
