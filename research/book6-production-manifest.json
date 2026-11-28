@@ -221,10 +221,10 @@
         "isarago_hill"
       ],
       "event_ids": [
+        "b6c2-fc-01",
         "b6c2-e01",
         "b6c2-e02",
-        "b6c2-audit-references",
-        "b6c2-fc-01"
+        "b6c2-audit-references"
       ],
       "character_state_ids": [
         "b6c2-state-kojiro",
@@ -611,6 +611,7 @@
       ],
       "event_ids": [
         "b6c12-e01",
+        "b6c12-e05",
         "b6c12-e02",
         "b6c12-fc-01",
         "b6c12-e03",
@@ -619,7 +620,6 @@
         "b6c12-audit-s10",
         "b6c12-audit-s14",
         "b6c12-e04",
-        "b6c12-e05",
         "b6c12-e06",
         "b6c12-audit-references"
       ],
@@ -821,10 +821,10 @@
       ],
       "event_ids": [
         "b6c17-e01",
+        "b6c17-e04",
         "b6c17-fc-01",
         "b6c17-e02",
         "b6c17-e03",
-        "b6c17-e04",
         "b6c17-audit-s02",
         "b6c17-audit-references"
       ],
@@ -1999,6 +1999,31 @@
       "movement_status": null
     },
     {
+      "id": "b6c2-fc-01",
+      "chapter": "b6c2",
+      "type": "visit",
+      "description": "Guided by a Hangawara man, Osugi visits Kojirō at Isarago, gloats over the signs challenging Musashi and says she will leave Yajibei's house for a rented place near Yoroi Ferry.",
+      "characters": [
+        "osugi",
+        "kojiro"
+      ],
+      "referenced_characters": [
+        "musashi",
+        "matahachi",
+        "yajibei"
+      ],
+      "groups": [
+        "hangawara_group"
+      ],
+      "referenced_groups": [],
+      "location": "isarago_hill",
+      "source_ref": "data/source/book6/chapter2-buzzing-insects.txt:L24-L80",
+      "source_file": "data/source/book6/chapter2-buzzing-insects.txt",
+      "certainty": "explicit",
+      "movement_status": null,
+      "section": 81
+    },
+    {
       "id": "b6c2-e01",
       "chapter": "b6c2",
       "type": "invitation",
@@ -2065,31 +2090,6 @@
       "source_ref": "data/source/book6/chapter2-buzzing-insects.txt",
       "source_file": "data/source/book6/chapter2-buzzing-insects.txt",
       "movement_status": null
-    },
-    {
-      "id": "b6c2-fc-01",
-      "chapter": "b6c2",
-      "type": "visit",
-      "description": "Guided by a Hangawara man, Osugi visits Kojirō at Isarago, gloats over the signs challenging Musashi and says she will leave Yajibei's house for a rented place near Yoroi Ferry.",
-      "characters": [
-        "osugi",
-        "kojiro"
-      ],
-      "referenced_characters": [
-        "musashi",
-        "matahachi",
-        "yajibei"
-      ],
-      "groups": [
-        "hangawara_group"
-      ],
-      "referenced_groups": [],
-      "location": "isarago_hill",
-      "source_ref": "data/source/book6/chapter2-buzzing-insects.txt:L24-L80",
-      "source_file": "data/source/book6/chapter2-buzzing-insects.txt",
-      "certainty": "explicit",
-      "movement_status": null,
-      "section": 81
     },
     {
       "id": "b6c3-e01",
@@ -2993,6 +2993,27 @@
       "section": 91
     },
     {
+      "id": "b6c12-e05",
+      "chapter": "b6c12",
+      "section": 91,
+      "type": "escape",
+      "description": "Gonnosuke and Iori escape the pursuing villagers and shake off the last searchers at Shōmaru Pass.",
+      "characters": [
+        "gonnosuke",
+        "iori"
+      ],
+      "referenced_characters": [],
+      "groups": [],
+      "referenced_groups": [],
+      "location": "shomaru_pass",
+      "origin": "oinu_teahouse",
+      "destination": "shomaru_pass",
+      "source_ref": "data/source/book6/chapter12-brother-disciples.txt:L54-L70",
+      "source_file": "data/source/book6/chapter12-brother-disciples.txt",
+      "certainty": "explicit",
+      "movement_status": "confirmed_route"
+    },
+    {
       "id": "b6c12-e02",
       "chapter": "b6c12",
       "type": "theft_discovery",
@@ -3162,27 +3183,6 @@
       "certainty": "explicit",
       "movement_status": null,
       "section": 91
-    },
-    {
-      "id": "b6c12-e05",
-      "chapter": "b6c12",
-      "section": 91,
-      "type": "escape",
-      "description": "Gonnosuke and Iori escape the pursuing villagers and shake off the last searchers at Shōmaru Pass.",
-      "characters": [
-        "gonnosuke",
-        "iori"
-      ],
-      "referenced_characters": [],
-      "groups": [],
-      "referenced_groups": [],
-      "location": "shomaru_pass",
-      "origin": "oinu_teahouse",
-      "destination": "shomaru_pass",
-      "source_ref": "data/source/book6/chapter12-brother-disciples.txt:L54-L70",
-      "source_file": "data/source/book6/chapter12-brother-disciples.txt",
-      "certainty": "explicit",
-      "movement_status": "confirmed_route"
     },
     {
       "id": "b6c12-e06",
@@ -3740,6 +3740,29 @@
       "section": 96
     },
     {
+      "id": "b6c17-e04",
+      "chapter": "b6c17",
+      "section": 96,
+      "type": "departure",
+      "description": "Musashi leaves the cabin alone for an unspecified mountain journey.",
+      "characters": [
+        "musashi"
+      ],
+      "referenced_characters": [
+        "gonnosuke",
+        "iori"
+      ],
+      "groups": [],
+      "referenced_groups": [],
+      "location": null,
+      "origin": "musashino_cabin",
+      "destination_label": "unspecified mountains",
+      "source_ref": "data/source/book6/chapter17-the-sound-of-heaven.txt:L43-L83",
+      "source_file": "data/source/book6/chapter17-the-sound-of-heaven.txt",
+      "certainty": "explicit",
+      "movement_status": "confirmed_route"
+    },
+    {
       "id": "b6c17-fc-01",
       "chapter": "b6c17",
       "type": "journey",
@@ -3812,29 +3835,6 @@
       "certainty": "explicit",
       "movement_status": "arrival_confirmed",
       "section": 96
-    },
-    {
-      "id": "b6c17-e04",
-      "chapter": "b6c17",
-      "section": 96,
-      "type": "departure",
-      "description": "Musashi leaves the cabin alone for an unspecified mountain journey.",
-      "characters": [
-        "musashi"
-      ],
-      "referenced_characters": [
-        "gonnosuke",
-        "iori"
-      ],
-      "groups": [],
-      "referenced_groups": [],
-      "location": null,
-      "origin": "musashino_cabin",
-      "destination_label": "unspecified mountains",
-      "source_ref": "data/source/book6/chapter17-the-sound-of-heaven.txt:L43-L83",
-      "source_file": "data/source/book6/chapter17-the-sound-of-heaven.txt",
-      "certainty": "explicit",
-      "movement_status": "confirmed_route"
     },
     {
       "id": "b6c17-audit-s02",

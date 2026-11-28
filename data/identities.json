@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "description": "Temporal character identities and aliases. character_id identifies the person; display_name identifies the name the reader should see at a given narrative chapter.",
   "identities": [
     {
@@ -65,7 +65,7 @@
     },
     {
       "character_id": "matahachi",
-      "display_name": "Hon'den Matahachi",
+      "display_name": "Hon'iden Matahachi",
       "alias": null,
       "valid_from_chapter": "b1c1",
       "valid_until_chapter": "b3c1",
@@ -89,7 +89,7 @@
     },
     {
       "character_id": "matahachi",
-      "display_name": "Hon'den Matahachi",
+      "display_name": "Hon'iden Matahachi",
       "alias": null,
       "valid_from_chapter": "b4c3",
       "valid_until_chapter": null,
@@ -362,6 +362,30 @@
       "reader_knows_canonical_identity": true,
       "status": "revealed_identity",
       "change_reason": "chapter_explicitly_links_the_brothers"
+    },
+    {
+      "character_id": "iwa",
+      "display_name": "Blacksmith's apprentice",
+      "alias": null,
+      "valid_from_chapter": "b3c7",
+      "valid_until_chapter": "b3c8",
+      "valid_from_section": 26,
+      "valid_until_section": 27,
+      "reader_knows_canonical_identity": false,
+      "status": "unidentified_person",
+      "change_reason": "introduced_by_role_before_name_reveal"
+    },
+    {
+      "character_id": "iwa",
+      "display_name": "Iwa",
+      "alias": "blacksmith apprentice",
+      "valid_from_chapter": "b3c9",
+      "valid_until_chapter": null,
+      "valid_from_section": 28,
+      "valid_until_section": null,
+      "reader_knows_canonical_identity": true,
+      "status": "canonical_name",
+      "change_reason": "explicit_name_reveal"
     }
   ]
 }

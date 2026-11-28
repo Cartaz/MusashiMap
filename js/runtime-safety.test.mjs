@@ -185,7 +185,7 @@ test("Matahachi's impersonation ends in the section where it is exposed", async 
   const matahachi = characters.find(character => character.id === "matahachi");
 
   assert.match(getDisplayCharacterName(matahachi, 34, identities), /come Sasaki Kojirō/);
-  assert.equal(getDisplayCharacterName(matahachi, 35, identities), "Hon'den Matahachi");
+  assert.equal(getDisplayCharacterName(matahachi, 35, identities), "Hon'iden Matahachi");
   assert.equal((matahachi.aliases ?? []).some(alias => /Inugami/i.test(alias)), false);
   assert.equal(identities.some(identity => identity.character_id === "matahachi" && /Inugami/i.test(identity.display_name)), false);
 });

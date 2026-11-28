@@ -18,7 +18,7 @@ Le correzioni sono state ricostruite il 1 ottobre dopo un ripristino del workspa
 |---|---:|
 | characters | 156 |
 | events | 790 |
-| states | 457 |
+| states | 470 |
 | groups | 40 |
 | locations | 262 |
 | relationships | 83 |
@@ -484,6 +484,7 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 
 | ID | Tipo | Scena | Prova |
 |---|---|---|
+| b1c5-fc-01 | discovery | miyamoto | data/source/book1/chapter5-the-art-of-war.txt:L16-L28 |
 | b1c5-01 | relationship_change | shippoji | book1/chapter5 |
 | b1c5-audit-s02 | emotional_crisis | — | data/source/book1/chapter5-the-art-of-war.txt |
 | b1c5-audit-s03 | confrontation | shippoji | data/source/book1/chapter5-the-art-of-war.txt |
@@ -493,14 +494,13 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 | b1c5-03 | meeting | itadori_pasture | book1/chapter5 |
 | b1c5-04 | capture | itadori_pasture | book1/chapter5 |
 | b1c5-audit-references | chapter_references | — | data/source/book1/chapter5-the-art-of-war.txt |
-| b1c5-fc-01 | discovery | miyamoto | data/source/book1/chapter5-the-art-of-war.txt:L16-L28 |
 
 ### Stati e relazioni
 
 - Stato: `musashi`; captured; posizione itadori_pasture; approaches Takuan and Otsu and is captured (posizione esplicita/invariata).
 - Stato: `takuan`; present; posizione itadori_pasture; captures Takezo according to his plan (posizione esplicita/invariata).
 - Stato: `otsu`; present; posizione itadori_pasture; stays with Takuan and helps bring Takezo into the camp (posizione esplicita/invariata).
-- Stato: `osugi`; present; posizione honiden_house; remains at the Hon'den residence while Takezo is hunted (posizione esplicita/invariata).
+- Stato: `osugi`; present; posizione honiden_house; remains at the Hon'iden residence while Takezo is hunted (posizione esplicita/invariata).
 - Stato: `matahachi`; away; posizione non risolta; is known through his letter to Otsu as alive in another province (unknown).
 - Stato: `oko`; away; posizione non risolta; is known through her letter as living with Matahachi in another province (unknown).
 - Stato: `ogin`; imprisoned; posizione non risolta; is discussed as imprisoned at Hinagura; she is not physically present on page (reported_position).
@@ -574,7 +574,7 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 - Stato: `otsu`; present; posizione shippoji; remains at the temple and argues for Takezo's life (posizione esplicita/invariata).
 - Stato: `osugi`; away; posizione non risolta; whips Takezo at the tree and presses Otsu to join the Hon'iden household, then storms out of Otsu's room at the temple; her position at chapter end is not given (unknown).
 - Stato: `ogin`; imprisoned; posizione non risolta; is discussed as imprisoned at Hinagura; she is not physically present on page (reported_position).
-- Stato: `matahachi`; away; posizione non risolta; remains absent and is discussed as the lost Hon'den heir (unknown).
+- Stato: `matahachi`; away; posizione non risolta; remains absent and is discussed as the lost Hon'iden heir (unknown).
 - Stato: `aoki_tanzaemon`; departed; posizione non risolta; is recalled to Himeji and hurries away from Shippoji after giving Otsu his bribe letter (unknown).
 
 ## 7. The Rock and the Tree (b1c7)
@@ -1775,10 +1775,10 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 |---|---|---|
 | b3c4_e01 | arrival | kizugawa_harbor | chapter4-the-seashell-of-forgetfulness.txt:L1-L58 |
 | b3c4_e02 | reunion | sumiyoshi_inn | chapter4-the-seashell-of-forgetfulness.txt:L59-L185 |
+| b3c4-fc-01 | departure | sumiyoshi_inn | data/source/book3/chapter4-the-seashell-of-forgetfulness.txt:L195-L200 |
 | b3c4_e03 | search | sumiyoshi_shore | chapter4-the-seashell-of-forgetfulness.txt:L226-L268 |
 | b3c4_e04 | sexual_assault | sumiyoshi_inn | chapter4-the-seashell-of-forgetfulness.txt:L269-L356 |
 | b3c4-audit-references | chapter_references | — | data/source/book3/chapter4-the-seashell-of-forgetfulness.txt |
-| b3c4-fc-01 | departure | sumiyoshi_inn | data/source/book3/chapter4-the-seashell-of-forgetfulness.txt:L195-L200 |
 
 ### Stati e relazioni
 
@@ -2125,8 +2125,8 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 |---|---|---|
 | b3c10_e01 | movement | tokaido_omi_corridor | chapter10-the-flying-horse.txt:L1-L100 |
 | b3c10_e02 | abduction | tokaido_omi_corridor | chapter10-the-flying-horse.txt:L101-L284 |
-| b3c10-audit-captive-route | coerced_journey | — | data/source/book3/chapter10-the-flying-horse.txt:L403-L414 |
 | b3c10_e03 | separation | koji_hill | chapter10-the-flying-horse.txt:L285-L338 |
+| b3c10-audit-captive-route | coerced_journey | — | data/source/book3/chapter10-the-flying-horse.txt:L403-L414 |
 | b3c10_e04 | rescue | koji_hill | chapter10-the-flying-horse.txt:L339-L566 |
 | b3c10-audit-s08 | route_guidance | — | data/source/book3/chapter10-the-flying-horse.txt |
 | b3c10_e05 | movement | — | chapter10-the-flying-horse.txt:L567-L623 |
@@ -2304,12 +2304,12 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 |---|---|---|
 | b3c13_e01 | challenge_reading | kamo_river_gojo | chapter13-the-great-bridge-at-gojo-avenue.txt:L1-L58 |
 | b3c13_e02 | reunion_and_disclosure | kamo_river_gojo | chapter13-the-great-bridge-at-gojo-avenue.txt:L59-L181 |
+| b3c13-fc-01 | movement | karasumaru_house | data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt:L109-L119 |
 | b3c13_e03 | first_encounter | kamo_river_gojo | chapter13-the-great-bridge-at-gojo-avenue.txt:L182-L270 |
 | b3c13_e04 | escape | kamo_river_gojo | chapter13-the-great-bridge-at-gojo-avenue.txt:L271-L438 |
 | b3c13_e05 | manipulation | kamo_river_gojo | chapter13-the-great-bridge-at-gojo-avenue.txt:L439-L557 |
 | b3c13_e06 | reputation_transmission | kamo_river_gojo | chapter13-the-great-bridge-at-gojo-avenue.txt:L547-L557 |
 | b3c13-audit-references | chapter_references | — | data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt |
-| b3c13-fc-01 | movement | karasumaru_house | data/source/book3/chapter13-the-great-bridge-at-gojo-avenue.txt:L109-L119 |
 
 ### Stati e relazioni
 
@@ -2479,6 +2479,7 @@ Nessun intervento registrato in questo riesame; non equivale a certificazione di
 
 | ID | Tipo | Scena | Prova |
 |---|---|---|
+| b4c3-fc-01 | movement | — | data/source/book4/chapter3-too-many-kojiros.txt:L73-L76 |
 | b4c3-e01 | impersonation | toji_outskirts | data/source/book4/chapter3-too-many-kojiros.txt |
 | b4c3-e02 | pursuit | kyoto_south_avenues | data/source/book4/chapter3-too-many-kojiros.txt |
 | b4c3-e03 | encounter | matsubara_pine_wood | data/source/book4/chapter3-too-many-kojiros.txt |
@@ -2486,7 +2487,6 @@ Nessun intervento registrato in questo riesame; non equivale a certificazione di
 | b4c3-e05 | recovery | matsubara_pine_wood | data/source/book4/chapter3-too-many-kojiros.txt:L590-L596 |
 | b4c3-e06 | intervention | matsubara_pine_wood | data/source/book4/chapter3-too-many-kojiros.txt |
 | b4c3-e07 | departure | matsubara_pine_wood | data/source/book4/chapter3-too-many-kojiros.txt |
-| b4c3-fc-01 | movement | — | data/source/book4/chapter3-too-many-kojiros.txt:L73-L76 |
 
 ### Stati e relazioni
 
@@ -2601,12 +2601,12 @@ Differenza normalizzata dall'oracolo congelato: solo oracolo []; solo produzione
 | b4c5-e01 | confinement | sannen_hill_inn | data/source/book4/chapter5-a-mothers-love.txt |
 | b4c5-e02 | lure | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt |
 | b4c5-e03 | encounter | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt |
+| b4c5-fc-01 | coerced_promise | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L265-L433 |
 | b4c5-e04 | rejection | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L433-L573 |
 | b4c5-e05 | mistaken_killing | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L580-L726 |
-| b4c5-e06 | rescue | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L810-L821 |
 | b4c5-e07 | flight | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L727-L806 |
+| b4c5-e06 | rescue | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L810-L821 |
 | b4c5-audit-references | chapter_references | — | data/source/book4/chapter5-a-mothers-love.txt |
-| b4c5-fc-01 | coerced_promise | mountain_god_hall | data/source/book4/chapter5-a-mothers-love.txt:L265-L433 |
 
 ### Stati e relazioni
 
@@ -2738,6 +2738,7 @@ Differenza normalizzata dall'oracolo congelato: solo oracolo []; solo produzione
 - Stato: `yoshioka_denshichiro`; dead; posizione rengeoin_sanjusangendo; Dead. (posizione esplicita/invariata).
 - Stato: `otaguro_hyosuke`; dead; posizione rengeoin_sanjusangendo; Dead. (posizione esplicita/invariata).
 - Stato: `yoshioka_genzaemon`; present; posizione rengeoin_sanjusangendo; Leading the search at the temple. (posizione esplicita/invariata).
+- Stato: `rinya`; present; posizione ogiya_yanagimachi; Serves rice balls to Musashi at the Ōgiya before his departure for Rengeōin. (posizione esplicita/invariata).
 - Relazione introdotta: `musashi` / `yoshioka_denshichiro`; enemy/formal_challenge_and_duel_at_rengeoin.
 
 ## 40. The Elegant People (b4c8)
@@ -3179,11 +3180,11 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 | b4c15-e01 | preparation | kyoto_cheap_inn | data/source/book4/chapter15-a-meeting-in-the-moonlight.txt |
 | b4c15-e02 | death_notice | — | data/source/book4/chapter15-a-meeting-in-the-moonlight.txt:L54-L90 |
 | b4c15-e03 | warning | upper_kamo_bridge | data/source/book4/chapter15-a-meeting-in-the-moonlight.txt:L103-L213 |
+| b4c15-fc-01 | journey | karasumaru_house | data/source/book4/chapter15-a-meeting-in-the-moonlight.txt:L301-L330 |
 | b4c15-e04 | reunion | ichijoji_mountain_approach | data/source/book4/chapter15-a-meeting-in-the-moonlight.txt |
 | b4c15-e05 | mutual_confession | ichijoji_mountain_approach | data/source/book4/chapter15-a-meeting-in-the-moonlight.txt |
 | b4c15-e06 | departure | ichijoji_mountain_approach | data/source/book4/chapter15-a-meeting-in-the-moonlight.txt:L545-L565 |
 | b4c15-audit-references | chapter_references | — | data/source/book4/chapter15-a-meeting-in-the-moonlight.txt |
-| b4c15-fc-01 | journey | karasumaru_house | data/source/book4/chapter15-a-meeting-in-the-moonlight.txt:L301-L330 |
 
 ### Stati e relazioni
 
@@ -3191,6 +3192,7 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 - Stato: `otsu`; present; posizione ichijoji_mountain_approach; Ill but conscious, together with Jōtarō on the mountain route. (posizione esplicita/invariata).
 - Stato: `jotaro`; present; posizione ichijoji_mountain_approach; With Otsū on the mountain path after Musashi's departure. (posizione esplicita/invariata).
 - Stato: `kojiro`; travelling; posizione non risolta; Ahead toward the duel site. (unknown).
+- Stato: `matsuo_kaname`; dead; posizione non risolta; A coffin-maker informs Musashi that his uncle Matsuo Kaname has died. (unknown).
 
 ## 48. Stray Geese (b4c16)
 
@@ -4774,7 +4776,7 @@ Differenza normalizzata dall'oracolo congelato: solo oracolo []; solo produzione
 | ID | Tipo | Scena | Prova |
 |---|---|---|
 | b5c22-e01 | information | bakurocho_yajibei | book5/chapter22 |
-| b5c22-e02 | search_departure | isarago_hill | book5/chapter22 |
+| b5c22-e02 | search_departure | bakurocho_yajibei | book5/chapter22 |
 | b5c22-e03 | retrieval | bakurocho_yajibei | book5/chapter22 |
 | b5c22-e04 | arrival | bakurocho_yajibei | book5/chapter22 |
 | b5c22-audit-s05 | sutra_effect | — | data/source/book5/chapter22-filial-piety.txt |
@@ -5116,10 +5118,10 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 
 | ID | Tipo | Scena | Prova |
 |---|---|---|
+| b6c2-fc-01 | visit | isarago_hill | data/source/book6/chapter2-buzzing-insects.txt:L24-L80 |
 | b6c2-e01 | invitation | isarago_hill | data/source/book6/chapter2-buzzing-insects.txt:L65-L184 |
 | b6c2-e02 | ambush | isarago_hill | data/source/book6/chapter2-buzzing-insects.txt:L185-L263 |
 | b6c2-audit-references | chapter_references | — | data/source/book6/chapter2-buzzing-insects.txt |
-| b6c2-fc-01 | visit | isarago_hill | data/source/book6/chapter2-buzzing-insects.txt:L24-L80 |
 
 ### Stati e relazioni
 
@@ -5241,6 +5243,7 @@ Differenza normalizzata dall'oracolo congelato: solo oracolo [hamada_toranosuke]
 
 - Stato: `matahachi`; present; posizione matahachi_nishikubo; Living with Akemi. (posizione esplicita/invariata).
 - Stato: `kojiro`; unknown; posizione non risolta; Walking back toward town after spying on the tenement. (posizione esplicita/invariata).
+- Stato: `hamada_elder_brother`; dead; posizione donjiki_eatery; Killed by Kojirō while attacking Matahachi near the Donjiki eatery. (posizione esplicita/invariata).
 
 ## 84. Eyes (b6c5)
 
@@ -5479,6 +5482,7 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 - Stato: `hamada_toranosuke`; unknown; posizione non risolta; Expelled from the Ono school. (posizione esplicita/invariata).
 - Stato: `osugi`; departed; posizione non risolta; Released by Tadaaki into Kojirō's charge, she leaves the Ono residence with him at sunset. (unknown).
 - Stato: `kojiro`; departed; posizione non risolta; Leaves the Ono residence at sunset, Osugi having been released into his charge, displeased to hear Musashi may become a shōgunal tutor. (unknown).
+- Stato: `yajibei`; present; posizione bakurocho_yajibei; At his Bakurōchō house; answers Kojirō's detailed questions about Osugi's abduction and puts him up for the night. (posizione esplicita/invariata).
 
 ## 88. The Poignancy of Things (b6c9)
 
@@ -5703,6 +5707,7 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 | ID | Tipo | Scena | Prova |
 |---|---|---|
 | b6c12-e01 | violent_death | oinu_teahouse | data/source/book6/chapter12-brother-disciples.txt:L1-L157 |
+| b6c12-e05 | escape | shomaru_pass | data/source/book6/chapter12-brother-disciples.txt:L54-L70 |
 | b6c12-e02 | theft_discovery | head_burying_mound | data/source/book6/chapter12-brother-disciples.txt:L158-L338 |
 | b6c12-fc-01 | departure | — | data/source/book6/chapter12-brother-disciples.txt:L199-L211 |
 | b6c12-e03 | near_reunion | — | data/source/book6/chapter12-brother-disciples.txt:L339-L504 |
@@ -5711,7 +5716,6 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 | b6c12-audit-s10 | mutual_injury | — | data/source/book6/chapter12-brother-disciples.txt |
 | b6c12-audit-s14 | ideological_confrontation | — | data/source/book6/chapter12-brother-disciples.txt |
 | b6c12-e04 | confession_and_instruction | musashino_cabin | data/source/book6/chapter12-brother-disciples.txt:L505-L582 |
-| b6c12-e05 | escape | shomaru_pass | data/source/book6/chapter12-brother-disciples.txt:L54-L70 |
 | b6c12-e06 | departure_plan | musashino_cabin | data/source/book6/chapter12-brother-disciples.txt:L505-L582 |
 | b6c12-audit-references | chapter_references | — | data/source/book6/chapter12-brother-disciples.txt |
 
@@ -5723,6 +5727,7 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 - Stato: `gonnosuke`; in_transit; posizione non risolta; Traveling back toward Chichibu. (posizione esplicita/invariata).
 - Stato: `daizo`; departed; posizione non risolta; Heading for Kiso down the Kōshū highroad with three confederates and the treasure. (unknown).
 - Stato: `takuan`; present; posizione musashino_cabin; Waiting for Musashi at his new house on Musashino; he takes in the boys and hears Jōtarō's confession. (posizione esplicita/invariata).
+- Stato: `oko`; dead; posizione oinu_teahouse; Killed by Gonnosuke with her own dagger when she attacks him near Oinu Teahouse. (posizione esplicita/invariata).
 
 ## 92. The Pomegranate (b6c13)
 
@@ -5839,6 +5844,8 @@ Differenza normalizzata dall'oracolo congelato: solo oracolo []; solo produzione
 - Stato: `akemi`; present; posizione otemachi_prison; Alive at the punishment site after lashing and banishment sentence. (posizione esplicita/invariata).
 - Stato: `musashi`; unknown; posizione non risolta; Released into Gonnosuke's custody off page. (posizione esplicita/invariata).
 - Stato: `takuan`; departed; posizione non risolta; Walks away from the punishment ground after watching the lashing; he has told the shōgun he will go to Koyagyū and then back to the Daitokuji. (unknown).
+- Stato: `sakai_tadakatsu`; present; posizione edo_castle; Informs Takuan at Edo Castle that Musashi has been released on his instructions and apologizes for the jurisdictional error. (posizione esplicita/invariata).
+- Stato: `hojo_ujikatsu`; reported; posizione non risolta; Admitted with Takuan to the Council of Elders' chamber at Edo Castle for deliberations and joins him in recommending Musashi. (reported_position).
 
 ## 94. The Challenge (b6c15)
 
@@ -5899,6 +5906,7 @@ Differenza normalizzata dall'oracolo congelato: solo oracolo [iwama_kakubei]; so
 - Stato: `musashi`; present; posizione musashino_cabin; With Gonnosuke after receiving Kojirō's challenge. (posizione esplicita/invariata).
 - Stato: `kojiro`; travelling; posizione nobidome; Travelling west with Kakubei's Hosokawa advance party bound for Buzen, after handing Iori a challenge for Musashi. (posizione esplicita/invariata).
 - Stato: `osugi`; travelling; posizione nobidome; Travelling with the Hosokawa advance party, meaning to go home to Mimasaka by way of Osaka. (posizione esplicita/invariata).
+- Stato: `hojo_shinzo`; present; posizione hojo_ushigome; At the Hōjō residence in Ushigome; lets Iori ride one of the horses while Ujikatsu and Takuan are at Edo Castle. (posizione esplicita/invariata).
 - Relazione introdotta: `kojiro` / `hosokawa_tadatoshi`; authority/hosokawa_vassal_and_lord.
 
 ## 95. The Gateway to Glory (b6c16)
@@ -5959,6 +5967,9 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 
 - Stato: `musashi`; in_transit; posizione non risolta; Departed the pavilion after the appointment's cancellation. (posizione esplicita/invariata).
 - Stato: `sakai_tadakatsu`; present; posizione wadakura_pavilion; Examining Musashi's painting. (posizione esplicita/invariata).
+- Stato: `takuan`; present; posizione hojo_ushigome; Spends the evening at the Hōjō residence in Ushigome with Musashi and Ujikatsu before Musashi answers the summons. (posizione esplicita/invariata).
+- Stato: `hojo_ujikatsu`; present; posizione hojo_ushigome; Hosts Musashi at the Hōjō residence in Ushigome and congratulates him at breakfast before the Wadakura summons. (posizione esplicita/invariata).
+- Stato: `iori`; present; posizione hojo_ushigome; Returns the borrowed horse to the Hōjō residence in Ushigome and learns from Shinzō about Musashi's official summons. (posizione esplicita/invariata).
 
 ## 96. The Sound of Heaven (b6c17)
 
@@ -6006,10 +6017,10 @@ Roster coincidenti dopo normalizzazione degli ID; non è una certificazione di e
 | ID | Tipo | Scena | Prova |
 |---|---|---|
 | b6c17-e01 | guardianship_decision | musashino_cabin | data/source/book6/chapter17-the-sound-of-heaven.txt:L1-L93 |
+| b6c17-e04 | departure | — | data/source/book6/chapter17-the-sound-of-heaven.txt:L43-L83 |
 | b6c17-fc-01 | journey | — | data/source/book6/chapter17-the-sound-of-heaven.txt:L71-L89 |
 | b6c17-e02 | kinship_discovery | hojo_ushigome | data/source/book6/chapter17-the-sound-of-heaven.txt:L94-L151 |
 | b6c17-e03 | failed_pursuit | musashino_cabin | data/source/book6/chapter17-the-sound-of-heaven.txt:L152-L174 |
-| b6c17-e04 | departure | — | data/source/book6/chapter17-the-sound-of-heaven.txt:L43-L83 |
 | b6c17-audit-s02 | government_doctrine_revision | — | data/source/book6/chapter17-the-sound-of-heaven.txt |
 | b6c17-audit-references | chapter_references | — | data/source/book6/chapter17-the-sound-of-heaven.txt |
 
@@ -6530,6 +6541,7 @@ Differenza normalizzata dall'oracolo congelato: solo oracolo []; solo produzione
 
 - Stato: `otsu`; present; posizione mikazuki_cave; Unconscious but alive while Osugi repents and calls for help. (posizione esplicita/invariata).
 - Stato: `osugi`; present; posizione mikazuki_cave; Trying to save Otsū after recognizing her own cruelty. (posizione esplicita/invariata).
+- Stato: `jotaro`; present; posizione mikazuki_inn; Remains asleep at the Mikazuki inn when Otsū slips out into the storm to check on Osugi. (posizione esplicita/invariata).
 
 ## 106. The Tides of Life (b7c10)
 
@@ -6840,6 +6852,7 @@ Differenza normalizzata dall'oracolo congelato: solo oracolo []; solo produzione
 - Stato: `akemi`; present; posizione kokura_hill; Alive with Matahachi and her baby on a Kokura hill; biological paternity remains unstated. (posizione esplicita/invariata).
 - Stato: `akemi_baby`; present; posizione kokura_hill; Alive in Akemi's care on the Kokura hill. (posizione esplicita/invariata).
 - Stato: `musashi`; present; posizione tarozaemon_house; At Tarōzaemon's house in Shimonoseki, having declined Sado's boat; he will cross to Funashima in one of Tarōzaemon's boats at the hour he chooses. (posizione esplicita/invariata).
+- Stato: `nagaoka_sado`; present; posizione moji; Spends a sleepless night at his Moji house receiving search reports after Musashi cannot be found before the duel. (posizione esplicita/invariata).
 
 ## 111. The Marriage (b7c15)
 

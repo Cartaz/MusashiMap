@@ -23,7 +23,7 @@
   "production_counts": {
     "characters": 156,
     "events": 790,
-    "states": 457,
+    "states": 470,
     "groups": 40,
     "locations": 262,
     "relationships": 83
@@ -1675,6 +1675,7 @@
         ],
         "witnesses": [],
         "event_ids": [
+          "b1c5-fc-01",
           "b1c5-01",
           "b1c5-audit-s02",
           "b1c5-audit-s03",
@@ -1683,8 +1684,7 @@
           "b1c5-audit-s06",
           "b1c5-03",
           "b1c5-04",
-          "b1c5-audit-references",
-          "b1c5-fc-01"
+          "b1c5-audit-references"
         ],
         "states": [
           {
@@ -1720,7 +1720,7 @@
             "character": "osugi",
             "location": "honiden_house",
             "status": "present",
-            "activity": "remains at the Hon'den residence while Takezo is hunted",
+            "activity": "remains at the Hon'iden residence while Takezo is hunted",
             "certainty": "explicit"
           },
           {
@@ -2079,7 +2079,7 @@
             "location": null,
             "last_known_location": "oko_akemi_house",
             "status": "away",
-            "activity": "remains absent and is discussed as the lost Hon'den heir",
+            "activity": "remains absent and is discussed as the lost Hon'iden heir",
             "certainty": "explicit",
             "location_status": "unknown"
           },
@@ -8066,10 +8066,10 @@
         "event_ids": [
           "b3c4_e01",
           "b3c4_e02",
+          "b3c4-fc-01",
           "b3c4_e03",
           "b3c4_e04",
-          "b3c4-audit-references",
-          "b3c4-fc-01"
+          "b3c4-audit-references"
         ],
         "states": [
           {
@@ -9513,8 +9513,8 @@
         "event_ids": [
           "b3c10_e01",
           "b3c10_e02",
-          "b3c10-audit-captive-route",
           "b3c10_e03",
+          "b3c10-audit-captive-route",
           "b3c10_e04",
           "b3c10-audit-s08",
           "b3c10_e05",
@@ -10322,12 +10322,12 @@
         "event_ids": [
           "b3c13_e01",
           "b3c13_e02",
+          "b3c13-fc-01",
           "b3c13_e03",
           "b3c13_e04",
           "b3c13_e05",
           "b3c13_e06",
-          "b3c13-audit-references",
-          "b3c13-fc-01"
+          "b3c13-audit-references"
         ],
         "states": [
           {
@@ -11065,14 +11065,14 @@
         ],
         "witnesses": [],
         "event_ids": [
+          "b4c3-fc-01",
           "b4c3-e01",
           "b4c3-e02",
           "b4c3-e03",
           "b4c3-e04",
           "b4c3-e05",
           "b4c3-e06",
-          "b4c3-e07",
-          "b4c3-fc-01"
+          "b4c3-e07"
         ],
         "states": [
           {
@@ -11560,12 +11560,12 @@
           "b4c5-e01",
           "b4c5-e02",
           "b4c5-e03",
+          "b4c5-fc-01",
           "b4c5-e04",
           "b4c5-e05",
-          "b4c5-e06",
           "b4c5-e07",
-          "b4c5-audit-references",
-          "b4c5-fc-01"
+          "b4c5-e06",
+          "b4c5-audit-references"
         ],
         "states": [
           {
@@ -12126,6 +12126,18 @@
             "extensions": {
               "legacy_certainty": "unspecified"
             }
+          },
+          {
+            "chapter": "b4c7",
+            "section": 39,
+            "character": "rinya",
+            "location": "ogiya_yanagimachi",
+            "status": "present",
+            "activity": "Serves rice balls to Musashi at the Ōgiya before his departure for Rengeōin.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book4/chapter7-reverberations-in-the-snow.txt:L14-L28",
+            "source_file": "data/source/book4/chapter7-reverberations-in-the-snow.txt",
+            "scope": "chapter_end"
           }
         ],
         "relationships_introduced": [
@@ -13894,11 +13906,11 @@
           "b4c15-e01",
           "b4c15-e02",
           "b4c15-e03",
+          "b4c15-fc-01",
           "b4c15-e04",
           "b4c15-e05",
           "b4c15-e06",
-          "b4c15-audit-references",
-          "b4c15-fc-01"
+          "b4c15-audit-references"
         ],
         "states": [
           {
@@ -13972,6 +13984,19 @@
             "departure_from": "upper_kamo_bridge",
             "intended_destination": "ichijoji_sagarimatsu",
             "location_status": "unknown"
+          },
+          {
+            "chapter": "b4c15",
+            "section": 47,
+            "character": "matsuo_kaname",
+            "location": null,
+            "location_status": "unknown",
+            "status": "dead",
+            "activity": "A coffin-maker informs Musashi that his uncle Matsuo Kaname has died.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book4/chapter15-a-meeting-in-the-moonlight.txt",
+            "source_file": "data/source/book4/chapter15-a-meeting-in-the-moonlight.txt",
+            "scope": "chapter_end"
           }
         ],
         "relationships_introduced": []
@@ -21495,10 +21520,10 @@
         ],
         "witnesses": [],
         "event_ids": [
+          "b6c2-fc-01",
           "b6c2-e01",
           "b6c2-e02",
-          "b6c2-audit-references",
-          "b6c2-fc-01"
+          "b6c2-audit-references"
         ],
         "states": [
           {
@@ -21974,6 +21999,18 @@
             "source_file": "data/source/book6/chapter4-green-persimmons.txt",
             "scope": "chapter_end",
             "staging_id": "b6c4-state-kojiro"
+          },
+          {
+            "chapter": "b6c4",
+            "section": 83,
+            "character": "hamada_elder_brother",
+            "location": "donjiki_eatery",
+            "status": "dead",
+            "activity": "Killed by Kojirō while attacking Matahachi near the Donjiki eatery.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book6/chapter4-green-persimmons.txt",
+            "source_file": "data/source/book6/chapter4-green-persimmons.txt",
+            "scope": "chapter_end"
           }
         ],
         "relationships_introduced": []
@@ -23010,6 +23047,18 @@
             "last_known_location": "ono_dojo",
             "departure_from": "ono_dojo",
             "location_status": "unknown"
+          },
+          {
+            "chapter": "b6c8",
+            "section": 87,
+            "character": "yajibei",
+            "location": "bakurocho_yajibei",
+            "status": "present",
+            "activity": "At his Bakurōchō house; answers Kojirō's detailed questions about Osugi's abduction and puts him up for the night.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book6/chapter8-tadaakis-madness.txt:L139-L141",
+            "source_file": "data/source/book6/chapter8-tadaakis-madness.txt",
+            "scope": "chapter_end"
           }
         ],
         "relationships_introduced": []
@@ -23996,6 +24045,7 @@
         "witnesses": [],
         "event_ids": [
           "b6c12-e01",
+          "b6c12-e05",
           "b6c12-e02",
           "b6c12-fc-01",
           "b6c12-e03",
@@ -24004,7 +24054,6 @@
           "b6c12-audit-s10",
           "b6c12-audit-s14",
           "b6c12-e04",
-          "b6c12-e05",
           "b6c12-e06",
           "b6c12-audit-references"
         ],
@@ -24085,6 +24134,18 @@
             "status": "present",
             "activity": "Waiting for Musashi at his new house on Musashino; he takes in the boys and hears Jōtarō's confession.",
             "certainty": "explicit",
+            "source_file": "data/source/book6/chapter12-brother-disciples.txt",
+            "scope": "chapter_end"
+          },
+          {
+            "chapter": "b6c12",
+            "section": 91,
+            "character": "oko",
+            "location": "oinu_teahouse",
+            "status": "dead",
+            "activity": "Killed by Gonnosuke with her own dagger when she attacks him near Oinu Teahouse.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book6/chapter12-brother-disciples.txt:L1-L53",
             "source_file": "data/source/book6/chapter12-brother-disciples.txt",
             "scope": "chapter_end"
           }
@@ -24595,6 +24656,32 @@
             "last_known_location": "otemachi_prison",
             "departure_from": "otemachi_prison",
             "location_status": "unknown"
+          },
+          {
+            "chapter": "b6c14",
+            "section": 93,
+            "character": "sakai_tadakatsu",
+            "location": "edo_castle",
+            "status": "present",
+            "activity": "Informs Takuan at Edo Castle that Musashi has been released on his instructions and apologizes for the jurisdictional error.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book6/chapter14-land-of-dreams.txt:L245-L254",
+            "source_file": "data/source/book6/chapter14-land-of-dreams.txt",
+            "scope": "chapter_end"
+          },
+          {
+            "chapter": "b6c14",
+            "section": 93,
+            "character": "hojo_ujikatsu",
+            "location": null,
+            "status": "reported",
+            "activity": "Admitted with Takuan to the Council of Elders' chamber at Edo Castle for deliberations and joins him in recommending Musashi.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book6/chapter14-land-of-dreams.txt:L226-L288",
+            "source_file": "data/source/book6/chapter14-land-of-dreams.txt",
+            "scope": "chapter_end",
+            "location_status": "reported_position",
+            "last_known_location": "edo_castle"
           }
         ],
         "relationships_introduced": []
@@ -24877,6 +24964,18 @@
             "certainty": "explicit",
             "source_file": "data/source/book6/chapter15-the-challenge.txt",
             "scope": "chapter_end"
+          },
+          {
+            "chapter": "b6c15",
+            "section": 94,
+            "character": "hojo_shinzo",
+            "location": "hojo_ushigome",
+            "status": "present",
+            "activity": "At the Hōjō residence in Ushigome; lets Iori ride one of the horses while Ujikatsu and Takuan are at Edo Castle.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book6/chapter15-the-challenge.txt:L4-L12",
+            "source_file": "data/source/book6/chapter15-the-challenge.txt",
+            "scope": "chapter_end"
           }
         ],
         "relationships_introduced": [
@@ -25107,6 +25206,42 @@
             "source_file": "data/source/book6/chapter16-the-gateway-to-glory.txt",
             "scope": "chapter_end",
             "staging_id": "b6c16-state-sakai_tadakatsu"
+          },
+          {
+            "chapter": "b6c16",
+            "section": 95,
+            "character": "takuan",
+            "location": "hojo_ushigome",
+            "status": "present",
+            "activity": "Spends the evening at the Hōjō residence in Ushigome with Musashi and Ujikatsu before Musashi answers the summons.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book6/chapter16-the-gateway-to-glory.txt:L128-L163",
+            "source_file": "data/source/book6/chapter16-the-gateway-to-glory.txt",
+            "scope": "chapter_end"
+          },
+          {
+            "chapter": "b6c16",
+            "section": 95,
+            "character": "hojo_ujikatsu",
+            "location": "hojo_ushigome",
+            "status": "present",
+            "activity": "Hosts Musashi at the Hōjō residence in Ushigome and congratulates him at breakfast before the Wadakura summons.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book6/chapter16-the-gateway-to-glory.txt:L139-L163",
+            "source_file": "data/source/book6/chapter16-the-gateway-to-glory.txt",
+            "scope": "chapter_end"
+          },
+          {
+            "chapter": "b6c16",
+            "section": 95,
+            "character": "iori",
+            "location": "hojo_ushigome",
+            "status": "present",
+            "activity": "Returns the borrowed horse to the Hōjō residence in Ushigome and learns from Shinzō about Musashi's official summons.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book6/chapter16-the-gateway-to-glory.txt:L93-L126",
+            "source_file": "data/source/book6/chapter16-the-gateway-to-glory.txt",
+            "scope": "chapter_end"
           }
         ],
         "relationships_introduced": []
@@ -25316,10 +25451,10 @@
         "witnesses": [],
         "event_ids": [
           "b6c17-e01",
+          "b6c17-e04",
           "b6c17-fc-01",
           "b6c17-e02",
           "b6c17-e03",
-          "b6c17-e04",
           "b6c17-audit-s02",
           "b6c17-audit-references"
         ],
@@ -27343,6 +27478,18 @@
             "certainty": "explicit",
             "source_file": "data/source/book7/chapter9-the-mercy-of-kannon.txt",
             "scope": "chapter_end"
+          },
+          {
+            "chapter": "b7c9",
+            "section": 105,
+            "character": "jotaro",
+            "location": "mikazuki_inn",
+            "status": "present",
+            "activity": "Remains asleep at the Mikazuki inn when Otsū slips out into the storm to check on Osugi.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book7/chapter9-the-mercy-of-kannon.txt:L11-L16",
+            "source_file": "data/source/book7/chapter9-the-mercy-of-kannon.txt",
+            "scope": "chapter_end"
           }
         ],
         "relationships_introduced": []
@@ -28611,6 +28758,18 @@
             "activity": "At Tarōzaemon's house in Shimonoseki, having declined Sado's boat; he will cross to Funashima in one of Tarōzaemon's boats at the hour he chooses.",
             "certainty": "explicit",
             "source_ref": "data/source/book7/chapter14-at-daybreak.txt:L361-L414",
+            "source_file": "data/source/book7/chapter14-at-daybreak.txt",
+            "scope": "chapter_end"
+          },
+          {
+            "chapter": "b7c14",
+            "section": 110,
+            "character": "nagaoka_sado",
+            "location": "moji",
+            "status": "present",
+            "activity": "Spends a sleepless night at his Moji house receiving search reports after Musashi cannot be found before the duel.",
+            "certainty": "explicit",
+            "source_ref": "data/source/book7/chapter14-at-daybreak.txt:L295-L339",
             "source_file": "data/source/book7/chapter14-at-daybreak.txt",
             "scope": "chapter_end"
           }
